@@ -1,0 +1,339 @@
+{
+  "fetchedAt": "2026-12-22T11:16:37.586Z",
+  "sourceUrl": "https://crownindianwindang.com.au",
+  "siteInfo": {
+    "name": "Crown Indian Cuisine Windang",
+    "description": "",
+    "url": "https://crownindianwindang.com.au",
+    "home": "https://crownindianwindang.com.au",
+    "siteIconId": 1076,
+    "siteIconUrl": "https://crownindianwindang.com.au/wp-content/uploads/2025/09/favnew.png",
+    "siteLogoId": 1058,
+    "siteLogoUrl": "https://crownindianwindang.com.au/wp-content/uploads/2025/09/whislod.png",
+    "namespaces": [
+      "oembed/1.0",
+      "fluent-smtp",
+      "contact-form-7/v1",
+      "litespeed/v1",
+      "litespeed/v3",
+      "yoast/v1",
+      "popup-maker/v2",
+      "pum/v1",
+      "elementor/v1",
+      "post-views-counter",
+      "elementor-hello-elementor/v1",
+      "elementor/v1/documents",
+      "elementor-ai/v1",
+      "elementor-pro/v1",
+      "wp/v2",
+      "wp-site-health/v1",
+      "wp-block-editor/v1",
+      "wp-abilities/v1"
+    ]
+  },
+  "navigation": {
+    "wpNavigation": [
+      {
+        "id": 4,
+        "date": "2025-09-11T09:41:35",
+        "date_gmt": "2025-09-11T09:41:35",
+        "guid": {
+          "rendered": "https://mittalforgings.in/crown02/index.php/2025/09/11/navigation/"
+        },
+        "modified": "2025-09-11T09:41:35",
+        "modified_gmt": "2025-09-11T09:41:35",
+        "slug": "navigation",
+        "status": "publish",
+        "type": "wp_navigation",
+        "link": "https://crownindianwindang.com.au/navigation/",
+        "title": {
+          "rendered": "Navigation"
+        },
+        "content": {
+          "rendered": "<ul class=\"wp-block-page-list\"><li class=\"wp-block-pages-list__item\"><a class=\"wp-block-pages-list__item__link\" href=\"https://crownindianwindang.com.au/about-us/\">About Us</a></li><li class=\"wp-block-pages-list__item\"><a class=\"wp-block-pages-list__item__link\" href=\"https://crownindianwindang.com.au/blog/\">Blog</a></li><li class=\"wp-block-pages-list__item\"><a class=\"wp-block-pages-list__item__link\" href=\"https://crownindianwindang.com.au/book-a-table/\">Book A Table</a></li><li class=\"wp-block-pages-list__item\"><a class=\"wp-block-pages-list__item__link\" href=\"https://crownindianwindang.com.au/catering/\">Catering</a></li><li class=\"wp-block-pages-list__item\"><a class=\"wp-block-pages-list__item__link\" href=\"https://crownindianwindang.com.au/contact-us/\">Contact Us</a></li><li class=\"wp-block-pages-list__item\"><a class=\"wp-block-pages-list__item__link\" href=\"https://crownindianwindang.com.au/gallery/\">Gallery</a></li><li class=\"wp-block-pages-list__item menu-item-home\"><a class=\"wp-block-pages-list__item__link\" href=\"https://crownindianwindang.com.au/\">Home</a></li><li class=\"wp-block-pages-list__item\"><a class=\"wp-block-pages-list__item__link\" href=\"https://crownindianwindang.com.au/offer/\">Offer</a></li><li class=\"wp-block-pages-list__item\"><a class=\"wp-block-pages-list__item__link\" href=\"https://crownindianwindang.com.au/our-menu/\">Our Menu</a></li></ul>",
+          "protected": false
+        },
+        "template": "",
+        "_links": {
+          "self": [
+            {
+              "href": "https://crownindianwindang.com.au/wp-json/wp/v2/navigation/4",
+              "targetHints": {
+                "allow": [
+                  "GET"
+                ]
+              }
+            }
+          ],
+          "collection": [
+            {
+              "href": "https://crownindianwindang.com.au/wp-json/wp/v2/navigation"
+            }
+          ],
+          "about": [
+            {
+              "href": "https://crownindianwindang.com.au/wp-json/wp/v2/types/wp_navigation"
+            }
+          ],
+          "version-history": [
+            {
+              "count": 0,
+              "href": "https://crownindianwindang.com.au/wp-json/wp/v2/navigation/4/revisions"
+            }
+          ],
+          "wp:attachment": [
+            {
+              "href": "https://crownindianwindang.com.au/wp-json/wp/v2/media?parent=4"
+            }
+          ],
+          "curies": [
+            {
+              "name": "wp",
+              "href": "https://api.w.org/{rel}",
+              "templated": true
+            }
+          ]
+        }
+      }
+    ],
+    "header": {
+      "headings": [],
+      "links": [
+        {
+          "href": "https://crownindianwindang.com.au",
+          "text": ""
+        },
+        {
+          "href": "https://crownindianwindang.com.au/",
+          "text": "Home"
+        },
+        {
+          "href": "https://crownindianwindang.com.au/about-us/",
+          "text": "About Us"
+        },
+        {
+          "href": "https://crownindianwindang.com.au/our-menu/",
+          "text": "Our Menu"
+        },
+        {
+          "href": "https://crownindianwindang.com.au/offer/",
+          "text": "Offer"
+        },
+        {
+          "href": "https://crownindianwindang.com.au/catering/",
+          "text": "Catering"
+        },
+        {
+          "href": "https://crownindianwindang.com.au/blog/",
+          "text": "Blog"
+        },
+        {
+          "href": "https://crownindianwindang.com.au/book-a-table/",
+          "text": "Book A Table"
+        },
+        {
+          "href": "https://crownindianwindang.com.au/contact-us/",
+          "text": "Contact Us"
+        },
+        {
+          "href": "https://crown-indian-windang.square.site/s/order",
+          "text": "Order Online"
+        },
+        {
+          "href": "https://crownindianwindang.com.au/",
+          "text": "Home"
+        },
+        {
+          "href": "https://crownindianwindang.com.au/about-us/",
+          "text": "About Us"
+        },
+        {
+          "href": "https://crownindianwindang.com.au/our-menu/",
+          "text": "Our Menu"
+        },
+        {
+          "href": "https://crownindianwindang.com.au/offer/",
+          "text": "Offer"
+        },
+        {
+          "href": "https://crownindianwindang.com.au/catering/",
+          "text": "Catering"
+        },
+        {
+          "href": "https://crownindianwindang.com.au/blog/",
+          "text": "Blog"
+        },
+        {
+          "href": "https://crownindianwindang.com.au/book-a-table/",
+          "text": "Book A Table"
+        },
+        {
+          "href": "https://crownindianwindang.com.au/contact-us/",
+          "text": "Contact Us"
+        },
+        {
+          "href": "https://crown-indian-windang.square.site/s/order",
+          "text": "Order Online"
+        },
+        {
+          "href": "#",
+          "text": "Order Online"
+        }
+      ],
+      "forms": [],
+      "iframes": []
+    },
+    "footer": {
+      "headings": [
+        {
+          "level": "h2",
+          "text": "Quick Links"
+        },
+        {
+          "level": "h2",
+          "text": "Contact Us"
+        },
+        {
+          "level": "h2",
+          "text": "Timings"
+        },
+        {
+          "level": "h2",
+          "text": "Copyright © 2025 Crown Indian Cuisine All rights reserved."
+        }
+      ],
+      "links": [
+        {
+          "href": "https://crownindianwindang.com.au",
+          "text": ""
+        },
+        {
+          "href": "https://www.facebook.com/crownindianwindang",
+          "text": "Facebook"
+        },
+        {
+          "href": "https://www.instagram.com/crownindianwindang/",
+          "text": "Instagram"
+        },
+        {
+          "href": "https://www.youtube.com/@CrownIndianWindang",
+          "text": "Youtube"
+        },
+        {
+          "href": "https://crownindianwindang.com.au/",
+          "text": "Home"
+        },
+        {
+          "href": "https://crownindianwindang.com.au/about-us/",
+          "text": "About Us"
+        },
+        {
+          "href": "https://crownindianwindang.com.au/our-menu/",
+          "text": "Our Menu"
+        },
+        {
+          "href": "https://crownindianwindang.com.au/gallery/",
+          "text": "Gallery"
+        },
+        {
+          "href": "#",
+          "text": "Order Online"
+        },
+        {
+          "href": "https://crownindianwindang.com.au/book-a-table/",
+          "text": "Book A Table"
+        },
+        {
+          "href": "https://crownindianwindang.com.au/contact-us/",
+          "text": "Contact Us"
+        },
+        {
+          "href": "tel:+61242183242",
+          "text": "0242183242"
+        },
+        {
+          "href": "https://crownindianwindang.com.au/book-a-table/",
+          "text": "Book A Table"
+        },
+        {
+          "href": "#",
+          "text": "Order Online"
+        },
+        {
+          "href": "tel:+61242183242",
+          "text": "Call Now"
+        }
+      ],
+      "forms": [],
+      "iframes": [
+        {
+          "src": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3128.4753935562176!2d150.8691403!3d-34.5326605!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6b1317404720077f%3A0xeff31e1ab4a6f830!2sCrown%20Indian%20Windang!5e1!3m2!1sen!2sin!4v1796358549514!5m2!1sen!2sin",
+          "title": null,
+          "width": "600",
+          "height": "200"
+        }
+      ]
+    }
+  },
+  "popups": [],
+  "designTokens": {
+    "stylesheets": [
+      "https://crownindianwindang.com.au/wp-content/litespeed/css/1b105ee4fd2e0f0336d1a90ac25d5c3d.css?ver=d273b",
+      "https://crownindianwindang.com.au/wp-content/litespeed/css/8ec1d1cecdd7b95e0879a7c4012cf150.css?ver=d273b",
+      "https://crownindianwindang.com.au/wp-content/litespeed/css/6aaa5240a2634a182530a56d824d0dd7.css?ver=d273b",
+      "https://crownindianwindang.com.au/wp-content/litespeed/css/31b892271adfa795df69aa47b2483ca6.css?ver=d273b",
+      "https://crownindianwindang.com.au/wp-content/litespeed/css/987362c1b67fffdc9fbe2401e9632c5a.css?ver=d273b",
+      "https://crownindianwindang.com.au/wp-content/litespeed/css/4c50eb973b6ba92664225f91bd32f754.css?ver=d273b",
+      "https://crownindianwindang.com.au/wp-content/litespeed/css/78912f70d65f6c5943cf36daeca44cf1.css?ver=d273b",
+      "https://crownindianwindang.com.au/wp-content/litespeed/css/7fe4d923a0dbc37790680146e69b0b3b.css?ver=d273b",
+      "https://crownindianwindang.com.au/wp-content/litespeed/css/227fa0b7a1c1e093b8e4af389efe7694.css?ver=d273b",
+      "https://crownindianwindang.com.au/wp-content/litespeed/css/cda64e036b2bd5b9c8a0298d847be518.css?ver=d273b",
+      "https://crownindianwindang.com.au/wp-content/litespeed/css/bf280780f79fa061da5afeb9aa086a29.css?ver=d273b",
+      "https://crownindianwindang.com.au/wp-content/litespeed/css/b2c3b82ac3a06b4e5ed5b90c408d89c8.css?ver=d273b"
+    ],
+    "googleFontUrls": [],
+    "cssVariables": {
+      "--e-global-color-primary": "#6EC1E4",
+      "--e-global-color-secondary": "#54595F",
+      "--e-global-color-text": "#7A7A7A",
+      "--e-global-color-accent": "#61CE70",
+      "--e-global-typography-primary-font-family": "\"Roboto\"",
+      "--e-global-typography-primary-font-weight": "600",
+      "--e-global-typography-secondary-font-family": "\"Roboto Slab\"",
+      "--e-global-typography-secondary-font-weight": "400",
+      "--e-global-typography-text-font-family": "\"Roboto\"",
+      "--e-global-typography-text-font-weight": "400",
+      "--e-global-typography-accent-font-family": "\"Roboto\""
+    },
+    "fontFamiliesDetected": [
+      "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica Neue,Arial,Noto Sans,sans-serif,Apple Color Emoji,Segoe UI Emoji,Segoe UI Symbol,Noto Color Emoji",
+      "inherit",
+      "monospace,monospace",
+      "eicons",
+      "Roboto",
+      "Roboto Slab",
+      "var(--e-global-typography-primary-font-family),Sans-serif",
+      "Cinzel Decorative",
+      "Poppins",
+      "var(--e-global-typography-text-font-family),Sans-serif",
+      "Jost",
+      "var(--e-global-typography-accent-font-family),Sans-serif",
+      "Montserrat",
+      "var(--e-global-typography-secondary-font-family),Sans-serif",
+      "swiper-icons",
+      "Raleway",
+      "Gilda Display",
+      "Arial",
+      "Times New Roman",
+      "Sans-Serif",
+      "Tahoma",
+      "Arial,Helvetica,sans-serif"
+    ]
+  },
+  "extraDiscoveredLinks": [
+    "https://crownindianwindang.com.au/blog/2/",
+    "https://crownindianwindang.com.au/category/indian-food/page/2/",
+    "https://crownindianwindang.com.au/category/indian-restaurant/page/2/",
+    "https://crownindianwindang.com.au/order-online/"
+  ]
+}

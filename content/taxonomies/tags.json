@@ -1,0 +1,954 @@
+[
+  {
+    "id": 11,
+    "name": "best indian restaurant",
+    "slug": "best-indian-restaurant",
+    "description": "",
+    "count": 5,
+    "route": "/tag/best-indian-restaurant/",
+    "url": "https://crownindianwindang.com.au/tag/best-indian-restaurant/",
+    "seo": {
+      "title": "best indian restaurant Archives - Crown Indian Cuisine Windang",
+      "canonical": null,
+      "robots": "noindex, follow",
+      "description": null,
+      "meta": {
+        "viewport": "width=device-width, initial-scale=1",
+        "robots": "noindex, follow",
+        "generator": "Elementor 3.31.5; features: e_font_icon_svg, additional_custom_breakpoints, e_element_cache; settings: css_print_method-external, google_font-enabled, font_display-swap",
+        "msapplication-TileImage": "https://crownindianwindang.com.au/wp-content/uploads/2025/09/favnew.png"
+      },
+      "openGraph": {
+        "og:locale": "en_US",
+        "og:type": "article",
+        "og:title": "best indian restaurant Archives - Crown Indian Cuisine Windang",
+        "og:url": "https://crownindianwindang.com.au/tag/best-indian-restaurant/",
+        "og:site_name": "Crown Indian Cuisine Windang"
+      },
+      "twitter": {
+        "twitter:card": "summary_large_image"
+      },
+      "links": {
+        "icon": [
+          "https://crownindianwindang.com.au/wp-content/uploads/2025/09/favnew.png",
+          "https://crownindianwindang.com.au/wp-content/uploads/2025/09/favnew.png"
+        ],
+        "apple-touch-icon": "https://crownindianwindang.com.au/wp-content/uploads/2025/09/favnew.png"
+      },
+      "jsonLd": [
+        {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "CollectionPage",
+              "@id": "https://crownindianwindang.com.au/tag/best-indian-restaurant/",
+              "url": "https://crownindianwindang.com.au/tag/best-indian-restaurant/",
+              "name": "best indian restaurant Archives - Crown Indian Cuisine Windang",
+              "isPartOf": {
+                "@id": "https://crownindianwindang.com.au/#website"
+              },
+              "primaryImageOfPage": {
+                "@id": "https://crownindianwindang.com.au/tag/best-indian-restaurant/#primaryimage"
+              },
+              "image": {
+                "@id": "https://crownindianwindang.com.au/tag/best-indian-restaurant/#primaryimage"
+              },
+              "thumbnailUrl": "https://crownindianwindang.com.au/wp-content/uploads/2025/12/Brown-Elegant-Food-Menu-Banner-9.png",
+              "breadcrumb": {
+                "@id": "https://crownindianwindang.com.au/tag/best-indian-restaurant/#breadcrumb"
+              },
+              "inLanguage": "en-US"
+            },
+            {
+              "@type": "ImageObject",
+              "inLanguage": "en-US",
+              "@id": "https://crownindianwindang.com.au/tag/best-indian-restaurant/#primaryimage",
+              "url": "https://crownindianwindang.com.au/wp-content/uploads/2025/12/Brown-Elegant-Food-Menu-Banner-9.png",
+              "contentUrl": "https://crownindianwindang.com.au/wp-content/uploads/2025/12/Brown-Elegant-Food-Menu-Banner-9.png",
+              "width": 1280,
+              "height": 720,
+              "caption": "Explore the flavorful Seekh Kebab dishes at Crown Indian Windang, perfect for authentic Indian cuisine lovers."
+            },
+            {
+              "@type": "BreadcrumbList",
+              "@id": "https://crownindianwindang.com.au/tag/best-indian-restaurant/#breadcrumb",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "name": "Home",
+                  "item": "https://crownindianwindang.com.au/"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 2,
+                  "name": "best indian restaurant"
+                }
+              ]
+            },
+            {
+              "@type": "WebSite",
+              "@id": "https://crownindianwindang.com.au/#website",
+              "url": "https://crownindianwindang.com.au/",
+              "name": "Crown Indian Cuisine Windang",
+              "description": "",
+              "publisher": {
+                "@id": "https://crownindianwindang.com.au/#organization"
+              },
+              "potentialAction": [
+                {
+                  "@type": "SearchAction",
+                  "target": {
+                    "@type": "EntryPoint",
+                    "urlTemplate": "https://crownindianwindang.com.au/?s={search_term_string}"
+                  },
+                  "query-input": {
+                    "@type": "PropertyValueSpecification",
+                    "valueRequired": true,
+                    "valueName": "search_term_string"
+                  }
+                }
+              ],
+              "inLanguage": "en-US"
+            },
+            {
+              "@type": "Organization",
+              "@id": "https://crownindianwindang.com.au/#organization",
+              "name": "Crown Indian Cuisine Windang",
+              "url": "https://crownindianwindang.com.au/",
+              "logo": {
+                "@type": "ImageObject",
+                "inLanguage": "en-US",
+                "@id": "https://crownindianwindang.com.au/#/schema/logo/image/",
+                "url": "https://crownindianwindang.com.au/wp-content/uploads/2025/09/whislod.png",
+                "contentUrl": "https://crownindianwindang.com.au/wp-content/uploads/2025/09/whislod.png",
+                "width": 280,
+                "height": 160,
+                "caption": "Crown Indian Cuisine Windang"
+              },
+              "image": {
+                "@id": "https://crownindianwindang.com.au/#/schema/logo/image/"
+              },
+              "sameAs": [
+                "https://www.facebook.com/crownindianwindang",
+                "https://www.instagram.com/crownindianwindang/",
+                "https://www.youtube.com/@CrownIndianWindang"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "yoastHeadJson": {
+      "title": "best indian restaurant Archives - Crown Indian Cuisine Windang",
+      "robots": {
+        "index": "noindex",
+        "follow": "follow"
+      },
+      "og_locale": "en_US",
+      "og_type": "article",
+      "og_title": "best indian restaurant Archives - Crown Indian Cuisine Windang",
+      "og_url": "https://crownindianwindang.com.au/tag/best-indian-restaurant/",
+      "og_site_name": "Crown Indian Cuisine Windang",
+      "twitter_card": "summary_large_image",
+      "schema": {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "CollectionPage",
+            "@id": "https://crownindianwindang.com.au/tag/best-indian-restaurant/",
+            "url": "https://crownindianwindang.com.au/tag/best-indian-restaurant/",
+            "name": "best indian restaurant Archives - Crown Indian Cuisine Windang",
+            "isPartOf": {
+              "@id": "https://crownindianwindang.com.au/#website"
+            },
+            "breadcrumb": {
+              "@id": "https://crownindianwindang.com.au/tag/best-indian-restaurant/#breadcrumb"
+            },
+            "inLanguage": "en-US"
+          },
+          {
+            "@type": "BreadcrumbList",
+            "@id": "https://crownindianwindang.com.au/tag/best-indian-restaurant/#breadcrumb",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://crownindianwindang.com.au/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "best indian restaurant"
+              }
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://crownindianwindang.com.au/#website",
+            "url": "https://crownindianwindang.com.au/",
+            "name": "Crown Indian Cuisine Windang",
+            "description": "",
+            "publisher": {
+              "@id": "https://crownindianwindang.com.au/#organization"
+            },
+            "potentialAction": [
+              {
+                "@type": "SearchAction",
+                "target": {
+                  "@type": "EntryPoint",
+                  "urlTemplate": "https://crownindianwindang.com.au/?s={search_term_string}"
+                },
+                "query-input": {
+                  "@type": "PropertyValueSpecification",
+                  "valueRequired": true,
+                  "valueName": "search_term_string"
+                }
+              }
+            ],
+            "inLanguage": "en-US"
+          },
+          {
+            "@type": "Organization",
+            "@id": "https://crownindianwindang.com.au/#organization",
+            "name": "Crown Indian Cuisine Windang",
+            "url": "https://crownindianwindang.com.au/",
+            "logo": {
+              "@type": "ImageObject",
+              "inLanguage": "en-US",
+              "@id": "https://crownindianwindang.com.au/#/schema/logo/image/",
+              "url": "https://crownindianwindang.com.au/wp-content/uploads/2025/09/whislod.png",
+              "contentUrl": "https://crownindianwindang.com.au/wp-content/uploads/2025/09/whislod.png",
+              "width": 280,
+              "height": 160,
+              "caption": "Crown Indian Cuisine Windang"
+            },
+            "image": {
+              "@id": "https://crownindianwindang.com.au/#/schema/logo/image/"
+            },
+            "sameAs": [
+              "https://www.facebook.com/crownindianwindang",
+              "https://www.instagram.com/crownindianwindang/",
+              "https://www.youtube.com/@CrownIndianWindang"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": 14,
+    "name": "best indian restaurant in Windang",
+    "slug": "best-indian-restaurant-in-windang",
+    "description": "",
+    "count": 5,
+    "route": "/tag/best-indian-restaurant-in-windang/",
+    "url": "https://crownindianwindang.com.au/tag/best-indian-restaurant-in-windang/",
+    "seo": {
+      "title": "best indian restaurant in Windang Archives - Crown Indian Cuisine Windang",
+      "canonical": null,
+      "robots": "noindex, follow",
+      "description": null,
+      "meta": {
+        "viewport": "width=device-width, initial-scale=1",
+        "robots": "noindex, follow",
+        "generator": "Elementor 3.31.5; features: e_font_icon_svg, additional_custom_breakpoints, e_element_cache; settings: css_print_method-external, google_font-enabled, font_display-swap",
+        "msapplication-TileImage": "https://crownindianwindang.com.au/wp-content/uploads/2025/09/favnew.png"
+      },
+      "openGraph": {
+        "og:locale": "en_US",
+        "og:type": "article",
+        "og:title": "best indian restaurant in Windang Archives - Crown Indian Cuisine Windang",
+        "og:url": "https://crownindianwindang.com.au/tag/best-indian-restaurant-in-windang/",
+        "og:site_name": "Crown Indian Cuisine Windang"
+      },
+      "twitter": {
+        "twitter:card": "summary_large_image"
+      },
+      "links": {
+        "icon": [
+          "https://crownindianwindang.com.au/wp-content/uploads/2025/09/favnew.png",
+          "https://crownindianwindang.com.au/wp-content/uploads/2025/09/favnew.png"
+        ],
+        "apple-touch-icon": "https://crownindianwindang.com.au/wp-content/uploads/2025/09/favnew.png"
+      },
+      "jsonLd": [
+        {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "CollectionPage",
+              "@id": "https://crownindianwindang.com.au/tag/best-indian-restaurant-in-windang/",
+              "url": "https://crownindianwindang.com.au/tag/best-indian-restaurant-in-windang/",
+              "name": "best indian restaurant in Windang Archives - Crown Indian Cuisine Windang",
+              "isPartOf": {
+                "@id": "https://crownindianwindang.com.au/#website"
+              },
+              "primaryImageOfPage": {
+                "@id": "https://crownindianwindang.com.au/tag/best-indian-restaurant-in-windang/#primaryimage"
+              },
+              "image": {
+                "@id": "https://crownindianwindang.com.au/tag/best-indian-restaurant-in-windang/#primaryimage"
+              },
+              "thumbnailUrl": "https://crownindianwindang.com.au/wp-content/uploads/2025/12/Why-Does-Butter-Chicken-Vary-in-Taste-scaled.jpg",
+              "breadcrumb": {
+                "@id": "https://crownindianwindang.com.au/tag/best-indian-restaurant-in-windang/#breadcrumb"
+              },
+              "inLanguage": "en-US"
+            },
+            {
+              "@type": "ImageObject",
+              "inLanguage": "en-US",
+              "@id": "https://crownindianwindang.com.au/tag/best-indian-restaurant-in-windang/#primaryimage",
+              "url": "https://crownindianwindang.com.au/wp-content/uploads/2025/12/Why-Does-Butter-Chicken-Vary-in-Taste-scaled.jpg",
+              "contentUrl": "https://crownindianwindang.com.au/wp-content/uploads/2025/12/Why-Does-Butter-Chicken-Vary-in-Taste-scaled.jpg",
+              "width": 2560,
+              "height": 1440,
+              "caption": "Succulent butter chicken served at Crown Indian Cuisine Windang, known for its rich flavor and authentic Indian taste in a cozy setting."
+            },
+            {
+              "@type": "BreadcrumbList",
+              "@id": "https://crownindianwindang.com.au/tag/best-indian-restaurant-in-windang/#breadcrumb",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "name": "Home",
+                  "item": "https://crownindianwindang.com.au/"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 2,
+                  "name": "best indian restaurant in Windang"
+                }
+              ]
+            },
+            {
+              "@type": "WebSite",
+              "@id": "https://crownindianwindang.com.au/#website",
+              "url": "https://crownindianwindang.com.au/",
+              "name": "Crown Indian Cuisine Windang",
+              "description": "",
+              "publisher": {
+                "@id": "https://crownindianwindang.com.au/#organization"
+              },
+              "potentialAction": [
+                {
+                  "@type": "SearchAction",
+                  "target": {
+                    "@type": "EntryPoint",
+                    "urlTemplate": "https://crownindianwindang.com.au/?s={search_term_string}"
+                  },
+                  "query-input": {
+                    "@type": "PropertyValueSpecification",
+                    "valueRequired": true,
+                    "valueName": "search_term_string"
+                  }
+                }
+              ],
+              "inLanguage": "en-US"
+            },
+            {
+              "@type": "Organization",
+              "@id": "https://crownindianwindang.com.au/#organization",
+              "name": "Crown Indian Cuisine Windang",
+              "url": "https://crownindianwindang.com.au/",
+              "logo": {
+                "@type": "ImageObject",
+                "inLanguage": "en-US",
+                "@id": "https://crownindianwindang.com.au/#/schema/logo/image/",
+                "url": "https://crownindianwindang.com.au/wp-content/uploads/2025/09/whislod.png",
+                "contentUrl": "https://crownindianwindang.com.au/wp-content/uploads/2025/09/whislod.png",
+                "width": 280,
+                "height": 160,
+                "caption": "Crown Indian Cuisine Windang"
+              },
+              "image": {
+                "@id": "https://crownindianwindang.com.au/#/schema/logo/image/"
+              },
+              "sameAs": [
+                "https://www.facebook.com/crownindianwindang",
+                "https://www.instagram.com/crownindianwindang/",
+                "https://www.youtube.com/@CrownIndianWindang"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "yoastHeadJson": {
+      "title": "best indian restaurant in Windang Archives - Crown Indian Cuisine Windang",
+      "robots": {
+        "index": "noindex",
+        "follow": "follow"
+      },
+      "og_locale": "en_US",
+      "og_type": "article",
+      "og_title": "best indian restaurant in Windang Archives - Crown Indian Cuisine Windang",
+      "og_url": "https://crownindianwindang.com.au/tag/best-indian-restaurant-in-windang/",
+      "og_site_name": "Crown Indian Cuisine Windang",
+      "twitter_card": "summary_large_image",
+      "schema": {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "CollectionPage",
+            "@id": "https://crownindianwindang.com.au/tag/best-indian-restaurant-in-windang/",
+            "url": "https://crownindianwindang.com.au/tag/best-indian-restaurant-in-windang/",
+            "name": "best indian restaurant in Windang Archives - Crown Indian Cuisine Windang",
+            "isPartOf": {
+              "@id": "https://crownindianwindang.com.au/#website"
+            },
+            "breadcrumb": {
+              "@id": "https://crownindianwindang.com.au/tag/best-indian-restaurant-in-windang/#breadcrumb"
+            },
+            "inLanguage": "en-US"
+          },
+          {
+            "@type": "BreadcrumbList",
+            "@id": "https://crownindianwindang.com.au/tag/best-indian-restaurant-in-windang/#breadcrumb",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://crownindianwindang.com.au/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "best indian restaurant in Windang"
+              }
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://crownindianwindang.com.au/#website",
+            "url": "https://crownindianwindang.com.au/",
+            "name": "Crown Indian Cuisine Windang",
+            "description": "",
+            "publisher": {
+              "@id": "https://crownindianwindang.com.au/#organization"
+            },
+            "potentialAction": [
+              {
+                "@type": "SearchAction",
+                "target": {
+                  "@type": "EntryPoint",
+                  "urlTemplate": "https://crownindianwindang.com.au/?s={search_term_string}"
+                },
+                "query-input": {
+                  "@type": "PropertyValueSpecification",
+                  "valueRequired": true,
+                  "valueName": "search_term_string"
+                }
+              }
+            ],
+            "inLanguage": "en-US"
+          },
+          {
+            "@type": "Organization",
+            "@id": "https://crownindianwindang.com.au/#organization",
+            "name": "Crown Indian Cuisine Windang",
+            "url": "https://crownindianwindang.com.au/",
+            "logo": {
+              "@type": "ImageObject",
+              "inLanguage": "en-US",
+              "@id": "https://crownindianwindang.com.au/#/schema/logo/image/",
+              "url": "https://crownindianwindang.com.au/wp-content/uploads/2025/09/whislod.png",
+              "contentUrl": "https://crownindianwindang.com.au/wp-content/uploads/2025/09/whislod.png",
+              "width": 280,
+              "height": 160,
+              "caption": "Crown Indian Cuisine Windang"
+            },
+            "image": {
+              "@id": "https://crownindianwindang.com.au/#/schema/logo/image/"
+            },
+            "sameAs": [
+              "https://www.facebook.com/crownindianwindang",
+              "https://www.instagram.com/crownindianwindang/",
+              "https://www.youtube.com/@CrownIndianWindang"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": 13,
+    "name": "indian food",
+    "slug": "indian-food",
+    "description": "",
+    "count": 8,
+    "route": "/tag/indian-food/",
+    "url": "https://crownindianwindang.com.au/tag/indian-food/",
+    "seo": {
+      "title": "indian food Archives - Crown Indian Cuisine Windang",
+      "canonical": null,
+      "robots": "noindex, follow",
+      "description": null,
+      "meta": {
+        "viewport": "width=device-width, initial-scale=1",
+        "robots": "noindex, follow",
+        "generator": "Elementor 3.31.5; features: e_font_icon_svg, additional_custom_breakpoints, e_element_cache; settings: css_print_method-external, google_font-enabled, font_display-swap",
+        "msapplication-TileImage": "https://crownindianwindang.com.au/wp-content/uploads/2025/09/favnew.png"
+      },
+      "openGraph": {
+        "og:locale": "en_US",
+        "og:type": "article",
+        "og:title": "indian food Archives - Crown Indian Cuisine Windang",
+        "og:url": "https://crownindianwindang.com.au/tag/indian-food/",
+        "og:site_name": "Crown Indian Cuisine Windang"
+      },
+      "twitter": {
+        "twitter:card": "summary_large_image"
+      },
+      "links": {
+        "icon": [
+          "https://crownindianwindang.com.au/wp-content/uploads/2025/09/favnew.png",
+          "https://crownindianwindang.com.au/wp-content/uploads/2025/09/favnew.png"
+        ],
+        "apple-touch-icon": "https://crownindianwindang.com.au/wp-content/uploads/2025/09/favnew.png"
+      },
+      "jsonLd": [
+        {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "CollectionPage",
+              "@id": "https://crownindianwindang.com.au/tag/indian-food/",
+              "url": "https://crownindianwindang.com.au/tag/indian-food/",
+              "name": "indian food Archives - Crown Indian Cuisine Windang",
+              "isPartOf": {
+                "@id": "https://crownindianwindang.com.au/#website"
+              },
+              "primaryImageOfPage": {
+                "@id": "https://crownindianwindang.com.au/tag/indian-food/#primaryimage"
+              },
+              "image": {
+                "@id": "https://crownindianwindang.com.au/tag/indian-food/#primaryimage"
+              },
+              "thumbnailUrl": "https://crownindianwindang.com.au/wp-content/uploads/2026/12/First-Indian-Dinner-in-Windang-1.png",
+              "breadcrumb": {
+                "@id": "https://crownindianwindang.com.au/tag/indian-food/#breadcrumb"
+              },
+              "inLanguage": "en-US"
+            },
+            {
+              "@type": "ImageObject",
+              "inLanguage": "en-US",
+              "@id": "https://crownindianwindang.com.au/tag/indian-food/#primaryimage",
+              "url": "https://crownindianwindang.com.au/wp-content/uploads/2026/12/First-Indian-Dinner-in-Windang-1.png",
+              "contentUrl": "https://crownindianwindang.com.au/wp-content/uploads/2026/12/First-Indian-Dinner-in-Windang-1.png",
+              "width": 1672,
+              "height": 941,
+              "caption": "Explore what to order for your first Indian dinner in Windang, including curry, rice, naan, and samosas."
+            },
+            {
+              "@type": "BreadcrumbList",
+              "@id": "https://crownindianwindang.com.au/tag/indian-food/#breadcrumb",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "name": "Home",
+                  "item": "https://crownindianwindang.com.au/"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 2,
+                  "name": "indian food"
+                }
+              ]
+            },
+            {
+              "@type": "WebSite",
+              "@id": "https://crownindianwindang.com.au/#website",
+              "url": "https://crownindianwindang.com.au/",
+              "name": "Crown Indian Cuisine Windang",
+              "description": "",
+              "publisher": {
+                "@id": "https://crownindianwindang.com.au/#organization"
+              },
+              "potentialAction": [
+                {
+                  "@type": "SearchAction",
+                  "target": {
+                    "@type": "EntryPoint",
+                    "urlTemplate": "https://crownindianwindang.com.au/?s={search_term_string}"
+                  },
+                  "query-input": {
+                    "@type": "PropertyValueSpecification",
+                    "valueRequired": true,
+                    "valueName": "search_term_string"
+                  }
+                }
+              ],
+              "inLanguage": "en-US"
+            },
+            {
+              "@type": "Organization",
+              "@id": "https://crownindianwindang.com.au/#organization",
+              "name": "Crown Indian Cuisine Windang",
+              "url": "https://crownindianwindang.com.au/",
+              "logo": {
+                "@type": "ImageObject",
+                "inLanguage": "en-US",
+                "@id": "https://crownindianwindang.com.au/#/schema/logo/image/",
+                "url": "https://crownindianwindang.com.au/wp-content/uploads/2025/09/whislod.png",
+                "contentUrl": "https://crownindianwindang.com.au/wp-content/uploads/2025/09/whislod.png",
+                "width": 280,
+                "height": 160,
+                "caption": "Crown Indian Cuisine Windang"
+              },
+              "image": {
+                "@id": "https://crownindianwindang.com.au/#/schema/logo/image/"
+              },
+              "sameAs": [
+                "https://www.facebook.com/crownindianwindang",
+                "https://www.instagram.com/crownindianwindang/",
+                "https://www.youtube.com/@CrownIndianWindang"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "yoastHeadJson": {
+      "title": "indian food Archives - Crown Indian Cuisine Windang",
+      "robots": {
+        "index": "noindex",
+        "follow": "follow"
+      },
+      "og_locale": "en_US",
+      "og_type": "article",
+      "og_title": "indian food Archives - Crown Indian Cuisine Windang",
+      "og_url": "https://crownindianwindang.com.au/tag/indian-food/",
+      "og_site_name": "Crown Indian Cuisine Windang",
+      "twitter_card": "summary_large_image",
+      "schema": {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "CollectionPage",
+            "@id": "https://crownindianwindang.com.au/tag/indian-food/",
+            "url": "https://crownindianwindang.com.au/tag/indian-food/",
+            "name": "indian food Archives - Crown Indian Cuisine Windang",
+            "isPartOf": {
+              "@id": "https://crownindianwindang.com.au/#website"
+            },
+            "breadcrumb": {
+              "@id": "https://crownindianwindang.com.au/tag/indian-food/#breadcrumb"
+            },
+            "inLanguage": "en-US"
+          },
+          {
+            "@type": "BreadcrumbList",
+            "@id": "https://crownindianwindang.com.au/tag/indian-food/#breadcrumb",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://crownindianwindang.com.au/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "indian food"
+              }
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://crownindianwindang.com.au/#website",
+            "url": "https://crownindianwindang.com.au/",
+            "name": "Crown Indian Cuisine Windang",
+            "description": "",
+            "publisher": {
+              "@id": "https://crownindianwindang.com.au/#organization"
+            },
+            "potentialAction": [
+              {
+                "@type": "SearchAction",
+                "target": {
+                  "@type": "EntryPoint",
+                  "urlTemplate": "https://crownindianwindang.com.au/?s={search_term_string}"
+                },
+                "query-input": {
+                  "@type": "PropertyValueSpecification",
+                  "valueRequired": true,
+                  "valueName": "search_term_string"
+                }
+              }
+            ],
+            "inLanguage": "en-US"
+          },
+          {
+            "@type": "Organization",
+            "@id": "https://crownindianwindang.com.au/#organization",
+            "name": "Crown Indian Cuisine Windang",
+            "url": "https://crownindianwindang.com.au/",
+            "logo": {
+              "@type": "ImageObject",
+              "inLanguage": "en-US",
+              "@id": "https://crownindianwindang.com.au/#/schema/logo/image/",
+              "url": "https://crownindianwindang.com.au/wp-content/uploads/2025/09/whislod.png",
+              "contentUrl": "https://crownindianwindang.com.au/wp-content/uploads/2025/09/whislod.png",
+              "width": 280,
+              "height": 160,
+              "caption": "Crown Indian Cuisine Windang"
+            },
+            "image": {
+              "@id": "https://crownindianwindang.com.au/#/schema/logo/image/"
+            },
+            "sameAs": [
+              "https://www.facebook.com/crownindianwindang",
+              "https://www.instagram.com/crownindianwindang/",
+              "https://www.youtube.com/@CrownIndianWindang"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": 12,
+    "name": "indian restaurants",
+    "slug": "indian-restaurants",
+    "description": "",
+    "count": 4,
+    "route": "/tag/indian-restaurants/",
+    "url": "https://crownindianwindang.com.au/tag/indian-restaurants/",
+    "seo": {
+      "title": "indian restaurants Archives - Crown Indian Cuisine Windang",
+      "canonical": null,
+      "robots": "noindex, follow",
+      "description": null,
+      "meta": {
+        "viewport": "width=device-width, initial-scale=1",
+        "robots": "noindex, follow",
+        "generator": "Elementor 3.31.5; features: e_font_icon_svg, additional_custom_breakpoints, e_element_cache; settings: css_print_method-external, google_font-enabled, font_display-swap",
+        "msapplication-TileImage": "https://crownindianwindang.com.au/wp-content/uploads/2025/09/favnew.png"
+      },
+      "openGraph": {
+        "og:locale": "en_US",
+        "og:type": "article",
+        "og:title": "indian restaurants Archives - Crown Indian Cuisine Windang",
+        "og:url": "https://crownindianwindang.com.au/tag/indian-restaurants/",
+        "og:site_name": "Crown Indian Cuisine Windang"
+      },
+      "twitter": {
+        "twitter:card": "summary_large_image"
+      },
+      "links": {
+        "icon": [
+          "https://crownindianwindang.com.au/wp-content/uploads/2025/09/favnew.png",
+          "https://crownindianwindang.com.au/wp-content/uploads/2025/09/favnew.png"
+        ],
+        "apple-touch-icon": "https://crownindianwindang.com.au/wp-content/uploads/2025/09/favnew.png"
+      },
+      "jsonLd": [
+        {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "CollectionPage",
+              "@id": "https://crownindianwindang.com.au/tag/indian-restaurants/",
+              "url": "https://crownindianwindang.com.au/tag/indian-restaurants/",
+              "name": "indian restaurants Archives - Crown Indian Cuisine Windang",
+              "isPartOf": {
+                "@id": "https://crownindianwindang.com.au/#website"
+              },
+              "primaryImageOfPage": {
+                "@id": "https://crownindianwindang.com.au/tag/indian-restaurants/#primaryimage"
+              },
+              "image": {
+                "@id": "https://crownindianwindang.com.au/tag/indian-restaurants/#primaryimage"
+              },
+              "thumbnailUrl": "https://crownindianwindang.com.au/wp-content/uploads/2025/12/Why-Does-Butter-Chicken-Vary-in-Taste-scaled.jpg",
+              "breadcrumb": {
+                "@id": "https://crownindianwindang.com.au/tag/indian-restaurants/#breadcrumb"
+              },
+              "inLanguage": "en-US"
+            },
+            {
+              "@type": "ImageObject",
+              "inLanguage": "en-US",
+              "@id": "https://crownindianwindang.com.au/tag/indian-restaurants/#primaryimage",
+              "url": "https://crownindianwindang.com.au/wp-content/uploads/2025/12/Why-Does-Butter-Chicken-Vary-in-Taste-scaled.jpg",
+              "contentUrl": "https://crownindianwindang.com.au/wp-content/uploads/2025/12/Why-Does-Butter-Chicken-Vary-in-Taste-scaled.jpg",
+              "width": 2560,
+              "height": 1440,
+              "caption": "Succulent butter chicken served at Crown Indian Cuisine Windang, known for its rich flavor and authentic Indian taste in a cozy setting."
+            },
+            {
+              "@type": "BreadcrumbList",
+              "@id": "https://crownindianwindang.com.au/tag/indian-restaurants/#breadcrumb",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "name": "Home",
+                  "item": "https://crownindianwindang.com.au/"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 2,
+                  "name": "indian restaurants"
+                }
+              ]
+            },
+            {
+              "@type": "WebSite",
+              "@id": "https://crownindianwindang.com.au/#website",
+              "url": "https://crownindianwindang.com.au/",
+              "name": "Crown Indian Cuisine Windang",
+              "description": "",
+              "publisher": {
+                "@id": "https://crownindianwindang.com.au/#organization"
+              },
+              "potentialAction": [
+                {
+                  "@type": "SearchAction",
+                  "target": {
+                    "@type": "EntryPoint",
+                    "urlTemplate": "https://crownindianwindang.com.au/?s={search_term_string}"
+                  },
+                  "query-input": {
+                    "@type": "PropertyValueSpecification",
+                    "valueRequired": true,
+                    "valueName": "search_term_string"
+                  }
+                }
+              ],
+              "inLanguage": "en-US"
+            },
+            {
+              "@type": "Organization",
+              "@id": "https://crownindianwindang.com.au/#organization",
+              "name": "Crown Indian Cuisine Windang",
+              "url": "https://crownindianwindang.com.au/",
+              "logo": {
+                "@type": "ImageObject",
+                "inLanguage": "en-US",
+                "@id": "https://crownindianwindang.com.au/#/schema/logo/image/",
+                "url": "https://crownindianwindang.com.au/wp-content/uploads/2025/09/whislod.png",
+                "contentUrl": "https://crownindianwindang.com.au/wp-content/uploads/2025/09/whislod.png",
+                "width": 280,
+                "height": 160,
+                "caption": "Crown Indian Cuisine Windang"
+              },
+              "image": {
+                "@id": "https://crownindianwindang.com.au/#/schema/logo/image/"
+              },
+              "sameAs": [
+                "https://www.facebook.com/crownindianwindang",
+                "https://www.instagram.com/crownindianwindang/",
+                "https://www.youtube.com/@CrownIndianWindang"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "yoastHeadJson": {
+      "title": "indian restaurants Archives - Crown Indian Cuisine Windang",
+      "robots": {
+        "index": "noindex",
+        "follow": "follow"
+      },
+      "og_locale": "en_US",
+      "og_type": "article",
+      "og_title": "indian restaurants Archives - Crown Indian Cuisine Windang",
+      "og_url": "https://crownindianwindang.com.au/tag/indian-restaurants/",
+      "og_site_name": "Crown Indian Cuisine Windang",
+      "twitter_card": "summary_large_image",
+      "schema": {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "CollectionPage",
+            "@id": "https://crownindianwindang.com.au/tag/indian-restaurants/",
+            "url": "https://crownindianwindang.com.au/tag/indian-restaurants/",
+            "name": "indian restaurants Archives - Crown Indian Cuisine Windang",
+            "isPartOf": {
+              "@id": "https://crownindianwindang.com.au/#website"
+            },
+            "breadcrumb": {
+              "@id": "https://crownindianwindang.com.au/tag/indian-restaurants/#breadcrumb"
+            },
+            "inLanguage": "en-US"
+          },
+          {
+            "@type": "BreadcrumbList",
+            "@id": "https://crownindianwindang.com.au/tag/indian-restaurants/#breadcrumb",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://crownindianwindang.com.au/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "indian restaurants"
+              }
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://crownindianwindang.com.au/#website",
+            "url": "https://crownindianwindang.com.au/",
+            "name": "Crown Indian Cuisine Windang",
+            "description": "",
+            "publisher": {
+              "@id": "https://crownindianwindang.com.au/#organization"
+            },
+            "potentialAction": [
+              {
+                "@type": "SearchAction",
+                "target": {
+                  "@type": "EntryPoint",
+                  "urlTemplate": "https://crownindianwindang.com.au/?s={search_term_string}"
+                },
+                "query-input": {
+                  "@type": "PropertyValueSpecification",
+                  "valueRequired": true,
+                  "valueName": "search_term_string"
+                }
+              }
+            ],
+            "inLanguage": "en-US"
+          },
+          {
+            "@type": "Organization",
+            "@id": "https://crownindianwindang.com.au/#organization",
+            "name": "Crown Indian Cuisine Windang",
+            "url": "https://crownindianwindang.com.au/",
+            "logo": {
+              "@type": "ImageObject",
+              "inLanguage": "en-US",
+              "@id": "https://crownindianwindang.com.au/#/schema/logo/image/",
+              "url": "https://crownindianwindang.com.au/wp-content/uploads/2025/09/whislod.png",
+              "contentUrl": "https://crownindianwindang.com.au/wp-content/uploads/2025/09/whislod.png",
+              "width": 280,
+              "height": 160,
+              "caption": "Crown Indian Cuisine Windang"
+            },
+            "image": {
+              "@id": "https://crownindianwindang.com.au/#/schema/logo/image/"
+            },
+            "sameAs": [
+              "https://www.facebook.com/crownindianwindang",
+              "https://www.instagram.com/crownindianwindang/",
+              "https://www.youtube.com/@CrownIndianWindang"
+            ]
+          }
+        ]
+      }
+    }
+  }
+]

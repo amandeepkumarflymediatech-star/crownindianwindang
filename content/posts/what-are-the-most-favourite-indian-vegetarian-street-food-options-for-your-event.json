@@ -1,0 +1,545 @@
+{
+  "id": 1679,
+  "slug": "what-are-the-most-favourite-indian-vegetarian-street-food-options-for-your-event",
+  "route": "/what-are-the-most-favourite-indian-vegetarian-street-food-options-for-your-event/",
+  "url": "https://crownindianwindang.com.au/what-are-the-most-favourite-indian-vegetarian-street-food-options-for-your-event/",
+  "date": "2026-05-06T07:31:18",
+  "dateGmt": "2026-05-06T07:31:18",
+  "modified": "2026-05-22T06:23:09",
+  "modifiedGmt": "2026-05-22T06:23:09",
+  "wpTitle": "What Are The Most Favourite Indian Vegetarian Street Food Options For Your Event?",
+  "excerptHtml": "<p>Indian Cuisine is rich with numerous flavours. Its flavourful dishes, which are passed on from generations with a traditional touch, are nowadays served with a blend of modern flavours and are vividly known as Indian street food. These are popular all over the world and are known for their spices, aroma, and variety, as no [&hellip;]</p>\n",
+  "excerptText": "Indian Cuisine is rich with numerous flavours. Its flavourful dishes, which are passed on from generations with a traditional touch, are nowadays served with a blend of modern flavours and are vividly known as Indian street food. These are popular all over the world and are known for their spices, aroma, and variety, as no […]",
+  "author": {
+    "id": 1,
+    "name": "admin",
+    "slug": "admin_79tmk8fe"
+  },
+  "categories": [
+    {
+      "id": 10,
+      "name": "Indian Restaurant",
+      "slug": "indian-restaurant"
+    }
+  ],
+  "tags": [],
+  "featuredImage": {
+    "id": 1685,
+    "url": "https://crownindianwindang.com.au/wp-content/uploads/2026/05/Brown-Elegant-Food-Menu-Banner-1-1.png",
+    "alt": "Indian vegetarian street food platter with samosas, chutneys, and spicy snacks. Perfect for events a.",
+    "width": 1280,
+    "height": 720
+  },
+  "seo": {
+    "title": "Most Popular Indian Vegetarian Street Food Options for Events - Crown Indian Cuisine Windang",
+    "canonical": "https://crownindianwindang.com.au/what-are-the-most-favourite-indian-vegetarian-street-food-options-for-your-event/",
+    "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+    "description": "Discover the favorite Indian vegetarian street foods that add flavor, variety, and excitement to any event or celebration.",
+    "meta": {
+      "viewport": "width=device-width, initial-scale=1",
+      "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+      "description": "Discover the favorite Indian vegetarian street foods that add flavor, variety, and excitement to any event or celebration.",
+      "author": "admin",
+      "generator": "Elementor 3.31.5; features: e_font_icon_svg, additional_custom_breakpoints, e_element_cache; settings: css_print_method-external, google_font-enabled, font_display-swap",
+      "msapplication-TileImage": "https://crownindianwindang.com.au/wp-content/uploads/2025/09/favnew.png"
+    },
+    "openGraph": {
+      "og:locale": "en_US",
+      "og:type": "article",
+      "og:title": "Most Popular Indian Vegetarian Street Food Options for Events - Crown Indian Cuisine Windang",
+      "og:description": "Discover the favorite Indian vegetarian street foods that add flavor, variety, and excitement to any event or celebration.",
+      "og:url": "https://crownindianwindang.com.au/what-are-the-most-favourite-indian-vegetarian-street-food-options-for-your-event/",
+      "og:site_name": "Crown Indian Cuisine Windang",
+      "article:publisher": "https://www.facebook.com/crownindianwindang",
+      "article:published_time": "2026-05-06T07:31:18+00:00",
+      "article:modified_time": "2026-05-22T06:23:09+00:00",
+      "og:image": "https://crownindianwindang.com.au/wp-content/uploads/2026/05/Brown-Elegant-Food-Menu-Banner-1-1.png",
+      "og:image:width": "1280",
+      "og:image:height": "720",
+      "og:image:type": "image/png"
+    },
+    "twitter": {
+      "twitter:card": "summary_large_image",
+      "twitter:label1": "Written by",
+      "twitter:data1": "admin",
+      "twitter:label2": "Est. reading time",
+      "twitter:data2": "4 minutes"
+    },
+    "links": {
+      "canonical": "https://crownindianwindang.com.au/what-are-the-most-favourite-indian-vegetarian-street-food-options-for-your-event/",
+      "icon": [
+        "https://crownindianwindang.com.au/wp-content/uploads/2025/09/favnew.png",
+        "https://crownindianwindang.com.au/wp-content/uploads/2025/09/favnew.png"
+      ],
+      "apple-touch-icon": "https://crownindianwindang.com.au/wp-content/uploads/2025/09/favnew.png"
+    },
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "Article",
+            "@id": "https://crownindianwindang.com.au/what-are-the-most-favourite-indian-vegetarian-street-food-options-for-your-event/#article",
+            "isPartOf": {
+              "@id": "https://crownindianwindang.com.au/what-are-the-most-favourite-indian-vegetarian-street-food-options-for-your-event/"
+            },
+            "author": {
+              "name": "admin",
+              "@id": "https://crownindianwindang.com.au/#/schema/person/58afb82a2d5e4fcf8664652c3e50338d"
+            },
+            "headline": "What Are The Most Favourite Indian Vegetarian Street Food Options For Your Event?",
+            "datePublished": "2026-05-06T07:31:18+00:00",
+            "dateModified": "2026-05-22T06:23:09+00:00",
+            "mainEntityOfPage": {
+              "@id": "https://crownindianwindang.com.au/what-are-the-most-favourite-indian-vegetarian-street-food-options-for-your-event/"
+            },
+            "wordCount": 870,
+            "commentCount": 0,
+            "publisher": {
+              "@id": "https://crownindianwindang.com.au/#organization"
+            },
+            "image": {
+              "@id": "https://crownindianwindang.com.au/what-are-the-most-favourite-indian-vegetarian-street-food-options-for-your-event/#primaryimage"
+            },
+            "thumbnailUrl": "https://crownindianwindang.com.au/wp-content/uploads/2026/05/Brown-Elegant-Food-Menu-Banner-1-1.png",
+            "articleSection": [
+              "Indian Restaurant"
+            ],
+            "inLanguage": "en-US",
+            "potentialAction": [
+              {
+                "@type": "CommentAction",
+                "name": "Comment",
+                "target": [
+                  "https://crownindianwindang.com.au/what-are-the-most-favourite-indian-vegetarian-street-food-options-for-your-event/#respond"
+                ]
+              }
+            ]
+          },
+          {
+            "@type": "WebPage",
+            "@id": "https://crownindianwindang.com.au/what-are-the-most-favourite-indian-vegetarian-street-food-options-for-your-event/",
+            "url": "https://crownindianwindang.com.au/what-are-the-most-favourite-indian-vegetarian-street-food-options-for-your-event/",
+            "name": "Most Popular Indian Vegetarian Street Food Options for Events - Crown Indian Cuisine Windang",
+            "isPartOf": {
+              "@id": "https://crownindianwindang.com.au/#website"
+            },
+            "primaryImageOfPage": {
+              "@id": "https://crownindianwindang.com.au/what-are-the-most-favourite-indian-vegetarian-street-food-options-for-your-event/#primaryimage"
+            },
+            "image": {
+              "@id": "https://crownindianwindang.com.au/what-are-the-most-favourite-indian-vegetarian-street-food-options-for-your-event/#primaryimage"
+            },
+            "thumbnailUrl": "https://crownindianwindang.com.au/wp-content/uploads/2026/05/Brown-Elegant-Food-Menu-Banner-1-1.png",
+            "datePublished": "2026-05-06T07:31:18+00:00",
+            "dateModified": "2026-05-22T06:23:09+00:00",
+            "description": "Discover the favorite Indian vegetarian street foods that add flavor, variety, and excitement to any event or celebration.",
+            "breadcrumb": {
+              "@id": "https://crownindianwindang.com.au/what-are-the-most-favourite-indian-vegetarian-street-food-options-for-your-event/#breadcrumb"
+            },
+            "inLanguage": "en-US",
+            "potentialAction": [
+              {
+                "@type": "ReadAction",
+                "target": [
+                  "https://crownindianwindang.com.au/what-are-the-most-favourite-indian-vegetarian-street-food-options-for-your-event/"
+                ]
+              }
+            ]
+          },
+          {
+            "@type": "ImageObject",
+            "inLanguage": "en-US",
+            "@id": "https://crownindianwindang.com.au/what-are-the-most-favourite-indian-vegetarian-street-food-options-for-your-event/#primaryimage",
+            "url": "https://crownindianwindang.com.au/wp-content/uploads/2026/05/Brown-Elegant-Food-Menu-Banner-1-1.png",
+            "contentUrl": "https://crownindianwindang.com.au/wp-content/uploads/2026/05/Brown-Elegant-Food-Menu-Banner-1-1.png",
+            "width": 1280,
+            "height": 720,
+            "caption": "Enjoy a variety of Indian vegetarian street foods like samosas, chutneys, and spicy snacks at Crown Indian Windang. Ideal for events."
+          },
+          {
+            "@type": "BreadcrumbList",
+            "@id": "https://crownindianwindang.com.au/what-are-the-most-favourite-indian-vegetarian-street-food-options-for-your-event/#breadcrumb",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://crownindianwindang.com.au/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "What Are The Most Favourite Indian Vegetarian Street Food Options For Your Event?"
+              }
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://crownindianwindang.com.au/#website",
+            "url": "https://crownindianwindang.com.au/",
+            "name": "Crown Indian Cuisine Windang",
+            "description": "",
+            "publisher": {
+              "@id": "https://crownindianwindang.com.au/#organization"
+            },
+            "potentialAction": [
+              {
+                "@type": "SearchAction",
+                "target": {
+                  "@type": "EntryPoint",
+                  "urlTemplate": "https://crownindianwindang.com.au/?s={search_term_string}"
+                },
+                "query-input": {
+                  "@type": "PropertyValueSpecification",
+                  "valueRequired": true,
+                  "valueName": "search_term_string"
+                }
+              }
+            ],
+            "inLanguage": "en-US"
+          },
+          {
+            "@type": "Organization",
+            "@id": "https://crownindianwindang.com.au/#organization",
+            "name": "Crown Indian Cuisine Windang",
+            "url": "https://crownindianwindang.com.au/",
+            "logo": {
+              "@type": "ImageObject",
+              "inLanguage": "en-US",
+              "@id": "https://crownindianwindang.com.au/#/schema/logo/image/",
+              "url": "https://crownindianwindang.com.au/wp-content/uploads/2025/09/whislod.png",
+              "contentUrl": "https://crownindianwindang.com.au/wp-content/uploads/2025/09/whislod.png",
+              "width": 280,
+              "height": 160,
+              "caption": "Crown Indian Cuisine Windang"
+            },
+            "image": {
+              "@id": "https://crownindianwindang.com.au/#/schema/logo/image/"
+            },
+            "sameAs": [
+              "https://www.facebook.com/crownindianwindang",
+              "https://www.instagram.com/crownindianwindang/",
+              "https://www.youtube.com/@CrownIndianWindang"
+            ]
+          },
+          {
+            "@type": "Person",
+            "@id": "https://crownindianwindang.com.au/#/schema/person/58afb82a2d5e4fcf8664652c3e50338d",
+            "name": "admin",
+            "image": {
+              "@type": "ImageObject",
+              "inLanguage": "en-US",
+              "@id": "https://crownindianwindang.com.au/wp-content/litespeed/avatar/36d01b5a7e6c9204a34bcf2fa1a4d3e2.jpg?ver=1797706579",
+              "url": "https://crownindianwindang.com.au/wp-content/litespeed/avatar/36d01b5a7e6c9204a34bcf2fa1a4d3e2.jpg?ver=1797706579",
+              "contentUrl": "https://crownindianwindang.com.au/wp-content/litespeed/avatar/36d01b5a7e6c9204a34bcf2fa1a4d3e2.jpg?ver=1797706579",
+              "caption": "admin"
+            },
+            "sameAs": [
+              "https://mittalforgings.in/crown02"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "yoastHeadJson": {
+    "title": "Most Popular Indian Vegetarian Street Food Options for Events - Crown Indian Cuisine Windang",
+    "description": "Discover the favorite Indian vegetarian street foods that add flavor, variety, and excitement to any event or celebration.",
+    "robots": {
+      "index": "index",
+      "follow": "follow",
+      "max-snippet": "max-snippet:-1",
+      "max-image-preview": "max-image-preview:large",
+      "max-video-preview": "max-video-preview:-1"
+    },
+    "canonical": "https://crownindianwindang.com.au/what-are-the-most-favourite-indian-vegetarian-street-food-options-for-your-event/",
+    "og_locale": "en_US",
+    "og_type": "article",
+    "og_title": "Most Popular Indian Vegetarian Street Food Options for Events - Crown Indian Cuisine Windang",
+    "og_description": "Discover the favorite Indian vegetarian street foods that add flavor, variety, and excitement to any event or celebration.",
+    "og_url": "https://crownindianwindang.com.au/what-are-the-most-favourite-indian-vegetarian-street-food-options-for-your-event/",
+    "og_site_name": "Crown Indian Cuisine Windang",
+    "article_publisher": "https://www.facebook.com/crownindianwindang",
+    "article_published_time": "2026-05-06T07:31:18+00:00",
+    "article_modified_time": "2026-05-22T06:23:09+00:00",
+    "og_image": [
+      {
+        "width": 1280,
+        "height": 720,
+        "url": "https://crownindianwindang.com.au/wp-content/uploads/2026/05/Brown-Elegant-Food-Menu-Banner-1-1.png",
+        "type": "image/png"
+      }
+    ],
+    "author": "admin",
+    "twitter_card": "summary_large_image",
+    "twitter_misc": {
+      "Written by": "admin",
+      "Est. reading time": "4 minutes"
+    },
+    "schema": {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Article",
+          "@id": "https://crownindianwindang.com.au/what-are-the-most-favourite-indian-vegetarian-street-food-options-for-your-event/#article",
+          "isPartOf": {
+            "@id": "https://crownindianwindang.com.au/what-are-the-most-favourite-indian-vegetarian-street-food-options-for-your-event/"
+          },
+          "author": {
+            "name": "admin",
+            "@id": "https://crownindianwindang.com.au/#/schema/person/58afb82a2d5e4fcf8664652c3e50338d"
+          },
+          "headline": "What Are The Most Favourite Indian Vegetarian Street Food Options For Your Event?",
+          "datePublished": "2026-05-06T07:31:18+00:00",
+          "dateModified": "2026-05-22T06:23:09+00:00",
+          "mainEntityOfPage": {
+            "@id": "https://crownindianwindang.com.au/what-are-the-most-favourite-indian-vegetarian-street-food-options-for-your-event/"
+          },
+          "wordCount": 870,
+          "commentCount": 0,
+          "publisher": {
+            "@id": "https://crownindianwindang.com.au/#organization"
+          },
+          "image": {
+            "@id": "https://crownindianwindang.com.au/what-are-the-most-favourite-indian-vegetarian-street-food-options-for-your-event/#primaryimage"
+          },
+          "thumbnailUrl": "https://crownindianwindang.com.au/wp-content/uploads/2026/05/Brown-Elegant-Food-Menu-Banner-1-1.png",
+          "articleSection": [
+            "Indian Restaurant"
+          ],
+          "inLanguage": "en-US",
+          "potentialAction": [
+            {
+              "@type": "CommentAction",
+              "name": "Comment",
+              "target": [
+                "https://crownindianwindang.com.au/what-are-the-most-favourite-indian-vegetarian-street-food-options-for-your-event/#respond"
+              ]
+            }
+          ]
+        },
+        {
+          "@type": "WebPage",
+          "@id": "https://crownindianwindang.com.au/what-are-the-most-favourite-indian-vegetarian-street-food-options-for-your-event/",
+          "url": "https://crownindianwindang.com.au/what-are-the-most-favourite-indian-vegetarian-street-food-options-for-your-event/",
+          "name": "Most Popular Indian Vegetarian Street Food Options for Events - Crown Indian Cuisine Windang",
+          "isPartOf": {
+            "@id": "https://crownindianwindang.com.au/#website"
+          },
+          "primaryImageOfPage": {
+            "@id": "https://crownindianwindang.com.au/what-are-the-most-favourite-indian-vegetarian-street-food-options-for-your-event/#primaryimage"
+          },
+          "image": {
+            "@id": "https://crownindianwindang.com.au/what-are-the-most-favourite-indian-vegetarian-street-food-options-for-your-event/#primaryimage"
+          },
+          "thumbnailUrl": "https://crownindianwindang.com.au/wp-content/uploads/2026/05/Brown-Elegant-Food-Menu-Banner-1-1.png",
+          "datePublished": "2026-05-06T07:31:18+00:00",
+          "dateModified": "2026-05-22T06:23:09+00:00",
+          "description": "Discover the favorite Indian vegetarian street foods that add flavor, variety, and excitement to any event or celebration.",
+          "breadcrumb": {
+            "@id": "https://crownindianwindang.com.au/what-are-the-most-favourite-indian-vegetarian-street-food-options-for-your-event/#breadcrumb"
+          },
+          "inLanguage": "en-US",
+          "potentialAction": [
+            {
+              "@type": "ReadAction",
+              "target": [
+                "https://crownindianwindang.com.au/what-are-the-most-favourite-indian-vegetarian-street-food-options-for-your-event/"
+              ]
+            }
+          ]
+        },
+        {
+          "@type": "ImageObject",
+          "inLanguage": "en-US",
+          "@id": "https://crownindianwindang.com.au/what-are-the-most-favourite-indian-vegetarian-street-food-options-for-your-event/#primaryimage",
+          "url": "https://crownindianwindang.com.au/wp-content/uploads/2026/05/Brown-Elegant-Food-Menu-Banner-1-1.png",
+          "contentUrl": "https://crownindianwindang.com.au/wp-content/uploads/2026/05/Brown-Elegant-Food-Menu-Banner-1-1.png",
+          "width": 1280,
+          "height": 720,
+          "caption": "Enjoy a variety of Indian vegetarian street foods like samosas, chutneys, and spicy snacks at Crown Indian Windang. Ideal for events."
+        },
+        {
+          "@type": "BreadcrumbList",
+          "@id": "https://crownindianwindang.com.au/what-are-the-most-favourite-indian-vegetarian-street-food-options-for-your-event/#breadcrumb",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://crownindianwindang.com.au/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "What Are The Most Favourite Indian Vegetarian Street Food Options For Your Event?"
+            }
+          ]
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://crownindianwindang.com.au/#website",
+          "url": "https://crownindianwindang.com.au/",
+          "name": "Crown Indian Cuisine Windang",
+          "description": "",
+          "publisher": {
+            "@id": "https://crownindianwindang.com.au/#organization"
+          },
+          "potentialAction": [
+            {
+              "@type": "SearchAction",
+              "target": {
+                "@type": "EntryPoint",
+                "urlTemplate": "https://crownindianwindang.com.au/?s={search_term_string}"
+              },
+              "query-input": {
+                "@type": "PropertyValueSpecification",
+                "valueRequired": true,
+                "valueName": "search_term_string"
+              }
+            }
+          ],
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "Organization",
+          "@id": "https://crownindianwindang.com.au/#organization",
+          "name": "Crown Indian Cuisine Windang",
+          "url": "https://crownindianwindang.com.au/",
+          "logo": {
+            "@type": "ImageObject",
+            "inLanguage": "en-US",
+            "@id": "https://crownindianwindang.com.au/#/schema/logo/image/",
+            "url": "https://crownindianwindang.com.au/wp-content/uploads/2025/09/whislod.png",
+            "contentUrl": "https://crownindianwindang.com.au/wp-content/uploads/2025/09/whislod.png",
+            "width": 280,
+            "height": 160,
+            "caption": "Crown Indian Cuisine Windang"
+          },
+          "image": {
+            "@id": "https://crownindianwindang.com.au/#/schema/logo/image/"
+          },
+          "sameAs": [
+            "https://www.facebook.com/crownindianwindang",
+            "https://www.instagram.com/crownindianwindang/",
+            "https://www.youtube.com/@CrownIndianWindang"
+          ]
+        },
+        {
+          "@type": "Person",
+          "@id": "https://crownindianwindang.com.au/#/schema/person/58afb82a2d5e4fcf8664652c3e50338d",
+          "name": "admin",
+          "image": {
+            "@type": "ImageObject",
+            "inLanguage": "en-US",
+            "@id": "https://crownindianwindang.com.au/wp-content/litespeed/avatar/36d01b5a7e6c9204a34bcf2fa1a4d3e2.jpg?ver=1797706579",
+            "url": "https://crownindianwindang.com.au/wp-content/litespeed/avatar/36d01b5a7e6c9204a34bcf2fa1a4d3e2.jpg?ver=1797706579",
+            "contentUrl": "https://crownindianwindang.com.au/wp-content/litespeed/avatar/36d01b5a7e6c9204a34bcf2fa1a4d3e2.jpg?ver=1797706579",
+            "caption": "admin"
+          },
+          "sameAs": [
+            "https://mittalforgings.in/crown02"
+          ]
+        }
+      ]
+    }
+  },
+  "headings": [
+    {
+      "level": "h2",
+      "text": "Contact Us"
+    },
+    {
+      "level": "h1",
+      "text": "What Are The Most Favourite Indian Vegetarian Street Food Options For Your Event?"
+    },
+    {
+      "level": "h2",
+      "text": "List of all mouthwatering Indian street food options"
+    },
+    {
+      "level": "h3",
+      "text": "Conclusion"
+    },
+    {
+      "level": "h4",
+      "text": "Faqs"
+    }
+  ],
+  "content": {
+    "wpRenderedHtml": "\n<p class=\"wp-block-paragraph\">Indian Cuisine is rich with numerous flavours. Its flavourful dishes, which are passed on from generations with a traditional touch, are nowadays served with a blend of modern flavours and are vividly known as Indian street food. These are popular all over the world and are known for their spices, aroma, and variety, as no other country has these vast food options, especially in vegetarian eating. The combination of unique cooking techniques with fresh ingredients and bold spices has created an unbeatable experience that is shared across borders. It is quite difficult to select the most favourite Indian vegetarian street food options, especially for an event, since all the dishes have something worthy enough to be experienced at least once in a lifetime. These street food dishes are loved and encouraged everywhere around the world, such as Aloo tikki Chaat, Pani Puri, Dahi Puri, Samosa Chaat, Papdi Chaat, and even more. To know more about what makes these dishes favourites and why they deserve to be the spotlight of your event, make sure to go through this blog, which highlights the most favourite Indian vegetarian street food that one should never miss.</p>\n\n\n\n<h2 class=\"wp-block-heading\"><strong>List of all mouthwatering Indian street food options</strong></h2>\n\n\n\n<p class=\"wp-block-paragraph\">If someone wants to understand or present the culture and tradition of a place, it should begin with the food, which makes all the other factors well-prepared. It includes professional food preparation, service of the food, selection of vegetables, fruits and species, and above all, maintenance of hygiene. All of these factors are important to consider before adding any dish to your event list. Whether you are someone who is a vegetarian or someone genuinely looking for vegetarian Indian street food options, the following list is meant to be read by you.&nbsp;&nbsp;</p>\n\n\n\n<p class=\"wp-block-paragraph\"><strong>Aloo Tikki Chaat: </strong>It is one of the most popular and favourite North Indian street foods. It is meant to be crispy with the fried potato patties topped with spicy, tangy chutneys, sweet yoghurt, and garnished with fresh coriander. Since it&#8217;s a complete blend of hot, crispy, tangy and spicy, it is a perfect solution for food cravings when one wants something unique.</p>\n\n\n\n<p class=\"wp-block-paragraph\"><strong>Pani Puri: </strong>It is also known as Golgappa and has multiple names for different locations. The key ingredients include a puffed fried semolina crisp filled with boiled potatoes, chick peas and served with tamarind, mint water. What makes it worthy to try is its flavourful water, which is eye-opening and refreshing in a tiring event. This flavourful water is often considered good for digestion.&nbsp;</p>\n\n\n\n<p class=\"wp-block-paragraph\"><strong>Dahi Puri: </strong>It is a<strong> </strong>puffed fried semolina crisp filled with boiled potatoes, chick peas and served with tamarind and yoghurt. It is a good option for those who don&#8217;t prefer simple and authentic taste. It does not contain any crispy items. Hence, making it perfect for people with soft preferences.&nbsp;</p>\n\n\n\n<p class=\"wp-block-paragraph\"><strong>Papdi Chaat:</strong> It makes itself unique from other street food items with its homemade crispy crackers. They are added with sweet yoghurt, tamarind and mint sauce. It is known for its spicy and crispy blend. It is not an extension of any other chaat, because every element of this item makes it entirely unique, which is why it is difficult to neglect any dish from the favourites, because somehow you miss a taste.&nbsp;</p>\n\n\n\n<p class=\"wp-block-paragraph\"><strong>Samosa Chaat: </strong>Most of the people with different nationalities are familiar with samosas, which are short pocket pastry filled with vegetables and spices, served with mint sauce. But still, a smaller number of people are familiar with what samosa chaat actually is. Samosa Chaat makes samosas filled with vegetables and spices, served with mint sauce. This makes a combination loved by the majority of Indian people.&nbsp;</p>\n\n\n\n<h3 class=\"wp-block-heading\"><strong>Conclusion</strong></h3>\n\n\n\n<p class=\"wp-block-paragraph\">Indian street foods are meant to be fresh and served with the feeling of a comforting food served at home. These food items are something that can be best explained with taste and not entirely by words. To make these food items the spotlight of your event requires a proper catering service that will give you exceptional taste, food service, and freshly prepared dishes with love, as explained in the above pointers, and most importantly, a well-maintained hygiene is what most people fail at. If you are looking for the most tasty Indian vegetarian street food to become the star of your event, you can consider connecting with the Crown Indian Cuisine Windang. Our expert, Sandeep, will ensure that you get the service as promised and make Indian Cuisine one of the tastiest cravings for you.</p>\n\n\n\n<h4 class=\"wp-block-heading\"><strong>Faqs</strong></h4>\n\n\n\n<ol class=\"wp-block-list\">\n<li><strong>Can I consider Indian street food healthy?</strong></li>\n</ol>\n\n\n\n<p class=\"wp-block-paragraph\">Yes, the best Indian restaurant will provide dishes prepared with fresh vegetables, followed by well-maintained hygiene. Indian street food is not unhealthy, but the amount of freshness every ingredient carries may vary. Hence, choose the best Indian restaurant in Australia.&nbsp;</p>\n\n\n\n<ol start=\"2\" class=\"wp-block-list\">\n<li><strong>Are all Indian street food items spicy? </strong></li>\n</ol>\n\n\n\n<p class=\"wp-block-paragraph\">No, not all the food items are spicy in Indian Cuisine. Although it is known for its rich spices, it is also used for aromas, texture, and other flavours. Additionally, there are food items like Dahi Puri, Pani Puri and others which are loved for their tanginess.</p>\n",
+    "liveMainHtml": "<div class=\"elementor-element elementor-element-2b4230e e-flex e-con-boxed e-con e-parent\" data-id=\"2b4230e\" data-element_type=\"container\" data-settings=\"{&quot;background_background&quot;:&quot;classic&quot;}\"><div class=\"e-con-inner\"></div></div><div class=\"elementor-element elementor-element-4c99c263 e-flex e-con-boxed e-con e-parent\" data-id=\"4c99c263\" data-element_type=\"container\"><div class=\"e-con-inner\"><div class=\"elementor-element elementor-element-33cb3df e-con-full e-flex e-con e-child\" data-id=\"33cb3df\" data-element_type=\"container\"><div class=\"elementor-element elementor-element-f9fb667 e-con-full e-flex e-con e-child\" data-id=\"f9fb667\" data-element_type=\"container\"><div class=\"elementor-element elementor-element-2cbc1b4d e-con-full e-flex e-con e-child\" data-id=\"2cbc1b4d\" data-element_type=\"container\" data-settings=\"{&quot;background_background&quot;:&quot;classic&quot;}\"><div class=\"elementor-element elementor-element-4da18246 elementor-widget elementor-widget-heading\" data-id=\"4da18246\" data-element_type=\"widget\" data-widget_type=\"heading.default\"><h2 class=\"elementor-heading-title elementor-size-default\">Contact Us</h2></div><div class=\"elementor-element elementor-element-7a55fac7 elementor-widget elementor-widget-shortcode\" data-id=\"7a55fac7\" data-element_type=\"widget\" data-widget_type=\"shortcode.default\"><div class=\"elementor-shortcode\"><div class=\"wpcf7 no-js\" id=\"wpcf7-f388-p1679-o1\" lang=\"en-US\" dir=\"ltr\" data-wpcf7-id=\"388\"><div class=\"screen-reader-response\"><p role=\"status\" aria-live=\"polite\" aria-atomic=\"true\"></p><ul></ul></div><form action=\"/what-are-the-most-favourite-indian-vegetarian-street-food-options-for-your-event/#wpcf7-f388-p1679-o1\" method=\"post\" class=\"wpcf7-form init\" aria-label=\"Contact form\" novalidate=\"novalidate\" data-status=\"init\"><fieldset class=\"hidden-fields-container\"><input type=\"hidden\" name=\"_wpcf7\" value=\"388\"><input type=\"hidden\" name=\"_wpcf7_version\" value=\"6.1.5\"><input type=\"hidden\" name=\"_wpcf7_locale\" value=\"en_US\"><input type=\"hidden\" name=\"_wpcf7_unit_tag\" value=\"wpcf7-f388-p1679-o1\"><input type=\"hidden\" name=\"_wpcf7_container_post\" value=\"1679\"><input type=\"hidden\" name=\"_wpcf7_posted_data_hash\" value=\"\"><input type=\"hidden\" name=\"_wpcf7_recaptcha_response\" value=\"\"></fieldset><div class=\"bsm-1\"><div class=\"bsm-2\"><p><label> <span class=\"wpcf7-form-control-wrap\" data-name=\"text-822\"><input size=\"40\" maxlength=\"400\" class=\"wpcf7-form-control wpcf7-text wpcf7-validates-as-required\" aria-required=\"true\" aria-invalid=\"false\" placeholder=\"Enter your name\" value=\"\" type=\"text\" name=\"text-822\"></span> </label></p></div><div class=\"bsm-2\"><p><label><span class=\"wpcf7-form-control-wrap\" data-name=\"email-115\"><input size=\"40\" maxlength=\"400\" class=\"wpcf7-form-control wpcf7-email wpcf7-validates-as-required wpcf7-text wpcf7-validates-as-email\" aria-required=\"true\" aria-invalid=\"false\" placeholder=\"Enter your email\" value=\"\" type=\"email\" name=\"email-115\"></span></label></p></div></div><div class=\"bsm-3\"><p><label> <span class=\"wpcf7-form-control-wrap\" data-name=\"tel-318\"><input size=\"40\" maxlength=\"400\" class=\"wpcf7-form-control wpcf7-tel wpcf7-validates-as-required wpcf7-text wpcf7-validates-as-tel\" aria-required=\"true\" aria-invalid=\"false\" placeholder=\"Enter your phone number\" value=\"\" type=\"tel\" name=\"tel-318\"></span> </label></p></div><div class=\"bsm-3\"><p><label><span class=\"wpcf7-form-control-wrap\" data-name=\"textarea-157\"><textarea cols=\"40\" rows=\"10\" maxlength=\"2000\" class=\"wpcf7-form-control wpcf7-textarea wpcf7-validates-as-required\" aria-required=\"true\" aria-invalid=\"false\" placeholder=\"Type you message here...\" name=\"textarea-157\"></textarea></span></label></p></div><p><input class=\"wpcf7-form-control wpcf7-submit has-spinner\" type=\"submit\" value=\"Submit\"></p><input type=\"hidden\" class=\"wpcf7-pum\" value=\"{&quot;closepopup&quot;:false,&quot;closedelay&quot;:0,&quot;openpopup&quot;:false,&quot;openpopup_id&quot;:0}\"><div class=\"wpcf7-response-output\" aria-hidden=\"true\"></div></form></div></div></div></div></div><div class=\"elementor-element elementor-element-4e200391 e-con-full e-flex e-con e-child\" data-id=\"4e200391\" data-element_type=\"container\"><div class=\"elementor-element elementor-element-b89ebdf elementor-widget elementor-widget-theme-post-featured-image elementor-widget-image\" data-id=\"b89ebdf\" data-element_type=\"widget\" data-widget_type=\"theme-post-featured-image.default\">\n<img src=\"https://crownindianwindang.com.au/wp-content/uploads/2026/05/Brown-Elegant-Food-Menu-Banner-1-1.png\" loading=\"lazy\" alt=\"Indian vegetarian street food platter with samosas, chutneys, and spicy snacks. Perfect for events a.\" class=\"attachment-full size-full wp-image-1685\" height=\"720\" data-sizes=\"(max-width: 1280px) 100vw, 1280px\" width=\"1280\" srcset=\"https://crownindianwindang.com.au/wp-content/uploads/2026/05/Brown-Elegant-Food-Menu-Banner-1-1.png, https://crownindianwindang.com.au/wp-content/uploads/2026/05/Brown-Elegant-Food-Menu-Banner-1-1-300x169.png, https://crownindianwindang.com.au/wp-content/uploads/2026/05/Brown-Elegant-Food-Menu-Banner-1-1-1024x576.png, https://crownindianwindang.com.au/wp-content/uploads/2026/05/Brown-Elegant-Food-Menu-Banner-1-1-768x432.png\"></div><div class=\"elementor-element elementor-element-14c91e3 elementor-widget elementor-widget-theme-post-title elementor-page-title elementor-widget-heading\" data-id=\"14c91e3\" data-element_type=\"widget\" data-widget_type=\"theme-post-title.default\"><h1 class=\"elementor-heading-title elementor-size-default\">What Are The Most Favourite Indian Vegetarian Street Food Options For Your Event?</h1></div><div class=\"elementor-element elementor-element-f0f5293 elementor-widget elementor-widget-theme-post-content\" data-id=\"f0f5293\" data-element_type=\"widget\" data-widget_type=\"theme-post-content.default\"><div class=\"post-views content-post post-1679 entry-meta pvc-container pvc-views load-static\" data-pvc-metric=\"views\" data-pvc-type=\"post\" data-pvc-id=\"1679\" data-pvc-period=\"total\" data-pvc-server-formatted=\"true\"><span class=\"pvc-icon\" aria-hidden=\"true\"></span> <span class=\"post-views-label pvc-label\">Views:</span> <span class=\"post-views-count pvc-count\">35</span></div><p class=\"wp-block-paragraph\">Indian Cuisine is rich with numerous flavours. Its flavourful dishes, which are passed on from generations with a traditional touch, are nowadays served with a blend of modern flavours and are vividly known as Indian street food. These are popular all over the world and are known for their spices, aroma, and variety, as no other country has these vast food options, especially in vegetarian eating. The combination of unique cooking techniques with fresh ingredients and bold spices has created an unbeatable experience that is shared across borders. It is quite difficult to select the most favourite Indian vegetarian street food options, especially for an event, since all the dishes have something worthy enough to be experienced at least once in a lifetime. These street food dishes are loved and encouraged everywhere around the world, such as Aloo tikki Chaat, Pani Puri, Dahi Puri, Samosa Chaat, Papdi Chaat, and even more. To know more about what makes these dishes favourites and why they deserve to be the spotlight of your event, make sure to go through this blog, which highlights the most favourite Indian vegetarian street food that one should never miss.</p><h2 class=\"wp-block-heading\"><strong>List of all mouthwatering Indian street food options</strong></h2><p class=\"wp-block-paragraph\">If someone wants to understand or present the culture and tradition of a place, it should begin with the food, which makes all the other factors well-prepared. It includes professional food preparation, service of the food, selection of vegetables, fruits and species, and above all, maintenance of hygiene. All of these factors are important to consider before adding any dish to your event list. Whether you are someone who is a vegetarian or someone genuinely looking for vegetarian Indian street food options, the following list is meant to be read by you.&nbsp;&nbsp;</p><p class=\"wp-block-paragraph\"><strong>Aloo Tikki Chaat: </strong>It is one of the most popular and favourite North Indian street foods. It is meant to be crispy with the fried potato patties topped with spicy, tangy chutneys, sweet yoghurt, and garnished with fresh coriander. Since it’s a complete blend of hot, crispy, tangy and spicy, it is a perfect solution for food cravings when one wants something unique.</p><p class=\"wp-block-paragraph\"><strong>Pani Puri: </strong>It is also known as Golgappa and has multiple names for different locations. The key ingredients include a puffed fried semolina crisp filled with boiled potatoes, chick peas and served with tamarind, mint water. What makes it worthy to try is its flavourful water, which is eye-opening and refreshing in a tiring event. This flavourful water is often considered good for digestion.&nbsp;</p><p class=\"wp-block-paragraph\"><strong>Dahi Puri: </strong>It is a<strong> </strong>puffed fried semolina crisp filled with boiled potatoes, chick peas and served with tamarind and yoghurt. It is a good option for those who don’t prefer simple and authentic taste. It does not contain any crispy items. Hence, making it perfect for people with soft preferences.&nbsp;</p><p class=\"wp-block-paragraph\"><strong>Papdi Chaat:</strong> It makes itself unique from other street food items with its homemade crispy crackers. They are added with sweet yoghurt, tamarind and mint sauce. It is known for its spicy and crispy blend. It is not an extension of any other chaat, because every element of this item makes it entirely unique, which is why it is difficult to neglect any dish from the favourites, because somehow you miss a taste.&nbsp;</p><p class=\"wp-block-paragraph\"><strong>Samosa Chaat: </strong>Most of the people with different nationalities are familiar with samosas, which are short pocket pastry filled with vegetables and spices, served with mint sauce. But still, a smaller number of people are familiar with what samosa chaat actually is. Samosa Chaat makes samosas filled with vegetables and spices, served with mint sauce. This makes a combination loved by the majority of Indian people.&nbsp;</p><h3 class=\"wp-block-heading\"><strong>Conclusion</strong></h3><p class=\"wp-block-paragraph\">Indian street foods are meant to be fresh and served with the feeling of a comforting food served at home. These food items are something that can be best explained with taste and not entirely by words. To make these food items the spotlight of your event requires a proper catering service that will give you exceptional taste, food service, and freshly prepared dishes with love, as explained in the above pointers, and most importantly, a well-maintained hygiene is what most people fail at. If you are looking for the most tasty Indian vegetarian street food to become the star of your event, you can consider connecting with the Crown Indian Cuisine Windang. Our expert, Sandeep, will ensure that you get the service as promised and make Indian Cuisine one of the tastiest cravings for you.</p><h4 class=\"wp-block-heading\"><strong>Faqs</strong></h4><ol class=\"wp-block-list\"><li><strong>Can I consider Indian street food healthy?</strong></li></ol><p class=\"wp-block-paragraph\">Yes, the best Indian restaurant will provide dishes prepared with fresh vegetables, followed by well-maintained hygiene. Indian street food is not unhealthy, but the amount of freshness every ingredient carries may vary. Hence, choose the best Indian restaurant in Australia.&nbsp;</p><ol start=\"2\" class=\"wp-block-list\"><li><strong>Are all Indian street food items spicy?&nbsp;</strong></li></ol><p class=\"wp-block-paragraph\">No, not all the food items are spicy in Indian Cuisine. Although it is known for its rich spices, it is also used for aromas, texture, and other flavours. Additionally, there are food items like Dahi Puri, Pani Puri and others which are loved for their tanginess.</p></div></div></div></div></div>",
+    "markdown": "Indian Cuisine is rich with numerous flavours. Its flavourful dishes, which are passed on from generations with a traditional touch, are nowadays served with a blend of modern flavours and are vividly known as Indian street food. These are popular all over the world and are known for their spices, aroma, and variety, as no other country has these vast food options, especially in vegetarian eating. The combination of unique cooking techniques with fresh ingredients and bold spices has created an unbeatable experience that is shared across borders. It is quite difficult to select the most favourite Indian vegetarian street food options, especially for an event, since all the dishes have something worthy enough to be experienced at least once in a lifetime. These street food dishes are loved and encouraged everywhere around the world, such as Aloo tikki Chaat, Pani Puri, Dahi Puri, Samosa Chaat, Papdi Chaat, and even more. To know more about what makes these dishes favourites and why they deserve to be the spotlight of your event, make sure to go through this blog, which highlights the most favourite Indian vegetarian street food that one should never miss.\n\n## **List of all mouthwatering Indian street food options**\n\nIf someone wants to understand or present the culture and tradition of a place, it should begin with the food, which makes all the other factors well-prepared. It includes professional food preparation, service of the food, selection of vegetables, fruits and species, and above all, maintenance of hygiene. All of these factors are important to consider before adding any dish to your event list. Whether you are someone who is a vegetarian or someone genuinely looking for vegetarian Indian street food options, the following list is meant to be read by you.  \n\n**Aloo Tikki Chaat:** It is one of the most popular and favourite North Indian street foods. It is meant to be crispy with the fried potato patties topped with spicy, tangy chutneys, sweet yoghurt, and garnished with fresh coriander. Since it’s a complete blend of hot, crispy, tangy and spicy, it is a perfect solution for food cravings when one wants something unique.\n\n**Pani Puri:** It is also known as Golgappa and has multiple names for different locations. The key ingredients include a puffed fried semolina crisp filled with boiled potatoes, chick peas and served with tamarind, mint water. What makes it worthy to try is its flavourful water, which is eye-opening and refreshing in a tiring event. This flavourful water is often considered good for digestion. \n\n**Dahi Puri:** It is a puffed fried semolina crisp filled with boiled potatoes, chick peas and served with tamarind and yoghurt. It is a good option for those who don’t prefer simple and authentic taste. It does not contain any crispy items. Hence, making it perfect for people with soft preferences. \n\n**Papdi Chaat:** It makes itself unique from other street food items with its homemade crispy crackers. They are added with sweet yoghurt, tamarind and mint sauce. It is known for its spicy and crispy blend. It is not an extension of any other chaat, because every element of this item makes it entirely unique, which is why it is difficult to neglect any dish from the favourites, because somehow you miss a taste. \n\n**Samosa Chaat:** Most of the people with different nationalities are familiar with samosas, which are short pocket pastry filled with vegetables and spices, served with mint sauce. But still, a smaller number of people are familiar with what samosa chaat actually is. Samosa Chaat makes samosas filled with vegetables and spices, served with mint sauce. This makes a combination loved by the majority of Indian people. \n\n### **Conclusion**\n\nIndian street foods are meant to be fresh and served with the feeling of a comforting food served at home. These food items are something that can be best explained with taste and not entirely by words. To make these food items the spotlight of your event requires a proper catering service that will give you exceptional taste, food service, and freshly prepared dishes with love, as explained in the above pointers, and most importantly, a well-maintained hygiene is what most people fail at. If you are looking for the most tasty Indian vegetarian street food to become the star of your event, you can consider connecting with the Crown Indian Cuisine Windang. Our expert, Sandeep, will ensure that you get the service as promised and make Indian Cuisine one of the tastiest cravings for you.\n\n#### **Faqs**\n\n1.  **Can I consider Indian street food healthy?**\n\nYes, the best Indian restaurant will provide dishes prepared with fresh vegetables, followed by well-maintained hygiene. Indian street food is not unhealthy, but the amount of freshness every ingredient carries may vary. Hence, choose the best Indian restaurant in Australia. \n\n2.  **Are all Indian street food items spicy?** \n\nNo, not all the food items are spicy in Indian Cuisine. Although it is known for its rich spices, it is also used for aromas, texture, and other flavours. Additionally, there are food items like Dahi Puri, Pani Puri and others which are loved for their tanginess.",
+    "plainText": "Indian Cuisine is rich with numerous flavours. Its flavourful dishes, which are passed on from generations with a traditional touch, are nowadays served with a blend of modern flavours and are vividly known as Indian street food. These are popular all over the world and are known for their spices, aroma, and variety, as no other country has these vast food options, especially in vegetarian eating. The combination of unique cooking techniques with fresh ingredients and bold spices has created an unbeatable experience that is shared across borders. It is quite difficult to select the most favourite Indian vegetarian street food options, especially for an event, since all the dishes have something worthy enough to be experienced at least once in a lifetime. These street food dishes are loved and encouraged everywhere around the world, such as Aloo tikki Chaat, Pani Puri, Dahi Puri, Samosa Chaat, Papdi Chaat, and even more. To know more about what makes these dishes favourites and why they deserve to be the spotlight of your event, make sure to go through this blog, which highlights the most favourite Indian vegetarian street food that one should never miss. List of all mouthwatering Indian street food options If someone wants to understand or present the culture and tradition of a place, it should begin with the food, which makes all the other factors well-prepared. It includes professional food preparation, service of the food, selection of vegetables, fruits and species, and above all, maintenance of hygiene. All of these factors are important to consider before adding any dish to your event list. Whether you are someone who is a vegetarian or someone genuinely looking for vegetarian Indian street food options, the following list is meant to be read by you. Aloo Tikki Chaat: It is one of the most popular and favourite North Indian street foods. It is meant to be crispy with the fried potato patties topped with spicy, tangy chutneys, sweet yoghurt, and garnished with fresh coriander. Since it’s a complete blend of hot, crispy, tangy and spicy, it is a perfect solution for food cravings when one wants something unique. Pani Puri: It is also known as Golgappa and has multiple names for different locations. The key ingredients include a puffed fried semolina crisp filled with boiled potatoes, chick peas and served with tamarind, mint water. What makes it worthy to try is its flavourful water, which is eye-opening and refreshing in a tiring event. This flavourful water is often considered good for digestion. Dahi Puri: It is a puffed fried semolina crisp filled with boiled potatoes, chick peas and served with tamarind and yoghurt. It is a good option for those who don’t prefer simple and authentic taste. It does not contain any crispy items. Hence, making it perfect for people with soft preferences. Papdi Chaat: It makes itself unique from other street food items with its homemade crispy crackers. They are added with sweet yoghurt, tamarind and mint sauce. It is known for its spicy and crispy blend. It is not an extension of any other chaat, because every element of this item makes it entirely unique, which is why it is difficult to neglect any dish from the favourites, because somehow you miss a taste. Samosa Chaat: Most of the people with different nationalities are familiar with samosas, which are short pocket pastry filled with vegetables and spices, served with mint sauce. But still, a smaller number of people are familiar with what samosa chaat actually is. Samosa Chaat makes samosas filled with vegetables and spices, served with mint sauce. This makes a combination loved by the majority of Indian people. Conclusion Indian street foods are meant to be fresh and served with the feeling of a comforting food served at home. These food items are something that can be best explained with taste and not entirely by words. To make these food items the spotlight of your event requires a proper catering service that will give you exceptional taste, food service, and freshly prepared dishes with love, as explained in the above pointers, and most importantly, a well-maintained hygiene is what most people fail at. If you are looking for the most tasty Indian vegetarian street food to become the star of your event, you can consider connecting with the Crown Indian Cuisine Windang. Our expert, Sandeep, will ensure that you get the service as promised and make Indian Cuisine one of the tastiest cravings for you. Faqs Can I consider Indian street food healthy? Yes, the best Indian restaurant will provide dishes prepared with fresh vegetables, followed by well-maintained hygiene. Indian street food is not unhealthy, but the amount of freshness every ingredient carries may vary. Hence, choose the best Indian restaurant in Australia. Are all Indian street food items spicy? No, not all the food items are spicy in Indian Cuisine. Although it is known for its rich spices, it is also used for aromas, texture, and other flavours. Additionally, there are food items like Dahi Puri, Pani Puri and others which are loved for their tanginess."
+  },
+  "mediaUsed": [
+    {
+      "url": "https://crownindianwindang.com.au/wp-content/uploads/2025/09/crom.png",
+      "kind": "img-lazy",
+      "alt": "alt=\"logo1\"",
+      "width": "280",
+      "height": "160"
+    },
+    {
+      "url": "https://crownindianwindang.com.au/wp-content/uploads/2026/05/Brown-Elegant-Food-Menu-Banner-1-1.png",
+      "kind": "img-lazy",
+      "alt": "Indian vegetarian street food platter with samosas, chutneys, and spicy snacks. Perfect for events a.",
+      "width": "1280",
+      "height": "720"
+    },
+    {
+      "url": "https://crownindianwindang.com.au/wp-content/uploads/2026/05/Brown-Elegant-Food-Menu-Banner-1-1-300x169.png",
+      "kind": "srcset",
+      "alt": "Indian vegetarian street food platter with samosas, chutneys, and spicy snacks. Perfect for events a."
+    },
+    {
+      "url": "https://crownindianwindang.com.au/wp-content/uploads/2026/05/Brown-Elegant-Food-Menu-Banner-1-1-1024x576.png",
+      "kind": "srcset",
+      "alt": "Indian vegetarian street food platter with samosas, chutneys, and spicy snacks. Perfect for events a."
+    },
+    {
+      "url": "https://crownindianwindang.com.au/wp-content/uploads/2026/05/Brown-Elegant-Food-Menu-Banner-1-1-768x432.png",
+      "kind": "srcset",
+      "alt": "Indian vegetarian street food platter with samosas, chutneys, and spicy snacks. Perfect for events a."
+    },
+    {
+      "url": "https://crownindianwindang.com.au/wp-content/uploads/2025/09/whislod.png",
+      "kind": "img-lazy",
+      "alt": "alt=\"logo2\"",
+      "width": "280",
+      "height": "160"
+    },
+    {
+      "url": "https://crownindianwindang.com.au/wp-content/uploads/2026/10/WhatsApp-Image-2026-10-23-at-4.52.25-PM-2-819x1024.jpeg",
+      "kind": "img-lazy",
+      "alt": "Crown Indian Cuisine Windang closed sign due to rush.",
+      "width": "819",
+      "height": "1024"
+    },
+    {
+      "url": "https://crownindianwindang.com.au/wp-content/uploads/2026/10/WhatsApp-Image-2026-10-23-at-4.52.25-PM-2-240x300.jpeg",
+      "kind": "srcset",
+      "alt": "Crown Indian Cuisine Windang closed sign due to rush."
+    },
+    {
+      "url": "https://crownindianwindang.com.au/wp-content/uploads/2026/10/WhatsApp-Image-2026-10-23-at-4.52.25-PM-2-768x960.jpeg",
+      "kind": "srcset",
+      "alt": "Crown Indian Cuisine Windang closed sign due to rush."
+    },
+    {
+      "url": "https://crownindianwindang.com.au/wp-content/uploads/2026/10/WhatsApp-Image-2026-10-23-at-4.52.25-PM-2-1229x1536.jpeg",
+      "kind": "srcset",
+      "alt": "Crown Indian Cuisine Windang closed sign due to rush."
+    },
+    {
+      "url": "https://crownindianwindang.com.au/wp-content/uploads/2026/10/WhatsApp-Image-2026-10-23-at-4.52.25-PM-2.jpeg",
+      "kind": "srcset",
+      "alt": "Crown Indian Cuisine Windang closed sign due to rush."
+    },
+    {
+      "url": "https://crownindianwindang.com.au/wp-content/uploads/2025/09/favnew.png",
+      "kind": "meta-image"
+    }
+  ]
+}

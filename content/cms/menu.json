@@ -1,0 +1,1151 @@
+{
+  "categories": [
+    {
+      "id": "everday-value-meal-deals",
+      "title": "Everday Value Meal & DEALS",
+      "items": [
+        {
+          "id": "everday-value-meal-deals-1",
+          "name": "Ist Deal",
+          "price": "$15.99",
+          "description": "Veg meal box $15.99 Half Curry (Choice of Curry) Half Rice Box 1 Plain Naan Paneer Butter Masala or Dal Makhani",
+          "dietary": [],
+          "image": "/wp-content/uploads/2025/09/Veg-meal-box.jpg",
+          "alt": "Fresh Indian cuisine takeaway boxes with vibrant salads, curries, and rice from Crown Indian Windang.",
+          "category": "Everday Value Meal & DEALS",
+          "featured": false
+        },
+        {
+          "id": "everday-value-meal-deals-2",
+          "name": "2nd Deal",
+          "price": "$16.99",
+          "description": "Non veg meal box $16.99 Half Curry (Choice of Curry) Half Rice 1 Plain Naan Butter Chicken Mutton Rogan Josh Lamb Saagwala",
+          "dietary": [],
+          "image": "/wp-content/uploads/2025/09/dws.jpg",
+          "alt": "Steak curry served in a black food container, highlighting Indian cuisine favorites at Crown Indian Cuisine Windang.",
+          "category": "Everday Value Meal & DEALS",
+          "featured": false
+        }
+      ]
+    },
+    {
+      "id": "deals",
+      "title": "DEALS",
+      "items": [
+        {
+          "id": "deals-1",
+          "name": "1st Deal",
+          "price": "$26.99",
+          "description": "Veg meal deal $26.99 1 Box of Rice (500ml Container) 1 Plain Naan 1 Choice of Curry (500ml Separate Container) Paneer Butter Masala or Dal Makhani",
+          "dietary": [],
+          "image": "/wp-content/uploads/2025/09/VEG-THALI-1.jpg",
+          "alt": "Authentic Indian curry platter with rice, naan, and diverse flavorful sauces from Crown Indian Windang.",
+          "category": "DEALS",
+          "featured": false
+        },
+        {
+          "id": "deals-2",
+          "name": "2nd Deal",
+          "price": "$26.99",
+          "description": "Non veg meal deal $26.99 1 Box of Rice (500ml Container) 1 Plain Naan 1 Choice of Curry (500ml Separate Container) Butter Chicken or Mutton Rogan Josh Lamb Saagwala",
+          "dietary": [],
+          "image": "/wp-content/uploads/2025/09/ch.jpg",
+          "alt": "Authentic Indian cuisine Windang with flavorful curry, rice, and naan at Crown Indian Windang.",
+          "category": "DEALS",
+          "featured": false
+        }
+      ]
+    },
+    {
+      "id": "appetizers-vegetarian",
+      "title": "Appetizers ( Vegetarian)",
+      "items": [
+        {
+          "id": "appetizers-vegetarian-1",
+          "name": "Punjabi Samosa (V)",
+          "price": "$8.90",
+          "description": "A short pocket pastry filled with vegetables and spices, served with mint sauce.",
+          "dietary": [
+            "V"
+          ],
+          "image": "/wp-content/uploads/2025/09/sam.jpg",
+          "alt": "Crispy Indian samosas on a red plate with green chili peppers and mint leaves, served at Crown Indian Cuisine Windang.",
+          "category": "Appetizers ( Vegetarian)",
+          "featured": true
+        },
+        {
+          "id": "appetizers-vegetarian-2",
+          "name": "Gadbad Bhajiya (V, GF)",
+          "price": "$13.90",
+          "description": "Onion, potato, cauliflower, zucchini and spinach fritters.",
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "image": "/wp-content/uploads/2025/09/2148739184.jpg",
+          "alt": "Crispy Indian chicken pakoras on a traditional clay plate.",
+          "category": "Appetizers ( Vegetarian)",
+          "featured": true
+        },
+        {
+          "id": "appetizers-vegetarian-3",
+          "name": "Surkh Laal Paneer Tikka (GF)",
+          "price": "$19.90",
+          "description": "Fresh cottage cheese cubes marinated with red tomato chutney and spices cooked in tandoor.",
+          "dietary": [
+            "GF"
+          ],
+          "image": "/wp-content/uploads/2025/09/a.jpg",
+          "alt": "Skewers of grilled Indian chicken tikka with herbs and spices, served with fresh garnish.",
+          "category": "Appetizers ( Vegetarian)",
+          "featured": false
+        },
+        {
+          "id": "appetizers-vegetarian-4",
+          "name": "Aloo Tikki",
+          "price": "$15.90",
+          "description": "Crispy fried potato patties.",
+          "dietary": [],
+          "image": "/wp-content/uploads/2025/09/allu.jpg",
+          "alt": "Crispy Indian potato cutlets on a wooden serving platter with cilantro garnish.",
+          "category": "Appetizers ( Vegetarian)",
+          "featured": false
+        },
+        {
+          "id": "appetizers-vegetarian-5",
+          "name": "Assorted veg platter",
+          "price": "$28.90",
+          "description": "Samosa, gadbad bajiya and aloo tikki (2pcs each).",
+          "dietary": [],
+          "image": "/wp-content/uploads/2025/09/potato-patties.jpg",
+          "alt": "Crispy Indian fried aloo tiki with spices and herbs.",
+          "category": "Appetizers ( Vegetarian)",
+          "featured": false
+        }
+      ]
+    },
+    {
+      "id": "indian-street-chaat-from-chandni-chowk-to-crown-street",
+      "title": "Indian street chaat from chandni chowk to crown street",
+      "items": [
+        {
+          "id": "indian-street-chaat-from-chandni-chowk-to-crown-street-1",
+          "name": "Aloo tikki chaat",
+          "price": "$15.90",
+          "description": "Crispy fried potato patties topped with spicy, tangy chutneys, sweet yogurt and garnish with fresh coriander",
+          "dietary": [],
+          "image": "/wp-content/uploads/2025/09/allu-1.jpg",
+          "alt": "Crispy vegetarian falafel with cucumber and onion on naan bread.",
+          "category": "Indian street chaat from chandni chowk to crown street",
+          "featured": false
+        },
+        {
+          "id": "indian-street-chaat-from-chandni-chowk-to-crown-street-2",
+          "name": "Papdi Chaat",
+          "price": "$15.90",
+          "description": "Homemade crispy crackers loaded with sweet yoghurt, tamrind and mint sauce",
+          "dietary": [],
+          "image": "/wp-content/uploads/2025/09/Papdi-Chaat.jpg",
+          "alt": "Savory Indian golgappa street food with spicy flavor and vibrant toppings.",
+          "category": "Indian street chaat from chandni chowk to crown street",
+          "featured": false
+        },
+        {
+          "id": "indian-street-chaat-from-chandni-chowk-to-crown-street-3",
+          "name": "Samosa Chaat",
+          "price": "$15.90",
+          "description": "Crispy samosa serve with assorted sweet, spicy, and tangy chutneys",
+          "dietary": [],
+          "image": "/wp-content/uploads/2025/09/Samosa-Chaat.jpg",
+          "alt": "Crispy Indian samosas garnished with fresh herbs and colorful vegetables, perfect for Windang Indian cuisine.",
+          "category": "Indian street chaat from chandni chowk to crown street",
+          "featured": false
+        },
+        {
+          "id": "indian-street-chaat-from-chandni-chowk-to-crown-street-4",
+          "name": "Pani Puri",
+          "price": "$10.90",
+          "description": "Puffed fried semolina crisp filled with boiled potatoes, chick peas and serve with tamrind, mint water.",
+          "dietary": [],
+          "image": "/wp-content/uploads/2025/09/Pani-Puri.jpg",
+          "alt": "Crispy Indian vegetarian appetizers on green plate, delicious Indian cuisine at Crown Indian Windang.",
+          "category": "Indian street chaat from chandni chowk to crown street",
+          "featured": false
+        },
+        {
+          "id": "indian-street-chaat-from-chandni-chowk-to-crown-street-5",
+          "name": "Dahi Puri",
+          "price": "$11.90",
+          "description": "Puffed fried semolina crisp filled with boiled potatoes, chick peas and serve with tamrind.",
+          "dietary": [],
+          "image": "/wp-content/uploads/2025/09/Dahi-Puri.jpg",
+          "alt": "Creamy Indian dessert with ice cream, garnished with spices and mint leaves.",
+          "category": "Indian street chaat from chandni chowk to crown street",
+          "featured": false
+        }
+      ]
+    },
+    {
+      "id": "appetizers-non-vegetarian",
+      "title": "Appetizers ( Non-Vegetarian)",
+      "items": [
+        {
+          "id": "appetizers-non-vegetarian-1",
+          "name": "Kasoori Murgh Boti (GF)",
+          "price": "$18.90",
+          "description": "Charcoal grilled boneless chicken pieces marinated with dried fenugreek leaves yogurt and spices.",
+          "dietary": [
+            "GF"
+          ],
+          "image": "/wp-content/uploads/2025/09/d.jpg",
+          "alt": "Spicy Indian chicken curry in a black cast iron dish with fresh spinach and herbs.",
+          "category": "Appetizers ( Non-Vegetarian)",
+          "featured": false
+        },
+        {
+          "id": "appetizers-non-vegetarian-2",
+          "name": "Tandoori Murga (Full / Half) (GF)",
+          "price": "$15.90/26.90",
+          "description": "Whole chicken marinated in lime juice, yogurt, red chilli and spices, grilled in tandoor.",
+          "dietary": [
+            "GF"
+          ],
+          "image": "/wp-content/uploads/2025/09/Tandoori-Murga.jpg",
+          "alt": "Crown Indian Cuisine Windang - Tasty grilled chicken with fresh salad and spicy dipping sauce.",
+          "category": "Appetizers ( Non-Vegetarian)",
+          "featured": false
+        },
+        {
+          "id": "appetizers-non-vegetarian-3",
+          "name": "Tandoori chicken tikka (GF)",
+          "price": "$18.90",
+          "description": "Roasted boneless chicken pieces marinated in yogurt, ginger, garlic and blend of aromatic Indian spices.",
+          "dietary": [
+            "GF"
+          ],
+          "image": "/wp-content/uploads/2025/09/chicken-tikka.jpg",
+          "alt": "Juicy grilled Indian chicken skewers with spicy marinade perfect for Indian cuisine lovers.",
+          "category": "Appetizers ( Non-Vegetarian)",
+          "featured": true
+        },
+        {
+          "id": "appetizers-non-vegetarian-4",
+          "name": "Fish pakora",
+          "price": "$19.90",
+          "description": "Battered fried barramundi fish marinated in gram flour, Indian spices and fresh ginger garlic paste.",
+          "dietary": [],
+          "image": "/wp-content/uploads/2025/09/Fish-pakora.jpg",
+          "alt": "Freshly cooked tandoori fish with authentic Indian spices at Crown Indian Cuisine Windang.",
+          "category": "Appetizers ( Non-Vegetarian)",
+          "featured": false
+        },
+        {
+          "id": "appetizers-non-vegetarian-5",
+          "name": "Lamb seekh kebab (GF)",
+          "price": "$18.90",
+          "description": "Lamb skewers made from lamb mince and fresh herbs and spices, then roasted in tandoor (clay oven).",
+          "dietary": [
+            "GF"
+          ],
+          "image": "/wp-content/uploads/2025/09/Lamb-seekh-kebab.jpg",
+          "alt": "Delicious Indian kebabs with fresh vegetables on a black plate.",
+          "category": "Appetizers ( Non-Vegetarian)",
+          "featured": true
+        },
+        {
+          "id": "appetizers-non-vegetarian-6",
+          "name": "Lamb chops",
+          "price": "$20.90",
+          "description": "Tender, flavourful lamb chops marinated overnight with yogurt and spices, traditionally cooked in tandoor oven.",
+          "dietary": [],
+          "image": "/wp-content/uploads/2025/09/Lamb-chops.jpg",
+          "alt": "Succulent grilled lamb chops with Indian spices at Crown Indian Cuisine Windang. Perfect with salad and lemon.",
+          "category": "Appetizers ( Non-Vegetarian)",
+          "featured": false
+        },
+        {
+          "id": "appetizers-non-vegetarian-7",
+          "name": "Tandoori prawns",
+          "price": "$18.90",
+          "description": "Juicy prawns marinated overnight in spiced, yogurt-based mixture and cooked in tandoor.",
+          "dietary": [],
+          "image": "/wp-content/uploads/2025/09/Tandoori-prawns.jpg",
+          "alt": "Juicy grilled prawns with herbs and spices on a white platter, served with flavorful sauce.",
+          "category": "Appetizers ( Non-Vegetarian)",
+          "featured": false
+        },
+        {
+          "id": "appetizers-non-vegetarian-8",
+          "name": "Assorted non veg platter",
+          "price": "$34.90",
+          "description": "Chicken tikka, fish pakora and seekh kebab (2 pcs each)",
+          "dietary": [],
+          "image": "/wp-content/uploads/2025/09/Assorted-non-veg-platter.jpg",
+          "alt": "Spicy Indian grilled seafood platter with herbs, lemon, and berry garnishes at Crown Indian Cuisine Windang.",
+          "category": "Appetizers ( Non-Vegetarian)",
+          "featured": false
+        },
+        {
+          "id": "appetizers-non-vegetarian-9",
+          "name": "Mix platter",
+          "price": "$37.90",
+          "description": "Chicken tikka, fish pakora, samosa and bajiya (2pcs each)",
+          "dietary": [],
+          "image": "/wp-content/uploads/2025/09/Mix-platte.jpg",
+          "alt": "Succulent Indian grilled meats and vegetables platter with fresh salad, perfect for authentic Indian cuisine Windang.",
+          "category": "Appetizers ( Non-Vegetarian)",
+          "featured": false
+        }
+      ]
+    },
+    {
+      "id": "veg-mains",
+      "title": "Veg. Mains",
+      "items": [
+        {
+          "id": "veg-mains-1",
+          "name": "Taazi Bhuni Subziyan (V,GF)",
+          "price": "$20.90",
+          "description": "Seasonal Mix vegetable cooked in onion tomato masala.",
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "image": "/wp-content/uploads/2025/09/Taazi-Bhuni-Subziyan.jpg",
+          "alt": "Fresh mixed vegetable stir-fry at Crown Indian Cuisine Windang, delicious Indian-inspired vegetarian dish.",
+          "category": "Veg. Mains",
+          "featured": false
+        },
+        {
+          "id": "veg-mains-2",
+          "name": "Panch Phoron Aloo Gobhi (V,GF)",
+          "price": "$20.90",
+          "description": "Potato and Cauliflower cooked in rich onion tomato masala and tempered with Indian five spices blend.",
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "image": "/wp-content/uploads/2025/09/6839.jpg",
+          "alt": "Spicy Indian vegetable curry with potatoes and herbs, served in a rustic bowl.",
+          "category": "Veg. Mains",
+          "featured": false
+        },
+        {
+          "id": "veg-mains-3",
+          "name": "Kadhai Baigan Bharta (V, GF)",
+          "price": "$20.90",
+          "description": "Mashed fried Eggplant cooked with tomato, onion, herbs and spices.",
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "image": "/wp-content/uploads/2025/09/Baigan-Bharta.jpg",
+          "alt": "Spicy Indian curry dish served in a black bowl with fresh cilantro garnish.",
+          "category": "Veg. Mains",
+          "featured": false
+        },
+        {
+          "id": "veg-mains-4",
+          "name": "Pindi Chholey (V, GF)",
+          "price": "$20.90",
+          "description": "Your favorite choley cooked in sixteen varieties of Indian spices.",
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "image": "/wp-content/uploads/2025/09/xc.jpg",
+          "alt": "Spicy Indian vegetable curry in a decorative bowl at Crown Indian Windang.",
+          "category": "Veg. Mains",
+          "featured": false
+        },
+        {
+          "id": "veg-mains-5",
+          "name": "Shaam Savera",
+          "price": "$22.90",
+          "description": "Spinach koftas filled with creamy cottage cheese on a bed of velvety tomato gravy.",
+          "dietary": [],
+          "image": "/wp-content/uploads/2025/09/sha.jpg",
+          "alt": "Authentic Indian meatballs in spicy tomato sauce, fresh herbs, Indian cuisine Windang.",
+          "category": "Veg. Mains",
+          "featured": false
+        },
+        {
+          "id": "veg-mains-6",
+          "name": "Paneer Butter Masala (GF)",
+          "price": "$22.90",
+          "description": "Fresh cottage cheese cubes cooked in rich tomato gravy finished with cream, butter.",
+          "dietary": [
+            "GF"
+          ],
+          "image": "/wp-content/uploads/2025/09/Paneer-Butter-Masala.jpg",
+          "alt": "Spicy Indian paneer curry in a white bowl, close-up.",
+          "category": "Veg. Mains",
+          "featured": true
+        },
+        {
+          "id": "veg-mains-7",
+          "name": "Palak Paneer (GF)",
+          "price": "$22.90",
+          "description": "Cottage Cheese cubes cooked in rich spinach gravy finished with butter, cream.",
+          "dietary": [
+            "GF"
+          ],
+          "image": "/wp-content/uploads/2025/09/palk.jpg",
+          "alt": "Spicy Indian vegetarian curry with paneer and herbs served in a black skillet.",
+          "category": "Veg. Mains",
+          "featured": false
+        },
+        {
+          "id": "veg-mains-8",
+          "name": "Paneer Lababdar(N)",
+          "price": "$22.90",
+          "description": "Fresh cottage cheese cubes sauteed with capsicum onion and cooked in rich cashew tomato gravy finished with cream.",
+          "dietary": [
+            "N"
+          ],
+          "image": "/wp-content/uploads/2025/09/Paneer-Lababdar.jpg",
+          "alt": "Spicy tofu curry in a skillet with green onions and spices, served at Crown Indian Cuisine Windang.",
+          "category": "Veg. Mains",
+          "featured": false
+        },
+        {
+          "id": "veg-mains-9",
+          "name": "Paneer Taka-Tak (GF)",
+          "price": "$22.90",
+          "description": "Paneer cubes tossed with diced onion & bell peppers, cooked in onion tomato masala with grounded kadhai masala.",
+          "dietary": [
+            "GF"
+          ],
+          "image": "/wp-content/uploads/2025/09/Paneer-Lababdar-1.jpg",
+          "alt": "Savory Indian tofu curry dish with green onions and rich spices, Crown Indian Cuisine Windang.",
+          "category": "Veg. Mains",
+          "featured": false
+        },
+        {
+          "id": "veg-mains-10",
+          "name": "Makhan Malai Kofta (N)",
+          "price": "$22.90",
+          "description": "Sweet khoya and dry fruits stuffed paneer kofta cooked in rich creamy cashew nut gravy.",
+          "dietary": [
+            "N"
+          ],
+          "image": "/wp-content/uploads/2025/09/Makhan-Malai-Kofta.jpg",
+          "alt": "Spicy Indian meatball curry in a green bowl at Crown Indian Windang.",
+          "category": "Veg. Mains",
+          "featured": false
+        },
+        {
+          "id": "veg-mains-11",
+          "name": "Dal Makhani (GF)",
+          "price": "$20.90",
+          "description": "Black Dal soaked overnight, boiled tempered with desi ghee,and finish with butter cream.",
+          "dietary": [
+            "GF"
+          ],
+          "image": "/wp-content/uploads/2025/09/Dal-Makhani.jpg",
+          "alt": "Rich Indian lentil dal soup served in a traditional clay bowl.",
+          "category": "Veg. Mains",
+          "featured": true
+        },
+        {
+          "id": "veg-mains-12",
+          "name": "Yellow Dal Tadka (V,GF)",
+          "price": "$18.90",
+          "description": "Boiled red split lentil tempered with cumin, red chilli whole, garlic, ginger finished with green coriander.",
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "image": "/wp-content/uploads/2025/09/Dal-Makhani-1.jpg",
+          "alt": "Spicy Indian lentil curry served in a traditional clay bowl with fresh herbs.",
+          "category": "Veg. Mains",
+          "featured": false
+        }
+      ]
+    },
+    {
+      "id": "non-veg-mains",
+      "title": "Non-Veg. Mains",
+      "items": [
+        {
+          "id": "non-veg-mains-1",
+          "name": "Butter Chicken (GF)",
+          "price": "$23.90",
+          "description": "Chicken cooked in tandoor simmered in satin smooth tomato gravy scented with fenugreek.",
+          "dietary": [
+            "GF"
+          ],
+          "image": "/wp-content/uploads/2025/09/Dal-Makhani-2.jpg",
+          "alt": "Spicy Indian chicken curry in a black skillet at Crown Indian Windang.",
+          "category": "Non-Veg. Mains",
+          "featured": true
+        },
+        {
+          "id": "non-veg-mains-2",
+          "name": "Crown's kitchen Tariwala Murgh (GF)",
+          "price": "$23.90",
+          "description": "A simple Chicken curry, best preparation of chicken cooked in fresh coriander, onion tomato gravy.",
+          "dietary": [
+            "GF"
+          ],
+          "image": "/wp-content/uploads/2025/09/Crowns-kitchen-Tariwala-Murgh.jpg",
+          "alt": "Spicy Indian chicken curry with herbs in copper serving dish, authentic Indian cuisine Windang.",
+          "category": "Non-Veg. Mains",
+          "featured": false
+        },
+        {
+          "id": "non-veg-mains-3",
+          "name": "Murgh Methi Malai (GF, N)",
+          "price": "$23.90",
+          "description": "Chicken cooked in creamy fenugreek gravy.",
+          "dietary": [
+            "GF",
+            "N"
+          ],
+          "image": "/wp-content/uploads/2025/09/Murgh-Methi-Malai.jpg",
+          "alt": "Savory Indian chicken curry with herbs and spices in a black skillet.",
+          "category": "Non-Veg. Mains",
+          "featured": false
+        },
+        {
+          "id": "non-veg-mains-4",
+          "name": "Kadhai Chicken (GF)",
+          "price": "$23.90",
+          "description": "A delicious, spicy & flavorful dish made with chicken, onions, tomatoes, ginger, garlic & fresh ground spices.",
+          "dietary": [
+            "GF"
+          ],
+          "image": "/wp-content/uploads/2025/09/nin.jpg",
+          "alt": "Delicious Indian cuisine platter with rice, naan, curry, and chutney at Crown Indian Windang.",
+          "category": "Non-Veg. Mains",
+          "featured": false
+        },
+        {
+          "id": "non-veg-mains-5",
+          "name": "Mango chicken",
+          "price": "$23.90",
+          "description": "Chicken cooked in mango buttery creamy gravy",
+          "dietary": [],
+          "image": "/wp-content/uploads/2025/09/nin.jpg",
+          "alt": "Delicious Indian cuisine platter with rice, naan, curry, and chutney at Crown Indian Windang.",
+          "category": "Non-Veg. Mains",
+          "featured": false
+        },
+        {
+          "id": "non-veg-mains-6",
+          "name": "Chicken vindaloo",
+          "price": "$23.90",
+          "description": "Chicken cooked in spicy gravy made by using hot aromatic spices.",
+          "dietary": [],
+          "image": "/wp-content/uploads/2025/09/Chicken-vindaloo.jpg",
+          "alt": "Spicy Indian chicken curry in a stainless steel bowl, served with fresh herbs.",
+          "category": "Non-Veg. Mains",
+          "featured": false
+        },
+        {
+          "id": "non-veg-mains-7",
+          "name": "Chicken korma(N)",
+          "price": "$23.90",
+          "description": "Chicken braised in a rich creamy sauce made of spices and nuts.",
+          "dietary": [
+            "N"
+          ],
+          "image": "/wp-content/uploads/2025/09/Chicken-korma.jpg",
+          "alt": "Spicy Indian butter chicken with cilantro in a black bowl, authentic Crown Indian Cuisine Windang.",
+          "category": "Non-Veg. Mains",
+          "featured": false
+        },
+        {
+          "id": "non-veg-mains-8",
+          "name": "Chicken saagwala",
+          "price": "$23.90",
+          "description": "Chicken cooked in spinach curry with aromatic herbs and spices.",
+          "dietary": [],
+          "image": "/wp-content/uploads/2025/09/d.jpg",
+          "alt": "Spicy Indian chicken curry in a black cast iron dish with fresh spinach and herbs.",
+          "category": "Non-Veg. Mains",
+          "featured": false
+        },
+        {
+          "id": "non-veg-mains-9",
+          "name": "Chicken madras(N)",
+          "price": "$23.90",
+          "description": "Chicken cooked in rich tomato-based sauce enriched with coconut cream.",
+          "dietary": [
+            "N"
+          ],
+          "image": "/wp-content/uploads/2025/09/Chicken-madras.jpg",
+          "alt": "Tender Indian curry chicken in a black skillet with herbs and spices, designed for authentic Indian cuisine lovers.",
+          "category": "Non-Veg. Mains",
+          "featured": false
+        },
+        {
+          "id": "non-veg-mains-10",
+          "name": "Chicken tikka masala",
+          "price": "$23.90",
+          "description": "Grilled chicken pieces served in rich cream tomato onion-based sauce.",
+          "dietary": [],
+          "image": "/wp-content/uploads/2025/09/chicken-tikka.jpg",
+          "alt": "Juicy grilled Indian chicken skewers with spicy marinade perfect for Indian cuisine lovers.",
+          "category": "Non-Veg. Mains",
+          "featured": false
+        },
+        {
+          "id": "non-veg-mains-11",
+          "name": "Goat Curry (GF)",
+          "price": "$25.90",
+          "description": "An aromatic traditional Kashmiri dish, Goat meat cooked with whole spices, kashmiri chilli and yoghurt.",
+          "dietary": [
+            "GF"
+          ],
+          "image": "/wp-content/uploads/2025/09/Goat-Curry.jpg",
+          "alt": "Savory Indian lamb curry in a clay pot, garnished with fresh herbs. Authentic Indian cuisine at Crown Indian Windang.",
+          "category": "Non-Veg. Mains",
+          "featured": false
+        },
+        {
+          "id": "non-veg-mains-12",
+          "name": "Laal Maans (GF)",
+          "price": "$25.90",
+          "description": "A spicy dish made by using a unique blend of hot aromatic spices and red chilli to give distinctive flavour.",
+          "dietary": [
+            "GF"
+          ],
+          "image": "/wp-content/uploads/2025/09/Laal-Maans.jpg",
+          "alt": "Spicy Indian beef curry served in traditional metal bowl with garnish.",
+          "category": "Non-Veg. Mains",
+          "featured": false
+        },
+        {
+          "id": "non-veg-mains-13",
+          "name": "Lamb Korma (GF, N)",
+          "price": "$25.90",
+          "description": "Lamb cooked in mild creamy cashunut gravy.",
+          "dietary": [
+            "GF",
+            "N"
+          ],
+          "image": "/wp-content/uploads/2025/09/Lamb-Korma.jpg",
+          "alt": "Tender Indian beef curry in a black and white bowl, garnished with cilantro and bay leaves. Located at Crown Indian Cuisine Windang.",
+          "category": "Non-Veg. Mains",
+          "featured": false
+        },
+        {
+          "id": "non-veg-mains-14",
+          "name": "Lamb Vindaloo (GF)",
+          "price": "$25.90",
+          "description": "A spicy dish made by using a unique blend of hot aromatic spices and vinegar to give distinctive flavour.",
+          "dietary": [
+            "GF"
+          ],
+          "image": "/wp-content/uploads/2025/09/5683.jpg",
+          "alt": "Rich Indian curry with tender meat in a traditional clay bowl ideal for Indian cuisine Windang.",
+          "category": "Non-Veg. Mains",
+          "featured": false
+        },
+        {
+          "id": "non-veg-mains-15",
+          "name": "Lamb Saagwala (GF)",
+          "price": "$25.90",
+          "description": "lamb cooked in spinach curry with blend of indian herbs & spices.",
+          "dietary": [
+            "GF"
+          ],
+          "image": "/wp-content/uploads/2025/09/Lamb-Saagwala.jpg",
+          "alt": "Spicy Indian lamb curry served in a black skillet, garnished with fresh cilantro.",
+          "category": "Non-Veg. Mains",
+          "featured": false
+        },
+        {
+          "id": "non-veg-mains-16",
+          "name": "Kadhai lamb",
+          "price": "$25.90",
+          "description": "Tender lamb pieces sauteed with capsicum onion and served in onion tomato masala gravy.",
+          "dietary": [],
+          "image": "/wp-content/uploads/2025/09/Lamb-Vindaloo.jpg",
+          "alt": "Spicy Indian chicken curry with herbs in a clay bowl at Crown Indian Cuisine Windang.",
+          "category": "Non-Veg. Mains",
+          "featured": false
+        },
+        {
+          "id": "non-veg-mains-17",
+          "name": "Lamb Rogan josh",
+          "price": "$25.90",
+          "description": "Lamb meat cooked with whole spices, Kashmiri chilli and yogurt gravy.",
+          "dietary": [],
+          "image": "/wp-content/uploads/2025/09/5607.jpg",
+          "alt": "Spicy Indian lamb curry served in a brown bowl with herbs and onions, highlighting authentic Indian cuisine.",
+          "category": "Non-Veg. Mains",
+          "featured": false
+        },
+        {
+          "id": "non-veg-mains-18",
+          "name": "Lamb madras",
+          "price": "$25.90",
+          "description": "Chicken cooked in rich tomato-based sauce enriched with coconut cream.",
+          "dietary": [],
+          "image": "/wp-content/uploads/2025/09/Lamb-madras.jpg",
+          "alt": "Juicy Indian lamb curry with vegetables served in a hot skillet.",
+          "category": "Non-Veg. Mains",
+          "featured": false
+        },
+        {
+          "id": "non-veg-mains-19",
+          "name": "Bengali Macher Jhol (GF)",
+          "price": "$27.90",
+          "description": "Barramundi cooked with onion tomatoes masala and tempered with mustard seeds & fresh curry leaves.",
+          "dietary": [
+            "GF"
+          ],
+          "image": "/wp-content/uploads/2025/09/Bengali-Macher-Jhol-.jpg",
+          "alt": "Fresh Indian-style spiced fish curry with chili and herbs from Crown Indian Cuisine Windang.",
+          "category": "Non-Veg. Mains",
+          "featured": false
+        },
+        {
+          "id": "non-veg-mains-20",
+          "name": "Prawn Malai Curry (GF)",
+          "price": "$27.90",
+          "description": "Prawns cooked in aromatic grounded spices and coconut cream.",
+          "dietary": [
+            "GF"
+          ],
+          "image": "/wp-content/uploads/2025/09/Prawn-Malai-Curry.jpg",
+          "alt": "Succulent shrimp in creamy curry sauce garnished with cilantro at Crown Indian Cuisine Windang.",
+          "category": "Non-Veg. Mains",
+          "featured": false
+        },
+        {
+          "id": "non-veg-mains-21",
+          "name": "Jhinga Masala (GF)",
+          "price": "$27.90",
+          "description": "Prawns toasted with red chilli, capsicum, tomatoes, onion and caraway seeds finished with masala gravy.",
+          "dietary": [
+            "GF"
+          ],
+          "image": "/wp-content/uploads/2025/09/Jhinga-Masala.jpg",
+          "alt": "Spicy Indian prawn curry served in a black bowl with fresh herbs, perfect for Indian cuisine lovers.",
+          "category": "Non-Veg. Mains",
+          "featured": false
+        }
+      ]
+    },
+    {
+      "id": "indian-breads",
+      "title": "Indian Breads",
+      "items": [
+        {
+          "id": "indian-breads-1",
+          "name": "Plain Naan",
+          "price": "$4.90",
+          "description": "",
+          "dietary": [],
+          "image": "/wp-content/uploads/2025/09/Naan.jpg",
+          "alt": "Flavored Indian naan bread served at Crown Indian Cuisine Windang, fresh and authentic.",
+          "category": "Indian Breads",
+          "featured": false
+        },
+        {
+          "id": "indian-breads-2",
+          "name": "Butter Naan",
+          "price": "$5.90",
+          "description": "",
+          "dietary": [],
+          "image": "/wp-content/uploads/2025/09/Naans.jpg",
+          "alt": "Fresh Indian naan bread with herbs from Crown Indian Cuisine Windang, perfect for authentic Indian dining.",
+          "category": "Indian Breads",
+          "featured": false
+        },
+        {
+          "id": "indian-breads-3",
+          "name": "Tandoori Roti",
+          "price": "$4.90",
+          "description": "",
+          "dietary": [],
+          "image": "/wp-content/uploads/2025/09/Naan-1.jpg",
+          "alt": "Soft Indian naan bread garnished with fresh herbs, cooked to golden perfection.",
+          "category": "Indian Breads",
+          "featured": false
+        },
+        {
+          "id": "indian-breads-4",
+          "name": "Garlic Naan",
+          "price": "$5.90",
+          "description": "",
+          "dietary": [],
+          "image": "/wp-content/uploads/2025/09/Garlic-Naana.jpg",
+          "alt": "Buttered naan bread with herbs on a rustic serving plate at Crown Indian Cuisine Windang.",
+          "category": "Indian Breads",
+          "featured": true
+        },
+        {
+          "id": "indian-breads-5",
+          "name": "Cheese Naan",
+          "price": "$6.90",
+          "description": "",
+          "dietary": [],
+          "image": "/wp-content/uploads/2025/09/Garlic-Naans.jpg",
+          "alt": "Fresh Indian naan bread with herbs and smoky char marks, served with dipping sauce.",
+          "category": "Indian Breads",
+          "featured": false
+        },
+        {
+          "id": "indian-breads-6",
+          "name": "Cheese & Garlic Naan",
+          "price": "$7.90",
+          "description": "",
+          "dietary": [],
+          "image": "/wp-content/uploads/2025/09/Garlic-Naana-1.jpg",
+          "alt": "Creamy Garlic Naan Bread with Fresh Herbs at Crown Indian Windang.",
+          "category": "Indian Breads",
+          "featured": false
+        },
+        {
+          "id": "indian-breads-7",
+          "name": "Zaitooni Naan",
+          "price": "$7.90",
+          "description": "(Naan topped with olives, chiili flakes and herbs)",
+          "dietary": [],
+          "image": "/wp-content/uploads/2025/09/Zaitooni-Naan.jpg",
+          "alt": "Cheese garlic naan bread - Indian cuisine Windang, Crown Indian Cuisine Windang, best Indian restaurant.",
+          "category": "Indian Breads",
+          "featured": false
+        },
+        {
+          "id": "indian-breads-8",
+          "name": "Pshawari Naan",
+          "price": "$8.90",
+          "description": "(Naan stuffed with dry fruits)",
+          "dietary": [],
+          "image": "/wp-content/uploads/2025/09/Pshawari-Naan.jpg",
+          "alt": "Cheese garlic naan bread Indian cuisine Windang.",
+          "category": "Indian Breads",
+          "featured": false
+        }
+      ]
+    },
+    {
+      "id": "rice",
+      "title": "Rice",
+      "items": [
+        {
+          "id": "rice-1",
+          "name": "Boiled Rice",
+          "price": "$4.90",
+          "description": "(Steamed Basmati rice. Simple is beautiful!)",
+          "dietary": [],
+          "image": "/wp-content/uploads/2025/09/Boiled-Ric.jpg",
+          "alt": "Fluffy cooked white rice in black bowl, traditional Indian cuisine ingredient, suitable for Windang diners.",
+          "category": "Rice",
+          "featured": false
+        },
+        {
+          "id": "rice-2",
+          "name": "Jeera Matar Pulao",
+          "price": "$5.90",
+          "description": "(an-tossed long grain rice with green peas and cumin seeds)",
+          "dietary": [],
+          "image": "/wp-content/uploads/2025/09/Jeera-Matar-Pulao.jpg",
+          "alt": "Fragrant basmati rice with Indian spices, herbs, and whole spices in a brown bowl on yellow background.",
+          "category": "Rice",
+          "featured": false
+        },
+        {
+          "id": "rice-3",
+          "name": "Kashmiri Pulao",
+          "price": "$7.90",
+          "description": "(an-tossed long grain rice with dry fruits)",
+          "dietary": [],
+          "image": "/wp-content/uploads/2025/09/Kashmiri-Pulao.jpg",
+          "alt": "Succulent beef curry with basmati rice, carrots, and chickpeas on a decorative plate.",
+          "category": "Rice",
+          "featured": false
+        }
+      ]
+    },
+    {
+      "id": "biryani",
+      "title": "Biryani",
+      "items": [
+        {
+          "id": "biryani-1",
+          "name": "Subz ki Biryani (vegetable)",
+          "price": "$20.90",
+          "description": "",
+          "dietary": [],
+          "image": "/wp-content/uploads/2025/09/Subz-ki-Biryani.jpg",
+          "alt": "Steamed biryani with chicken, served with naan bread and flavorful spices at Crown Indian Cuisine Windang.",
+          "category": "Biryani",
+          "featured": false
+        },
+        {
+          "id": "biryani-2",
+          "name": "Dum Murgh Biryani (chicken)",
+          "price": "$22.90",
+          "description": "",
+          "dietary": [],
+          "image": "/wp-content/uploads/2025/09/Subz-ki-Biryani-1.jpg",
+          "alt": "Rich Indian chicken biryani with aromatic spices and basmati rice in a traditional clay pot.",
+          "category": "Biryani",
+          "featured": false
+        },
+        {
+          "id": "biryani-3",
+          "name": "Hyderabadi Dum Gosht Biryani (lamb)",
+          "price": "$23.90",
+          "description": "",
+          "dietary": [],
+          "image": "/wp-content/uploads/2025/09/HYD.jpg",
+          "alt": "Steamed biryani rice with boiled egg, chicken, spices, and herbs from Crown Indian Cuisine Windang.",
+          "category": "Biryani",
+          "featured": false
+        }
+      ],
+      "subtitle": "(Traditional meal of fresh vegetable or meat marinated with spices, herbs and yogurt, cooked between layers of long –grain Basmati rice)"
+    },
+    {
+      "id": "dessert",
+      "title": "Dessert",
+      "items": [
+        {
+          "id": "dessert-1",
+          "name": "Gulab-e-Gulkand",
+          "price": "$8.90",
+          "description": "Gulab jamun stuffed with rose petal compote",
+          "dietary": [],
+          "image": "/wp-content/uploads/2025/09/Gulab-e-Gulkand.jpg",
+          "alt": "Sweet Indian dessert gulab jamun served in a wooden bowl.",
+          "category": "Dessert",
+          "featured": false
+        },
+        {
+          "id": "dessert-2",
+          "name": "Rasmalai",
+          "price": "$8.90",
+          "description": "Cottage cheese dumplings in sweetened milk",
+          "dietary": [],
+          "image": "/wp-content/uploads/2025/09/RADS.jpg",
+          "alt": "Sweet Indian Ras Malai dessert at Crown Indian Cuisine Windang.",
+          "category": "Dessert",
+          "featured": false
+        },
+        {
+          "id": "dessert-3",
+          "name": "Kesar Pista Kulfi",
+          "price": "$8.90",
+          "description": "",
+          "dietary": [],
+          "image": "/wp-content/uploads/2025/09/2151994678.jpg",
+          "alt": "Refreshing mango and pistachio ice creams served on a white platter in a modern Indian restaurant.",
+          "category": "Dessert",
+          "featured": false
+        },
+        {
+          "id": "dessert-4",
+          "name": "Hot Gulab Jamun with Vanilla Ice-cream",
+          "price": "$9.90",
+          "description": "",
+          "dietary": [],
+          "image": "/wp-content/uploads/2025/09/2150735434.jpg",
+          "alt": "Creamy Indian-style ice cream in a decorative bowl with mint leaves and caramel drizzle.",
+          "category": "Dessert",
+          "featured": false
+        }
+      ]
+    },
+    {
+      "id": "side-dishes",
+      "title": "Side Dishes",
+      "items": [
+        {
+          "id": "side-dishes-1",
+          "name": "Papadums",
+          "price": "$3.90",
+          "description": "",
+          "dietary": [],
+          "image": "/wp-content/uploads/2025/09/Papadums.jpg",
+          "alt": "Crispy Indian papadams served at Crown Indian Cuisine Windang, authentic Indian flavor.",
+          "category": "Side Dishes",
+          "featured": false
+        },
+        {
+          "id": "side-dishes-2",
+          "name": "Mango Chutney",
+          "price": "$3.90",
+          "description": "",
+          "dietary": [],
+          "image": "/wp-content/uploads/2025/09/2148773751.jpg",
+          "alt": "Mango lassi drink in a glass jar with mango pieces and garnishes, traditional Indian beverage.",
+          "category": "Side Dishes",
+          "featured": false
+        },
+        {
+          "id": "side-dishes-3",
+          "name": "Mint Chutney",
+          "price": "$3.90",
+          "description": "",
+          "dietary": [],
+          "image": "/wp-content/uploads/2025/09/Mint-Chutney.jpg",
+          "alt": "Fresh green chutney served at Crown Indian Cuisine Windang, an authentic Indian restaurant.",
+          "category": "Side Dishes",
+          "featured": false
+        },
+        {
+          "id": "side-dishes-4",
+          "name": "Mix Pickle",
+          "price": "$3.90",
+          "description": "",
+          "dietary": [],
+          "image": "/wp-content/uploads/2025/09/Mix-Picklea.jpg",
+          "alt": "Colorful Indian pickles and vegetables platter at Crown Indian Cuisine Windang, authentic Indian restaurant.",
+          "category": "Side Dishes",
+          "featured": false
+        },
+        {
+          "id": "side-dishes-5",
+          "name": "Raita",
+          "price": "$3.90",
+          "description": "",
+          "dietary": [],
+          "image": "/wp-content/uploads/2025/09/Raita.jpg",
+          "alt": "Creamy Indian coconut soup with radishes and herbs, served at Crown Indian Cuisine Windang.",
+          "category": "Side Dishes",
+          "featured": false
+        },
+        {
+          "id": "side-dishes-6",
+          "name": "Onion Salad",
+          "price": "$6.90",
+          "description": "",
+          "dietary": [],
+          "image": "/wp-content/uploads/2025/09/Onion-Salad.jpg",
+          "alt": "Fresh sliced red onions with herbs, ideal for Indian cuisine dishes at Crown Indian Windang.",
+          "category": "Side Dishes",
+          "featured": false
+        },
+        {
+          "id": "side-dishes-7",
+          "name": "Green Salad",
+          "price": "$6.90",
+          "description": "",
+          "dietary": [],
+          "image": "/wp-content/uploads/2025/09/Onion-Salad-1.jpg",
+          "alt": "Fresh mixed salad greens at Crown Indian Cuisine Windang, healthy Indian restaurant in Windang.",
+          "category": "Side Dishes",
+          "featured": false
+        }
+      ]
+    },
+    {
+      "id": "kids-menu",
+      "title": "Kids Menu",
+      "items": [
+        {
+          "id": "kids-menu-1",
+          "name": "Butter Chicken and Rice",
+          "price": "$15.90",
+          "description": "",
+          "dietary": [],
+          "image": "/wp-content/uploads/2025/09/Butter-Chicken-and-Rice.jpg",
+          "alt": "Steamed rice with Indian curry in a black bowl at Crown Indian Cuisine Windang.",
+          "category": "Kids Menu",
+          "featured": false
+        },
+        {
+          "id": "kids-menu-2",
+          "name": "Dal Makhani Rice",
+          "price": "$13.90",
+          "description": "",
+          "dietary": [],
+          "image": "/wp-content/uploads/2025/09/Dal-Makhani.jpg",
+          "alt": "Rich Indian lentil dal soup served in a traditional clay bowl.",
+          "category": "Kids Menu",
+          "featured": false
+        },
+        {
+          "id": "kids-menu-3",
+          "name": "Fish & Chips",
+          "price": "$9.90",
+          "description": "",
+          "dietary": [],
+          "image": "/wp-content/uploads/2025/09/Fish-Chips.jpg",
+          "alt": "Crispy fried chicken with fries, lemon, and herbs at Crown Indian Cuisine Windang. Authentic Indian and seafood dishes, perfect for dine-in or takeaway.",
+          "category": "Kids Menu",
+          "featured": false
+        },
+        {
+          "id": "kids-menu-4",
+          "name": "French Fries",
+          "price": "$6.90",
+          "description": "",
+          "dietary": [],
+          "image": "/wp-content/uploads/2025/09/French-Fries.jpg",
+          "alt": "Crispy French fries seasoned with herbs in a basket at Crown Indian Cuisine Windang.",
+          "category": "Kids Menu",
+          "featured": false
+        },
+        {
+          "id": "kids-menu-5",
+          "name": "Chicken Nuggets & chips",
+          "price": "$8.90",
+          "description": "",
+          "dietary": [],
+          "image": "/wp-content/uploads/2025/09/Chicken-Nuggets-chips.jpg",
+          "alt": "Crispy fried fish and French fries in a rustic wooden bowl, garnished with rosemary, served at Crown Indian Cuisine Windang.",
+          "category": "Kids Menu",
+          "featured": false
+        }
+      ]
+    },
+    {
+      "id": "banquets-takeaway",
+      "title": "Banquets (takeaway)",
+      "items": [
+        {
+          "id": "banquets-takeaway-1",
+          "name": "Home alone",
+          "price": "$27.90",
+          "description": "2 pieces of starter to choose from samosa, gadbad bajiya, chicken tikka and seekh kebab 1 box(500ml) of curry, 1 box rice and 1 plain naan.",
+          "dietary": [],
+          "image": "/wp-content/uploads/2025/09/veg.jpg",
+          "alt": "Spicy Indian chickpea curry, vegetable dish, rice, naan, and samosas on traditional plate at Crown Indian Cuisine Windang.",
+          "category": "Banquets (takeaway)",
+          "featured": false
+        },
+        {
+          "id": "banquets-takeaway-2",
+          "name": "Couple party",
+          "price": "$44.90",
+          "description": "2 pieces of starter to choose from samosa, gadbad bajiya, chicken tikka and seekh kebab 2 box(500ml) of curry, 2 box rice and 1 plain naan or garlic naan.",
+          "dietary": [],
+          "image": "/wp-content/uploads/2025/09/New-Project-1.png",
+          "alt": "Crispy samosas with Indian spices and chutney for authentic Indian cuisine Windang.",
+          "category": "Banquets (takeaway)",
+          "featured": false
+        },
+        {
+          "id": "banquets-takeaway-3",
+          "name": "Jumbo party",
+          "price": "$68.90",
+          "description": "4 pieces of starter to choose from samosa, gadbad bajiya, chicken tikka and seekh kebab 3 box(500ml) of curry, 3 box rice and 2 plain naan or garlic naan and serve of papadams",
+          "dietary": [],
+          "image": "/wp-content/uploads/2025/09/New-Project.png",
+          "alt": "Crispy Indian samosas with green chutney and drinks, authentic Indian cuisine in Windang.",
+          "category": "Banquets (takeaway)",
+          "featured": false
+        },
+        {
+          "id": "banquets-takeaway-4",
+          "name": "Family party",
+          "price": "$99.90",
+          "description": "6 pieces of starter to choose from samosa, gadbad bajiya, chicken tikka and seekh kebab 4 box(500ml) of curry, 4 box rice and 3 plain naan or garlic naan and serve of papadams",
+          "dietary": [],
+          "image": "/wp-content/uploads/2025/09/NewProject.jpeg",
+          "alt": "Golden fried samosas served with Indian spices and crispy exterior. Perfect appetizer at Crown Indian Cuisine Windang.",
+          "category": "Banquets (takeaway)",
+          "featured": false
+        }
+      ]
+    }
+  ]
+}

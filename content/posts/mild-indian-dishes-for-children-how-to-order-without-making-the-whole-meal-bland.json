@@ -1,0 +1,586 @@
+{
+  "id": 1810,
+  "slug": "mild-indian-dishes-for-children-how-to-order-without-making-the-whole-meal-bland",
+  "route": "/mild-indian-dishes-for-children-how-to-order-without-making-the-whole-meal-bland/",
+  "url": "https://crownindianwindang.com.au/mild-indian-dishes-for-children-how-to-order-without-making-the-whole-meal-bland/",
+  "date": "2026-11-12T11:41:00",
+  "dateGmt": "2026-11-12T11:41:00",
+  "modified": "2026-11-30T11:10:32",
+  "modifiedGmt": "2026-11-30T11:10:32",
+  "wpTitle": "Mild Indian Dishes for Children: How to Order Without Making the Whole Meal Bland",
+  "excerptHtml": "<p>You may be wondering if Indian food is okay for children because of what it&#8217;s known for- spicy! You do not have to worry about that because Indian dishes are cooked based on one&#8217;s interest in the level of seasoning.&nbsp; There are so many dishes to try out, even if you want to enjoy the [&hellip;]</p>\n",
+  "excerptText": "You may be wondering if Indian food is okay for children because of what it’s known for- spicy! You do not have to worry about that because Indian dishes are cooked based on one’s interest in the level of seasoning.  There are so many dishes to try out, even if you want to enjoy the […]",
+  "author": {
+    "id": 1,
+    "name": "admin",
+    "slug": "admin_79tmk8fe"
+  },
+  "categories": [
+    {
+      "id": 1,
+      "name": "Uncategorized",
+      "slug": "uncategorized"
+    }
+  ],
+  "tags": [],
+  "featuredImage": {
+    "id": 1811,
+    "url": "https://crownindianwindang.com.au/wp-content/uploads/2026/11/Mild-Indian-Dishes-for-Children.png",
+    "alt": "Child enjoying mild Indian dishes at Crown Indian Cuisine Windang.",
+    "width": 1672,
+    "height": 941
+  },
+  "seo": {
+    "title": "Mild Indian Food for Kids: What to Order | Crown Indian Cuisine Windang",
+    "canonical": "https://crownindianwindang.com.au/mild-indian-dishes-for-children-how-to-order-without-making-the-whole-meal-bland/",
+    "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+    "description": "Explore mild Indian dishes for children, including butter chicken, paneer dishes, khichdi, idli and biryani, plus tips for adjusting spice and checking allergens.",
+    "meta": {
+      "viewport": "width=device-width, initial-scale=1",
+      "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+      "description": "Explore mild Indian dishes for children, including butter chicken, paneer dishes, khichdi, idli and biryani, plus tips for adjusting spice and checking allergens.",
+      "author": "admin",
+      "generator": "Elementor 3.31.5; features: e_font_icon_svg, additional_custom_breakpoints, e_element_cache; settings: css_print_method-external, google_font-enabled, font_display-swap",
+      "msapplication-TileImage": "https://crownindianwindang.com.au/wp-content/uploads/2025/09/favnew.png"
+    },
+    "openGraph": {
+      "og:locale": "en_US",
+      "og:type": "article",
+      "og:title": "Kid-Friendly Indian Dishes Without Making the Whole Meal Bland",
+      "og:description": "Learn how families can order Indian food for children while keeping flavour, variety and nutrition in the meal and accommodating spice preferences.",
+      "og:url": "https://crownindianwindang.com.au/mild-indian-dishes-for-children-how-to-order-without-making-the-whole-meal-bland/",
+      "og:site_name": "Crown Indian Cuisine Windang",
+      "article:publisher": "https://www.facebook.com/crownindianwindang",
+      "article:published_time": "2026-11-12T11:41:00+00:00",
+      "article:modified_time": "2026-11-30T11:10:32+00:00",
+      "og:image": "https://crownindianwindang.com.au/wp-content/uploads/2026/11/Mild-Indian-Dishes-for-Children.png",
+      "og:image:width": "1672",
+      "og:image:height": "941",
+      "og:image:type": "image/png"
+    },
+    "twitter": {
+      "twitter:card": "summary_large_image",
+      "twitter:label1": "Written by",
+      "twitter:data1": "admin",
+      "twitter:label2": "Est. reading time",
+      "twitter:data2": "4 minutes"
+    },
+    "links": {
+      "canonical": "https://crownindianwindang.com.au/mild-indian-dishes-for-children-how-to-order-without-making-the-whole-meal-bland/",
+      "icon": [
+        "https://crownindianwindang.com.au/wp-content/uploads/2025/09/favnew.png",
+        "https://crownindianwindang.com.au/wp-content/uploads/2025/09/favnew.png"
+      ],
+      "apple-touch-icon": "https://crownindianwindang.com.au/wp-content/uploads/2025/09/favnew.png"
+    },
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "Article",
+            "@id": "https://crownindianwindang.com.au/mild-indian-dishes-for-children-how-to-order-without-making-the-whole-meal-bland/#article",
+            "isPartOf": {
+              "@id": "https://crownindianwindang.com.au/mild-indian-dishes-for-children-how-to-order-without-making-the-whole-meal-bland/"
+            },
+            "author": {
+              "name": "admin",
+              "@id": "https://crownindianwindang.com.au/#/schema/person/58afb82a2d5e4fcf8664652c3e50338d"
+            },
+            "headline": "Mild Indian Dishes for Children: How to Order Without Making the Whole Meal Bland",
+            "datePublished": "2026-11-12T11:41:00+00:00",
+            "dateModified": "2026-11-30T11:10:32+00:00",
+            "mainEntityOfPage": {
+              "@id": "https://crownindianwindang.com.au/mild-indian-dishes-for-children-how-to-order-without-making-the-whole-meal-bland/"
+            },
+            "wordCount": 802,
+            "commentCount": 0,
+            "publisher": {
+              "@id": "https://crownindianwindang.com.au/#organization"
+            },
+            "image": {
+              "@id": "https://crownindianwindang.com.au/mild-indian-dishes-for-children-how-to-order-without-making-the-whole-meal-bland/#primaryimage"
+            },
+            "thumbnailUrl": "https://crownindianwindang.com.au/wp-content/uploads/2026/11/Mild-Indian-Dishes-for-Children.png",
+            "inLanguage": "en-US",
+            "potentialAction": [
+              {
+                "@type": "CommentAction",
+                "name": "Comment",
+                "target": [
+                  "https://crownindianwindang.com.au/mild-indian-dishes-for-children-how-to-order-without-making-the-whole-meal-bland/#respond"
+                ]
+              }
+            ]
+          },
+          {
+            "@type": "WebPage",
+            "@id": "https://crownindianwindang.com.au/mild-indian-dishes-for-children-how-to-order-without-making-the-whole-meal-bland/",
+            "url": "https://crownindianwindang.com.au/mild-indian-dishes-for-children-how-to-order-without-making-the-whole-meal-bland/",
+            "name": "Mild Indian Food for Kids: What to Order | Crown Indian Cuisine Windang",
+            "isPartOf": {
+              "@id": "https://crownindianwindang.com.au/#website"
+            },
+            "primaryImageOfPage": {
+              "@id": "https://crownindianwindang.com.au/mild-indian-dishes-for-children-how-to-order-without-making-the-whole-meal-bland/#primaryimage"
+            },
+            "image": {
+              "@id": "https://crownindianwindang.com.au/mild-indian-dishes-for-children-how-to-order-without-making-the-whole-meal-bland/#primaryimage"
+            },
+            "thumbnailUrl": "https://crownindianwindang.com.au/wp-content/uploads/2026/11/Mild-Indian-Dishes-for-Children.png",
+            "datePublished": "2026-11-12T11:41:00+00:00",
+            "dateModified": "2026-11-30T11:10:32+00:00",
+            "description": "Explore mild Indian dishes for children, including butter chicken, paneer dishes, khichdi, idli and biryani, plus tips for adjusting spice and checking allergens.",
+            "breadcrumb": {
+              "@id": "https://crownindianwindang.com.au/mild-indian-dishes-for-children-how-to-order-without-making-the-whole-meal-bland/#breadcrumb"
+            },
+            "inLanguage": "en-US",
+            "potentialAction": [
+              {
+                "@type": "ReadAction",
+                "target": [
+                  "https://crownindianwindang.com.au/mild-indian-dishes-for-children-how-to-order-without-making-the-whole-meal-bland/"
+                ]
+              }
+            ]
+          },
+          {
+            "@type": "ImageObject",
+            "inLanguage": "en-US",
+            "@id": "https://crownindianwindang.com.au/mild-indian-dishes-for-children-how-to-order-without-making-the-whole-meal-bland/#primaryimage",
+            "url": "https://crownindianwindang.com.au/wp-content/uploads/2026/11/Mild-Indian-Dishes-for-Children.png",
+            "contentUrl": "https://crownindianwindang.com.au/wp-content/uploads/2026/11/Mild-Indian-Dishes-for-Children.png",
+            "width": 1672,
+            "height": 941,
+            "caption": "A child enjoying a variety of mild Indian dishes for kids at Crown Indian Cuisine Windang."
+          },
+          {
+            "@type": "BreadcrumbList",
+            "@id": "https://crownindianwindang.com.au/mild-indian-dishes-for-children-how-to-order-without-making-the-whole-meal-bland/#breadcrumb",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://crownindianwindang.com.au/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Mild Indian Dishes for Children: How to Order Without Making the Whole Meal Bland"
+              }
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://crownindianwindang.com.au/#website",
+            "url": "https://crownindianwindang.com.au/",
+            "name": "Crown Indian Cuisine Windang",
+            "description": "",
+            "publisher": {
+              "@id": "https://crownindianwindang.com.au/#organization"
+            },
+            "potentialAction": [
+              {
+                "@type": "SearchAction",
+                "target": {
+                  "@type": "EntryPoint",
+                  "urlTemplate": "https://crownindianwindang.com.au/?s={search_term_string}"
+                },
+                "query-input": {
+                  "@type": "PropertyValueSpecification",
+                  "valueRequired": true,
+                  "valueName": "search_term_string"
+                }
+              }
+            ],
+            "inLanguage": "en-US"
+          },
+          {
+            "@type": "Organization",
+            "@id": "https://crownindianwindang.com.au/#organization",
+            "name": "Crown Indian Cuisine Windang",
+            "url": "https://crownindianwindang.com.au/",
+            "logo": {
+              "@type": "ImageObject",
+              "inLanguage": "en-US",
+              "@id": "https://crownindianwindang.com.au/#/schema/logo/image/",
+              "url": "https://crownindianwindang.com.au/wp-content/uploads/2025/09/whislod.png",
+              "contentUrl": "https://crownindianwindang.com.au/wp-content/uploads/2025/09/whislod.png",
+              "width": 280,
+              "height": 160,
+              "caption": "Crown Indian Cuisine Windang"
+            },
+            "image": {
+              "@id": "https://crownindianwindang.com.au/#/schema/logo/image/"
+            },
+            "sameAs": [
+              "https://www.facebook.com/crownindianwindang",
+              "https://www.instagram.com/crownindianwindang/",
+              "https://www.youtube.com/@CrownIndianWindang"
+            ]
+          },
+          {
+            "@type": "Person",
+            "@id": "https://crownindianwindang.com.au/#/schema/person/58afb82a2d5e4fcf8664652c3e50338d",
+            "name": "admin",
+            "image": {
+              "@type": "ImageObject",
+              "inLanguage": "en-US",
+              "@id": "https://crownindianwindang.com.au/wp-content/litespeed/avatar/36d01b5a7e6c9204a34bcf2fa1a4d3e2.jpg?ver=1797706579",
+              "url": "https://crownindianwindang.com.au/wp-content/litespeed/avatar/36d01b5a7e6c9204a34bcf2fa1a4d3e2.jpg?ver=1797706579",
+              "contentUrl": "https://crownindianwindang.com.au/wp-content/litespeed/avatar/36d01b5a7e6c9204a34bcf2fa1a4d3e2.jpg?ver=1797706579",
+              "caption": "admin"
+            },
+            "sameAs": [
+              "https://mittalforgings.in/crown02"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "yoastHeadJson": {
+    "title": "Mild Indian Food for Kids: What to Order | Crown Indian Cuisine Windang",
+    "description": "Explore mild Indian dishes for children, including butter chicken, paneer dishes, khichdi, idli and biryani, plus tips for adjusting spice and checking allergens.",
+    "robots": {
+      "index": "index",
+      "follow": "follow",
+      "max-snippet": "max-snippet:-1",
+      "max-image-preview": "max-image-preview:large",
+      "max-video-preview": "max-video-preview:-1"
+    },
+    "canonical": "https://crownindianwindang.com.au/mild-indian-dishes-for-children-how-to-order-without-making-the-whole-meal-bland/",
+    "og_locale": "en_US",
+    "og_type": "article",
+    "og_title": "Kid-Friendly Indian Dishes Without Making the Whole Meal Bland",
+    "og_description": "Learn how families can order Indian food for children while keeping flavour, variety and nutrition in the meal and accommodating spice preferences.",
+    "og_url": "https://crownindianwindang.com.au/mild-indian-dishes-for-children-how-to-order-without-making-the-whole-meal-bland/",
+    "og_site_name": "Crown Indian Cuisine Windang",
+    "article_publisher": "https://www.facebook.com/crownindianwindang",
+    "article_published_time": "2026-11-12T11:41:00+00:00",
+    "article_modified_time": "2026-11-30T11:10:32+00:00",
+    "og_image": [
+      {
+        "width": 1672,
+        "height": 941,
+        "url": "https://crownindianwindang.com.au/wp-content/uploads/2026/11/Mild-Indian-Dishes-for-Children.png",
+        "type": "image/png"
+      }
+    ],
+    "author": "admin",
+    "twitter_card": "summary_large_image",
+    "twitter_misc": {
+      "Written by": "admin",
+      "Est. reading time": "4 minutes"
+    },
+    "schema": {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Article",
+          "@id": "https://crownindianwindang.com.au/mild-indian-dishes-for-children-how-to-order-without-making-the-whole-meal-bland/#article",
+          "isPartOf": {
+            "@id": "https://crownindianwindang.com.au/mild-indian-dishes-for-children-how-to-order-without-making-the-whole-meal-bland/"
+          },
+          "author": {
+            "name": "admin",
+            "@id": "https://crownindianwindang.com.au/#/schema/person/58afb82a2d5e4fcf8664652c3e50338d"
+          },
+          "headline": "Mild Indian Dishes for Children: How to Order Without Making the Whole Meal Bland",
+          "datePublished": "2026-11-12T11:41:00+00:00",
+          "dateModified": "2026-11-30T11:10:32+00:00",
+          "mainEntityOfPage": {
+            "@id": "https://crownindianwindang.com.au/mild-indian-dishes-for-children-how-to-order-without-making-the-whole-meal-bland/"
+          },
+          "wordCount": 802,
+          "commentCount": 0,
+          "publisher": {
+            "@id": "https://crownindianwindang.com.au/#organization"
+          },
+          "image": {
+            "@id": "https://crownindianwindang.com.au/mild-indian-dishes-for-children-how-to-order-without-making-the-whole-meal-bland/#primaryimage"
+          },
+          "thumbnailUrl": "https://crownindianwindang.com.au/wp-content/uploads/2026/11/Mild-Indian-Dishes-for-Children.png",
+          "inLanguage": "en-US",
+          "potentialAction": [
+            {
+              "@type": "CommentAction",
+              "name": "Comment",
+              "target": [
+                "https://crownindianwindang.com.au/mild-indian-dishes-for-children-how-to-order-without-making-the-whole-meal-bland/#respond"
+              ]
+            }
+          ]
+        },
+        {
+          "@type": "WebPage",
+          "@id": "https://crownindianwindang.com.au/mild-indian-dishes-for-children-how-to-order-without-making-the-whole-meal-bland/",
+          "url": "https://crownindianwindang.com.au/mild-indian-dishes-for-children-how-to-order-without-making-the-whole-meal-bland/",
+          "name": "Mild Indian Food for Kids: What to Order | Crown Indian Cuisine Windang",
+          "isPartOf": {
+            "@id": "https://crownindianwindang.com.au/#website"
+          },
+          "primaryImageOfPage": {
+            "@id": "https://crownindianwindang.com.au/mild-indian-dishes-for-children-how-to-order-without-making-the-whole-meal-bland/#primaryimage"
+          },
+          "image": {
+            "@id": "https://crownindianwindang.com.au/mild-indian-dishes-for-children-how-to-order-without-making-the-whole-meal-bland/#primaryimage"
+          },
+          "thumbnailUrl": "https://crownindianwindang.com.au/wp-content/uploads/2026/11/Mild-Indian-Dishes-for-Children.png",
+          "datePublished": "2026-11-12T11:41:00+00:00",
+          "dateModified": "2026-11-30T11:10:32+00:00",
+          "description": "Explore mild Indian dishes for children, including butter chicken, paneer dishes, khichdi, idli and biryani, plus tips for adjusting spice and checking allergens.",
+          "breadcrumb": {
+            "@id": "https://crownindianwindang.com.au/mild-indian-dishes-for-children-how-to-order-without-making-the-whole-meal-bland/#breadcrumb"
+          },
+          "inLanguage": "en-US",
+          "potentialAction": [
+            {
+              "@type": "ReadAction",
+              "target": [
+                "https://crownindianwindang.com.au/mild-indian-dishes-for-children-how-to-order-without-making-the-whole-meal-bland/"
+              ]
+            }
+          ]
+        },
+        {
+          "@type": "ImageObject",
+          "inLanguage": "en-US",
+          "@id": "https://crownindianwindang.com.au/mild-indian-dishes-for-children-how-to-order-without-making-the-whole-meal-bland/#primaryimage",
+          "url": "https://crownindianwindang.com.au/wp-content/uploads/2026/11/Mild-Indian-Dishes-for-Children.png",
+          "contentUrl": "https://crownindianwindang.com.au/wp-content/uploads/2026/11/Mild-Indian-Dishes-for-Children.png",
+          "width": 1672,
+          "height": 941,
+          "caption": "A child enjoying a variety of mild Indian dishes for kids at Crown Indian Cuisine Windang."
+        },
+        {
+          "@type": "BreadcrumbList",
+          "@id": "https://crownindianwindang.com.au/mild-indian-dishes-for-children-how-to-order-without-making-the-whole-meal-bland/#breadcrumb",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://crownindianwindang.com.au/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Mild Indian Dishes for Children: How to Order Without Making the Whole Meal Bland"
+            }
+          ]
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://crownindianwindang.com.au/#website",
+          "url": "https://crownindianwindang.com.au/",
+          "name": "Crown Indian Cuisine Windang",
+          "description": "",
+          "publisher": {
+            "@id": "https://crownindianwindang.com.au/#organization"
+          },
+          "potentialAction": [
+            {
+              "@type": "SearchAction",
+              "target": {
+                "@type": "EntryPoint",
+                "urlTemplate": "https://crownindianwindang.com.au/?s={search_term_string}"
+              },
+              "query-input": {
+                "@type": "PropertyValueSpecification",
+                "valueRequired": true,
+                "valueName": "search_term_string"
+              }
+            }
+          ],
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "Organization",
+          "@id": "https://crownindianwindang.com.au/#organization",
+          "name": "Crown Indian Cuisine Windang",
+          "url": "https://crownindianwindang.com.au/",
+          "logo": {
+            "@type": "ImageObject",
+            "inLanguage": "en-US",
+            "@id": "https://crownindianwindang.com.au/#/schema/logo/image/",
+            "url": "https://crownindianwindang.com.au/wp-content/uploads/2025/09/whislod.png",
+            "contentUrl": "https://crownindianwindang.com.au/wp-content/uploads/2025/09/whislod.png",
+            "width": 280,
+            "height": 160,
+            "caption": "Crown Indian Cuisine Windang"
+          },
+          "image": {
+            "@id": "https://crownindianwindang.com.au/#/schema/logo/image/"
+          },
+          "sameAs": [
+            "https://www.facebook.com/crownindianwindang",
+            "https://www.instagram.com/crownindianwindang/",
+            "https://www.youtube.com/@CrownIndianWindang"
+          ]
+        },
+        {
+          "@type": "Person",
+          "@id": "https://crownindianwindang.com.au/#/schema/person/58afb82a2d5e4fcf8664652c3e50338d",
+          "name": "admin",
+          "image": {
+            "@type": "ImageObject",
+            "inLanguage": "en-US",
+            "@id": "https://crownindianwindang.com.au/wp-content/litespeed/avatar/36d01b5a7e6c9204a34bcf2fa1a4d3e2.jpg?ver=1797706579",
+            "url": "https://crownindianwindang.com.au/wp-content/litespeed/avatar/36d01b5a7e6c9204a34bcf2fa1a4d3e2.jpg?ver=1797706579",
+            "contentUrl": "https://crownindianwindang.com.au/wp-content/litespeed/avatar/36d01b5a7e6c9204a34bcf2fa1a4d3e2.jpg?ver=1797706579",
+            "caption": "admin"
+          },
+          "sameAs": [
+            "https://mittalforgings.in/crown02"
+          ]
+        }
+      ]
+    }
+  },
+  "headings": [
+    {
+      "level": "h2",
+      "text": "Contact Us"
+    },
+    {
+      "level": "h1",
+      "text": "Mild Indian Dishes for Children: How to Order Without Making the Whole Meal Bland"
+    }
+  ],
+  "content": {
+    "wpRenderedHtml": "\n<p class=\"wp-block-paragraph\">You may be wondering if Indian food is okay for children because of what it&#8217;s known for- spicy! You do not have to worry about that because Indian dishes are cooked based on one&#8217;s interest in the level of seasoning.&nbsp;</p>\n\n\n\n<p class=\"wp-block-paragraph\">There are so many dishes to try out, even if you want to enjoy the dishes with children. Indian dishes are not only known for being rich in seasoning but also in nutrients; the cooking methods and the herbal ingredients make them nutrient-dense for children to savor and be nourished. The convenient part is that you can order <a href=\"https://crownindianwindang.com.au/smart-ordering-how-to-order-indian-restaurant-dishes-for-both-children-and-adults/\"><strong>mild Indian food for kids</strong></a> or make some changes to the ingredients when ordering. Now the question would be: which dishes can you order for children? This blog is provided to answer the question and to also provide questions that you can ask the waiter when ordering. </p>\n\n\n\n<figure class=\"wp-block-image size-large\"><img fetchpriority=\"high\" decoding=\"async\" width=\"1024\" height=\"576\" src=\"https://spcdn.shortpixel.ai/spio/ret_img,q_cdnize,to_auto,s_webp:avif/crownindianwindang.com.au/wp-content/uploads/2026/11/Cozy-Copper-Bowl-Indian-Feast-1024x576.png\" alt=\"Mild Indian curry with naan and rice on a dining table.\" class=\"wp-image-1812\" srcset=\"https://spcdn.shortpixel.ai/spio/ret_img,q_cdnize,to_auto,s_webp:avif/crownindianwindang.com.au/wp-content/uploads/2026/11/Cozy-Copper-Bowl-Indian-Feast-1024x576.png 1024w, https://spcdn.shortpixel.ai/spio/ret_img,q_cdnize,to_auto,s_webp:avif/crownindianwindang.com.au/wp-content/uploads/2026/11/Cozy-Copper-Bowl-Indian-Feast-300x169.png 300w, https://spcdn.shortpixel.ai/spio/ret_img,q_cdnize,to_auto,s_webp:avif/crownindianwindang.com.au/wp-content/uploads/2026/11/Cozy-Copper-Bowl-Indian-Feast-768x432.png 768w, https://spcdn.shortpixel.ai/spio/ret_img,q_cdnize,to_auto,s_webp:avif/crownindianwindang.com.au/wp-content/uploads/2026/11/Cozy-Copper-Bowl-Indian-Feast-1536x864.png 1536w, https://spcdn.shortpixel.ai/spio/ret_img,q_cdnize,to_auto,s_webp:avif/crownindianwindang.com.au/wp-content/uploads/2026/11/Cozy-Copper-Bowl-Indian-Feast.png 1672w\" sizes=\"(max-width: 1024px) 100vw, 1024px\" /><figcaption class=\"wp-element-caption\">Mild Indian curry served with basmati rice, raita, and warm naan bread.</figcaption></figure>\n\n\n\n<p class=\"wp-block-paragraph\"><strong>Dishes you can order for kids</strong>&nbsp;</p>\n\n\n\n<p class=\"wp-block-paragraph\"><strong>Butter chicken or paneer butter masala&nbsp;</strong></p>\n\n\n\n<p class=\"wp-block-paragraph\">The classic butter chicken is not only enjoyed by adults; it&#8217;s mouth-watering for children as well. If you are not sure what to order for the child, butter chicken for the non-veg and paneer butter masala for the vegetarians is a comfortable choice. A dish that is hearty and fulfilling, like the butter dishes, is easy for children to enjoy and finish. It is not simply because the dish is delicious, but it is also nutritious; it can be easily paired, and the portions can be regulated.&nbsp;</p>\n\n\n\n<p class=\"wp-block-paragraph\"><strong>Vegetable Khichdi</strong></p>\n\n\n\n<p class=\"wp-block-paragraph\">If you want to have dinner at an Indian restaurant but still want to make sure that your kids have a well-balanced meal, the vegetable Khichdi works best. The preparation process makes the food hearty and easy to eat, and it has a subtle, well-balanced seasoning that makes the dish more appetizing.</p>\n\n\n\n<p class=\"wp-block-paragraph\"><strong>Idli with yoghurt or gentle dip</strong></p>\n\n\n\n<p class=\"wp-block-paragraph\">If you are looking for a simple dish and still a fulfilling idli, a side dish of yoghurt can be the best option. It is a dish of steamed rice that is paired with yogurt. It is mostly enjoyed as breakfast. It is a gentle way to introduce Indian dishes to children, as it does not have any striking seasoning.&nbsp;</p>\n\n\n\n<p class=\"wp-block-paragraph\"><strong>Chicken Biryani&nbsp;</strong></p>\n\n\n\n<p class=\"wp-block-paragraph\">An exciting yet well-balanced dish is chicken biryani; the chicken is tender, and the rice is seasoned and mixed together. Children can enjoy it because it is an exciting dish that has a perfect blend, is easily digested and is rich in nutrients.&nbsp;</p>\n\n\n\n<p class=\"wp-block-paragraph\">Tips on how to order for children&nbsp;</p>\n\n\n\n<p class=\"wp-block-paragraph\"><strong>What to ask the waiter when ordering the food</strong></p>\n\n\n\n<ul class=\"wp-block-list\">\n<li>In case the child is allergic to certain ingredients, inquire about the ingredients in the selected dishes and, if present, ask if they could be changed.&nbsp;</li>\n\n\n\n<li>Indian restaurants can make changes to the ingredients to meet any dietary restrictions or recommend similar dishes that do not incorporate the allergens.&nbsp;</li>\n\n\n\n<li>Inquire about the level of seasoning and make any personal changes if required.</li>\n\n\n\n<li>The level of seasoning varies with every dish, and in most cases, the menu may clarify it; you can make changes to how you want the seasoning.&nbsp;</li>\n</ul>\n\n\n\n<figure class=\"wp-block-image size-large\"><img decoding=\"async\" width=\"1024\" height=\"577\" src=\"https://spcdn.shortpixel.ai/spio/ret_img,q_cdnize,to_auto,s_webp:avif/crownindianwindang.com.au/wp-content/uploads/2026/11/Warm-Mother-Daughter-Indian-Feast-1024x577.png\" alt=\"Mother and daughter enjoying Indian curry and naan at Crown Indian Cuisine Windang.\" class=\"wp-image-1813\" srcset=\"https://spcdn.shortpixel.ai/spio/ret_img,q_cdnize,to_auto,s_webp:avif/crownindianwindang.com.au/wp-content/uploads/2026/11/Warm-Mother-Daughter-Indian-Feast-1024x577.png 1024w, https://spcdn.shortpixel.ai/spio/ret_img,q_cdnize,to_auto,s_webp:avif/crownindianwindang.com.au/wp-content/uploads/2026/11/Warm-Mother-Daughter-Indian-Feast-300x169.png 300w, https://spcdn.shortpixel.ai/spio/ret_img,q_cdnize,to_auto,s_webp:avif/crownindianwindang.com.au/wp-content/uploads/2026/11/Warm-Mother-Daughter-Indian-Feast-767x432.png 767w, https://spcdn.shortpixel.ai/spio/ret_img,q_cdnize,to_auto,s_webp:avif/crownindianwindang.com.au/wp-content/uploads/2026/11/Warm-Mother-Daughter-Indian-Feast-1536x865.png 1536w, https://spcdn.shortpixel.ai/spio/ret_img,q_cdnize,to_auto,s_webp:avif/crownindianwindang.com.au/wp-content/uploads/2026/11/Warm-Mother-Daughter-Indian-Feast.png 1671w\" sizes=\"(max-width: 1024px) 100vw, 1024px\" /><figcaption class=\"wp-element-caption\">Mother and daughter sharing a flavorful Indian meal at Crown Indian Cuisine Windang.</figcaption></figure>\n\n\n\n<p class=\"wp-block-paragraph\"><strong>Conclusion&nbsp;</strong></p>\n\n\n\n<p class=\"wp-block-paragraph\">It&#8217;s not simply about enjoying the food for the kids but making sure that they are nourished by what they eat. If the child is picky, you can always start slowly with very small portions until the child becomes used to the dishes aside from what they usually eat. The best Indian restaurants always make sure to pay attention to the client&#8217;s request, especially if ordering for a child. <a href=\"https://crownindianwindang.com.au/\">Crown Indian Cuisine</a> can be a good place to start trying <strong>mild Indian food for kids</strong>, where Mr. Sandeep ensures that the food is not only mouth-watering but nourishing for the kids.</p>\n\n\n\n<p class=\"wp-block-paragraph\"><strong>FAQ&#8217;s&nbsp;</strong></p>\n\n\n\n<p class=\"wp-block-paragraph\"><strong>What kind of seasoning is in the Biryani?</strong></p>\n\n\n\n<p class=\"wp-block-paragraph\">It has a combination of various spices such as cinnamon, cloves, bay leaves, biryani masala and turmeric, just to mention a few.&nbsp;</p>\n\n\n\n<p class=\"wp-block-paragraph\"><strong>Are there Indian drinks for kids to try out?</strong></p>\n\n\n\n<p class=\"wp-block-paragraph\">You can try drinks like mango lassi, Buttermilk, fresh coconut water or Nmbu Paani.&nbsp;</p>\n\n\n\n<p class=\"wp-block-paragraph\"><strong>What type of food can I start with to introduce my child to Indian food?</strong></p>\n\n\n\n<p class=\"wp-block-paragraph\">The best way to start off is with mildly seasoned food, appetizing yet nutritious and some creamy dishes.&nbsp;</p>\n\n\n\n<p class=\"wp-block-paragraph\"><strong>What&#8217;s the best way to slowly start introducing my child to Indian food?&nbsp;</strong></p>\n\n\n\n<p class=\"wp-block-paragraph\">Make it gradual until you start to notice that they are getting used to it; take note of what they enjoy the most.</p>\n",
+    "liveMainHtml": "<div class=\"elementor-element elementor-element-2b4230e e-flex e-con-boxed e-con e-parent\" data-id=\"2b4230e\" data-element_type=\"container\" data-settings=\"{&quot;background_background&quot;:&quot;classic&quot;}\"><div class=\"e-con-inner\"></div></div><div class=\"elementor-element elementor-element-4c99c263 e-flex e-con-boxed e-con e-parent\" data-id=\"4c99c263\" data-element_type=\"container\"><div class=\"e-con-inner\"><div class=\"elementor-element elementor-element-33cb3df e-con-full e-flex e-con e-child\" data-id=\"33cb3df\" data-element_type=\"container\"><div class=\"elementor-element elementor-element-f9fb667 e-con-full e-flex e-con e-child\" data-id=\"f9fb667\" data-element_type=\"container\"><div class=\"elementor-element elementor-element-2cbc1b4d e-con-full e-flex e-con e-child\" data-id=\"2cbc1b4d\" data-element_type=\"container\" data-settings=\"{&quot;background_background&quot;:&quot;classic&quot;}\"><div class=\"elementor-element elementor-element-4da18246 elementor-widget elementor-widget-heading\" data-id=\"4da18246\" data-element_type=\"widget\" data-widget_type=\"heading.default\"><h2 class=\"elementor-heading-title elementor-size-default\">Contact Us</h2></div><div class=\"elementor-element elementor-element-7a55fac7 elementor-widget elementor-widget-shortcode\" data-id=\"7a55fac7\" data-element_type=\"widget\" data-widget_type=\"shortcode.default\"><div class=\"elementor-shortcode\"><div class=\"wpcf7 no-js\" id=\"wpcf7-f388-p1810-o1\" lang=\"en-US\" dir=\"ltr\" data-wpcf7-id=\"388\"><div class=\"screen-reader-response\"><p role=\"status\" aria-live=\"polite\" aria-atomic=\"true\"></p><ul></ul></div><form action=\"/mild-indian-dishes-for-children-how-to-order-without-making-the-whole-meal-bland/#wpcf7-f388-p1810-o1\" method=\"post\" class=\"wpcf7-form init\" aria-label=\"Contact form\" novalidate=\"novalidate\" data-status=\"init\"><fieldset class=\"hidden-fields-container\"><input type=\"hidden\" name=\"_wpcf7\" value=\"388\"><input type=\"hidden\" name=\"_wpcf7_version\" value=\"6.1.5\"><input type=\"hidden\" name=\"_wpcf7_locale\" value=\"en_US\"><input type=\"hidden\" name=\"_wpcf7_unit_tag\" value=\"wpcf7-f388-p1810-o1\"><input type=\"hidden\" name=\"_wpcf7_container_post\" value=\"1810\"><input type=\"hidden\" name=\"_wpcf7_posted_data_hash\" value=\"\"><input type=\"hidden\" name=\"_wpcf7_recaptcha_response\" value=\"\"></fieldset><div class=\"bsm-1\"><div class=\"bsm-2\"><p><label> <span class=\"wpcf7-form-control-wrap\" data-name=\"text-822\"><input size=\"40\" maxlength=\"400\" class=\"wpcf7-form-control wpcf7-text wpcf7-validates-as-required\" aria-required=\"true\" aria-invalid=\"false\" placeholder=\"Enter your name\" value=\"\" type=\"text\" name=\"text-822\"></span> </label></p></div><div class=\"bsm-2\"><p><label><span class=\"wpcf7-form-control-wrap\" data-name=\"email-115\"><input size=\"40\" maxlength=\"400\" class=\"wpcf7-form-control wpcf7-email wpcf7-validates-as-required wpcf7-text wpcf7-validates-as-email\" aria-required=\"true\" aria-invalid=\"false\" placeholder=\"Enter your email\" value=\"\" type=\"email\" name=\"email-115\"></span></label></p></div></div><div class=\"bsm-3\"><p><label> <span class=\"wpcf7-form-control-wrap\" data-name=\"tel-318\"><input size=\"40\" maxlength=\"400\" class=\"wpcf7-form-control wpcf7-tel wpcf7-validates-as-required wpcf7-text wpcf7-validates-as-tel\" aria-required=\"true\" aria-invalid=\"false\" placeholder=\"Enter your phone number\" value=\"\" type=\"tel\" name=\"tel-318\"></span> </label></p></div><div class=\"bsm-3\"><p><label><span class=\"wpcf7-form-control-wrap\" data-name=\"textarea-157\"><textarea cols=\"40\" rows=\"10\" maxlength=\"2000\" class=\"wpcf7-form-control wpcf7-textarea wpcf7-validates-as-required\" aria-required=\"true\" aria-invalid=\"false\" placeholder=\"Type you message here...\" name=\"textarea-157\"></textarea></span></label></p></div><p><input class=\"wpcf7-form-control wpcf7-submit has-spinner\" type=\"submit\" value=\"Submit\"></p><input type=\"hidden\" class=\"wpcf7-pum\" value=\"{&quot;closepopup&quot;:false,&quot;closedelay&quot;:0,&quot;openpopup&quot;:false,&quot;openpopup_id&quot;:0}\"><div class=\"wpcf7-response-output\" aria-hidden=\"true\"></div></form></div></div></div></div></div><div class=\"elementor-element elementor-element-4e200391 e-con-full e-flex e-con e-child\" data-id=\"4e200391\" data-element_type=\"container\"><div class=\"elementor-element elementor-element-b89ebdf elementor-widget elementor-widget-theme-post-featured-image elementor-widget-image\" data-id=\"b89ebdf\" data-element_type=\"widget\" data-widget_type=\"theme-post-featured-image.default\">\n<img src=\"https://crownindianwindang.com.au/wp-content/uploads/2026/11/Mild-Indian-Dishes-for-Children.png\" loading=\"lazy\" alt=\"Child enjoying mild Indian dishes at Crown Indian Cuisine Windang.\" class=\"attachment-full size-full wp-image-1811\" height=\"941\" data-sizes=\"(max-width: 1672px) 100vw, 1672px\" width=\"1672\" srcset=\"https://crownindianwindang.com.au/wp-content/uploads/2026/11/Mild-Indian-Dishes-for-Children.png, https://crownindianwindang.com.au/wp-content/uploads/2026/11/Mild-Indian-Dishes-for-Children-300x169.png, https://crownindianwindang.com.au/wp-content/uploads/2026/11/Mild-Indian-Dishes-for-Children-1024x576.png, https://crownindianwindang.com.au/wp-content/uploads/2026/11/Mild-Indian-Dishes-for-Children-768x432.png, https://crownindianwindang.com.au/wp-content/uploads/2026/11/Mild-Indian-Dishes-for-Children-1536x864.png\"></div><div class=\"elementor-element elementor-element-14c91e3 elementor-widget elementor-widget-theme-post-title elementor-page-title elementor-widget-heading\" data-id=\"14c91e3\" data-element_type=\"widget\" data-widget_type=\"theme-post-title.default\"><h1 class=\"elementor-heading-title elementor-size-default\">Mild Indian Dishes for Children: How to Order Without Making the Whole Meal Bland</h1></div><div class=\"elementor-element elementor-element-f0f5293 elementor-widget elementor-widget-theme-post-content\" data-id=\"f0f5293\" data-element_type=\"widget\" data-widget_type=\"theme-post-content.default\"><div class=\"post-views content-post post-1810 entry-meta pvc-container pvc-views load-static\" data-pvc-metric=\"views\" data-pvc-type=\"post\" data-pvc-id=\"1810\" data-pvc-period=\"total\" data-pvc-server-formatted=\"true\"><span class=\"pvc-icon\" aria-hidden=\"true\"></span> <span class=\"post-views-label pvc-label\">Views:</span> <span class=\"post-views-count pvc-count\">59</span></div><p class=\"wp-block-paragraph\">You may be wondering if Indian food is okay for children because of what it’s known for- spicy! You do not have to worry about that because Indian dishes are cooked based on one’s interest in the level of seasoning.&nbsp;</p><p class=\"wp-block-paragraph\">There are so many dishes to try out, even if you want to enjoy the dishes with children. Indian dishes are not only known for being rich in seasoning but also in nutrients; the cooking methods and the herbal ingredients make them nutrient-dense for children to savor and be nourished. The convenient part is that you can order <a href=\"https://crownindianwindang.com.au/smart-ordering-how-to-order-indian-restaurant-dishes-for-both-children-and-adults/\"><strong>mild Indian food for kids</strong></a> or make some changes to the ingredients when ordering. Now the question would be: which dishes can you order for children? This blog is provided to answer the question and to also provide questions that you can ask the waiter when ordering.&nbsp;</p><figure class=\"wp-block-image size-large\"><img src=\"https://crownindianwindang.com.au/wp-content/uploads/2026/11/Cozy-Copper-Bowl-Indian-Feast-1024x576.png\" decoding=\"async\" width=\"1024\" height=\"576\" alt=\"Mild Indian curry with naan and rice on a dining table.\" class=\"wp-image-1812\" data-sizes=\"(max-width: 1024px) 100vw, 1024px\" srcset=\"https://crownindianwindang.com.au/wp-content/uploads/2026/11/Cozy-Copper-Bowl-Indian-Feast-1024x576.png, https://crownindianwindang.com.au/wp-content/uploads/2026/11/Cozy-Copper-Bowl-Indian-Feast-300x169.png, https://crownindianwindang.com.au/wp-content/uploads/2026/11/Cozy-Copper-Bowl-Indian-Feast-768x432.png, https://crownindianwindang.com.au/wp-content/uploads/2026/11/Cozy-Copper-Bowl-Indian-Feast-1536x864.png, https://crownindianwindang.com.au/wp-content/uploads/2026/11/Cozy-Copper-Bowl-Indian-Feast.png\"><figcaption class=\"wp-element-caption\">Mild Indian curry served with basmati rice, raita, and warm naan bread.</figcaption></figure><p class=\"wp-block-paragraph\"><strong>Dishes you can order for kids</strong>&nbsp;</p><p class=\"wp-block-paragraph\"><strong>Butter chicken or paneer butter masala&nbsp;</strong></p><p class=\"wp-block-paragraph\">The classic butter chicken is not only enjoyed by adults; it’s mouth-watering for children as well. If you are not sure what to order for the child, butter chicken for the non-veg and paneer butter masala for the vegetarians is a comfortable choice. A dish that is hearty and fulfilling, like the butter dishes, is easy for children to enjoy and finish. It is not simply because the dish is delicious, but it is also nutritious; it can be easily paired, and the portions can be regulated.&nbsp;</p><p class=\"wp-block-paragraph\"><strong>Vegetable Khichdi</strong></p><p class=\"wp-block-paragraph\">If you want to have dinner at an Indian restaurant but still want to make sure that your kids have a well-balanced meal, the vegetable Khichdi works best. The preparation process makes the food hearty and easy to eat, and it has a subtle, well-balanced seasoning that makes the dish more appetizing.</p><p class=\"wp-block-paragraph\"><strong>Idli with yoghurt or gentle dip</strong></p><p class=\"wp-block-paragraph\">If you are looking for a simple dish and still a fulfilling idli, a side dish of yoghurt can be the best option. It is a dish of steamed rice that is paired with yogurt. It is mostly enjoyed as breakfast. It is a gentle way to introduce Indian dishes to children, as it does not have any striking seasoning.&nbsp;</p><p class=\"wp-block-paragraph\"><strong>Chicken Biryani&nbsp;</strong></p><p class=\"wp-block-paragraph\">An exciting yet well-balanced dish is chicken biryani; the chicken is tender, and the rice is seasoned and mixed together. Children can enjoy it because it is an exciting dish that has a perfect blend, is easily digested and is rich in nutrients.&nbsp;</p><p class=\"wp-block-paragraph\">Tips on how to order for children&nbsp;</p><p class=\"wp-block-paragraph\"><strong>What to ask the waiter when ordering the food</strong></p><ul class=\"wp-block-list\"><li>In case the child is allergic to certain ingredients, inquire about the ingredients in the selected dishes and, if present, ask if they could be changed.&nbsp;</li><li>Indian restaurants can make changes to the ingredients to meet any dietary restrictions or recommend similar dishes that do not incorporate the allergens.&nbsp;</li><li>Inquire about the level of seasoning and make any personal changes if required.</li><li>The level of seasoning varies with every dish, and in most cases, the menu may clarify it; you can make changes to how you want the seasoning.&nbsp;</li></ul><figure class=\"wp-block-image size-large\"><img src=\"https://crownindianwindang.com.au/wp-content/uploads/2026/11/Warm-Mother-Daughter-Indian-Feast-1024x577.png\" decoding=\"async\" width=\"1024\" height=\"577\" alt=\"Mother and daughter enjoying Indian curry and naan at Crown Indian Cuisine Windang.\" class=\"wp-image-1813\" data-sizes=\"(max-width: 1024px) 100vw, 1024px\" srcset=\"https://crownindianwindang.com.au/wp-content/uploads/2026/11/Warm-Mother-Daughter-Indian-Feast-1024x577.png, https://crownindianwindang.com.au/wp-content/uploads/2026/11/Warm-Mother-Daughter-Indian-Feast-300x169.png, https://crownindianwindang.com.au/wp-content/uploads/2026/11/Warm-Mother-Daughter-Indian-Feast-767x432.png, https://crownindianwindang.com.au/wp-content/uploads/2026/11/Warm-Mother-Daughter-Indian-Feast-1536x865.png, https://crownindianwindang.com.au/wp-content/uploads/2026/11/Warm-Mother-Daughter-Indian-Feast.png\"><figcaption class=\"wp-element-caption\">Mother and daughter sharing a flavorful Indian meal at Crown Indian Cuisine Windang.</figcaption></figure><p class=\"wp-block-paragraph\"><strong>Conclusion&nbsp;</strong></p><p class=\"wp-block-paragraph\">It’s not simply about enjoying the food for the kids but making sure that they are nourished by what they eat. If the child is picky, you can always start slowly with very small portions until the child becomes used to the dishes aside from what they usually eat. The best Indian restaurants always make sure to pay attention to the client’s request, especially if ordering for a child. <a href=\"https://crownindianwindang.com.au/\">Crown Indian Cuisine</a> can be a good place to start trying <strong>mild Indian food for kids</strong>, where Mr. Sandeep ensures that the food is not only mouth-watering but nourishing for the kids.</p><p class=\"wp-block-paragraph\"><strong>FAQ’s&nbsp;</strong></p><p class=\"wp-block-paragraph\"><strong>What kind of seasoning is in the Biryani?</strong></p><p class=\"wp-block-paragraph\">It has a combination of various spices such as cinnamon, cloves, bay leaves, biryani masala and turmeric, just to mention a few.&nbsp;</p><p class=\"wp-block-paragraph\"><strong>Are there Indian drinks for kids to try out?</strong></p><p class=\"wp-block-paragraph\">You can try drinks like mango lassi, Buttermilk, fresh coconut water or Nmbu Paani.&nbsp;</p><p class=\"wp-block-paragraph\"><strong>What type of food can I start with to introduce my child to Indian food?</strong></p><p class=\"wp-block-paragraph\">The best way to start off is with mildly seasoned food, appetizing yet nutritious and some creamy dishes.&nbsp;</p><p class=\"wp-block-paragraph\"><strong>What’s the best way to slowly start introducing my child to Indian food?&nbsp;</strong></p><p class=\"wp-block-paragraph\">Make it gradual until you start to notice that they are getting used to it; take note of what they enjoy the most.</p></div></div></div></div></div>",
+    "markdown": "You may be wondering if Indian food is okay for children because of what it’s known for- spicy! You do not have to worry about that because Indian dishes are cooked based on one’s interest in the level of seasoning. \n\nThere are so many dishes to try out, even if you want to enjoy the dishes with children. Indian dishes are not only known for being rich in seasoning but also in nutrients; the cooking methods and the herbal ingredients make them nutrient-dense for children to savor and be nourished. The convenient part is that you can order [**mild Indian food for kids**](https://crownindianwindang.com.au/smart-ordering-how-to-order-indian-restaurant-dishes-for-both-children-and-adults/) or make some changes to the ingredients when ordering. Now the question would be: which dishes can you order for children? This blog is provided to answer the question and to also provide questions that you can ask the waiter when ordering. \n\n![Mild Indian curry with naan and rice on a dining table.](https://spcdn.shortpixel.ai/spio/ret_img,q_cdnize,to_auto,s_webp:avif/crownindianwindang.com.au/wp-content/uploads/2026/11/Cozy-Copper-Bowl-Indian-Feast-1024x576.png)\n\nMild Indian curry served with basmati rice, raita, and warm naan bread.\n\n**Dishes you can order for kids** \n\n**Butter chicken or paneer butter masala** \n\nThe classic butter chicken is not only enjoyed by adults; it’s mouth-watering for children as well. If you are not sure what to order for the child, butter chicken for the non-veg and paneer butter masala for the vegetarians is a comfortable choice. A dish that is hearty and fulfilling, like the butter dishes, is easy for children to enjoy and finish. It is not simply because the dish is delicious, but it is also nutritious; it can be easily paired, and the portions can be regulated. \n\n**Vegetable Khichdi**\n\nIf you want to have dinner at an Indian restaurant but still want to make sure that your kids have a well-balanced meal, the vegetable Khichdi works best. The preparation process makes the food hearty and easy to eat, and it has a subtle, well-balanced seasoning that makes the dish more appetizing.\n\n**Idli with yoghurt or gentle dip**\n\nIf you are looking for a simple dish and still a fulfilling idli, a side dish of yoghurt can be the best option. It is a dish of steamed rice that is paired with yogurt. It is mostly enjoyed as breakfast. It is a gentle way to introduce Indian dishes to children, as it does not have any striking seasoning. \n\n**Chicken Biryani** \n\nAn exciting yet well-balanced dish is chicken biryani; the chicken is tender, and the rice is seasoned and mixed together. Children can enjoy it because it is an exciting dish that has a perfect blend, is easily digested and is rich in nutrients. \n\nTips on how to order for children \n\n**What to ask the waiter when ordering the food**\n\n-   In case the child is allergic to certain ingredients, inquire about the ingredients in the selected dishes and, if present, ask if they could be changed. \n-   Indian restaurants can make changes to the ingredients to meet any dietary restrictions or recommend similar dishes that do not incorporate the allergens. \n-   Inquire about the level of seasoning and make any personal changes if required.\n-   The level of seasoning varies with every dish, and in most cases, the menu may clarify it; you can make changes to how you want the seasoning. \n\n![Mother and daughter enjoying Indian curry and naan at Crown Indian Cuisine Windang.](https://spcdn.shortpixel.ai/spio/ret_img,q_cdnize,to_auto,s_webp:avif/crownindianwindang.com.au/wp-content/uploads/2026/11/Warm-Mother-Daughter-Indian-Feast-1024x577.png)\n\nMother and daughter sharing a flavorful Indian meal at Crown Indian Cuisine Windang.\n\n**Conclusion** \n\nIt’s not simply about enjoying the food for the kids but making sure that they are nourished by what they eat. If the child is picky, you can always start slowly with very small portions until the child becomes used to the dishes aside from what they usually eat. The best Indian restaurants always make sure to pay attention to the client’s request, especially if ordering for a child. [Crown Indian Cuisine](https://crownindianwindang.com.au/) can be a good place to start trying **mild Indian food for kids**, where Mr. Sandeep ensures that the food is not only mouth-watering but nourishing for the kids.\n\n**FAQ’s** \n\n**What kind of seasoning is in the Biryani?**\n\nIt has a combination of various spices such as cinnamon, cloves, bay leaves, biryani masala and turmeric, just to mention a few. \n\n**Are there Indian drinks for kids to try out?**\n\nYou can try drinks like mango lassi, Buttermilk, fresh coconut water or Nmbu Paani. \n\n**What type of food can I start with to introduce my child to Indian food?**\n\nThe best way to start off is with mildly seasoned food, appetizing yet nutritious and some creamy dishes. \n\n**What’s the best way to slowly start introducing my child to Indian food?** \n\nMake it gradual until you start to notice that they are getting used to it; take note of what they enjoy the most.",
+    "plainText": "You may be wondering if Indian food is okay for children because of what it’s known for- spicy! You do not have to worry about that because Indian dishes are cooked based on one’s interest in the level of seasoning. There are so many dishes to try out, even if you want to enjoy the dishes with children. Indian dishes are not only known for being rich in seasoning but also in nutrients; the cooking methods and the herbal ingredients make them nutrient-dense for children to savor and be nourished. The convenient part is that you can order mild Indian food for kids or make some changes to the ingredients when ordering. Now the question would be: which dishes can you order for children? This blog is provided to answer the question and to also provide questions that you can ask the waiter when ordering. Mild Indian curry served with basmati rice, raita, and warm naan bread. Dishes you can order for kids Butter chicken or paneer butter masala The classic butter chicken is not only enjoyed by adults; it’s mouth-watering for children as well. If you are not sure what to order for the child, butter chicken for the non-veg and paneer butter masala for the vegetarians is a comfortable choice. A dish that is hearty and fulfilling, like the butter dishes, is easy for children to enjoy and finish. It is not simply because the dish is delicious, but it is also nutritious; it can be easily paired, and the portions can be regulated. Vegetable Khichdi If you want to have dinner at an Indian restaurant but still want to make sure that your kids have a well-balanced meal, the vegetable Khichdi works best. The preparation process makes the food hearty and easy to eat, and it has a subtle, well-balanced seasoning that makes the dish more appetizing. Idli with yoghurt or gentle dip If you are looking for a simple dish and still a fulfilling idli, a side dish of yoghurt can be the best option. It is a dish of steamed rice that is paired with yogurt. It is mostly enjoyed as breakfast. It is a gentle way to introduce Indian dishes to children, as it does not have any striking seasoning. Chicken Biryani An exciting yet well-balanced dish is chicken biryani; the chicken is tender, and the rice is seasoned and mixed together. Children can enjoy it because it is an exciting dish that has a perfect blend, is easily digested and is rich in nutrients. Tips on how to order for children What to ask the waiter when ordering the food In case the child is allergic to certain ingredients, inquire about the ingredients in the selected dishes and, if present, ask if they could be changed. Indian restaurants can make changes to the ingredients to meet any dietary restrictions or recommend similar dishes that do not incorporate the allergens. Inquire about the level of seasoning and make any personal changes if required. The level of seasoning varies with every dish, and in most cases, the menu may clarify it; you can make changes to how you want the seasoning. Mother and daughter sharing a flavorful Indian meal at Crown Indian Cuisine Windang. Conclusion It’s not simply about enjoying the food for the kids but making sure that they are nourished by what they eat. If the child is picky, you can always start slowly with very small portions until the child becomes used to the dishes aside from what they usually eat. The best Indian restaurants always make sure to pay attention to the client’s request, especially if ordering for a child. Crown Indian Cuisine can be a good place to start trying mild Indian food for kids, where Mr. Sandeep ensures that the food is not only mouth-watering but nourishing for the kids. FAQ’s What kind of seasoning is in the Biryani? It has a combination of various spices such as cinnamon, cloves, bay leaves, biryani masala and turmeric, just to mention a few. Are there Indian drinks for kids to try out? You can try drinks like mango lassi, Buttermilk, fresh coconut water or Nmbu Paani. What type of food can I start with to introduce my child to Indian food? The best way to start off is with mildly seasoned food, appetizing yet nutritious and some creamy dishes. What’s the best way to slowly start introducing my child to Indian food? Make it gradual until you start to notice that they are getting used to it; take note of what they enjoy the most."
+  },
+  "mediaUsed": [
+    {
+      "url": "https://crownindianwindang.com.au/wp-content/uploads/2025/09/crom.png",
+      "kind": "img-lazy",
+      "alt": "alt=\"logo1\"",
+      "width": "280",
+      "height": "160"
+    },
+    {
+      "url": "https://crownindianwindang.com.au/wp-content/uploads/2026/11/Mild-Indian-Dishes-for-Children.png",
+      "kind": "img-lazy",
+      "alt": "Child enjoying mild Indian dishes at Crown Indian Cuisine Windang.",
+      "width": "1672",
+      "height": "941"
+    },
+    {
+      "url": "https://crownindianwindang.com.au/wp-content/uploads/2026/11/Mild-Indian-Dishes-for-Children-300x169.png",
+      "kind": "srcset",
+      "alt": "Child enjoying mild Indian dishes at Crown Indian Cuisine Windang."
+    },
+    {
+      "url": "https://crownindianwindang.com.au/wp-content/uploads/2026/11/Mild-Indian-Dishes-for-Children-1024x576.png",
+      "kind": "srcset",
+      "alt": "Child enjoying mild Indian dishes at Crown Indian Cuisine Windang."
+    },
+    {
+      "url": "https://crownindianwindang.com.au/wp-content/uploads/2026/11/Mild-Indian-Dishes-for-Children-768x432.png",
+      "kind": "srcset",
+      "alt": "Child enjoying mild Indian dishes at Crown Indian Cuisine Windang."
+    },
+    {
+      "url": "https://crownindianwindang.com.au/wp-content/uploads/2026/11/Mild-Indian-Dishes-for-Children-1536x864.png",
+      "kind": "srcset",
+      "alt": "Child enjoying mild Indian dishes at Crown Indian Cuisine Windang."
+    },
+    {
+      "url": "https://crownindianwindang.com.au/wp-content/uploads/2026/11/Cozy-Copper-Bowl-Indian-Feast-1024x576.png",
+      "kind": "img-lazy",
+      "alt": "Mild Indian curry with naan and rice on a dining table.",
+      "width": "1024",
+      "height": "576"
+    },
+    {
+      "url": "https://crownindianwindang.com.au/wp-content/uploads/2026/11/Cozy-Copper-Bowl-Indian-Feast-300x169.png",
+      "kind": "srcset",
+      "alt": "Mild Indian curry with naan and rice on a dining table."
+    },
+    {
+      "url": "https://crownindianwindang.com.au/wp-content/uploads/2026/11/Cozy-Copper-Bowl-Indian-Feast-768x432.png",
+      "kind": "srcset",
+      "alt": "Mild Indian curry with naan and rice on a dining table."
+    },
+    {
+      "url": "https://crownindianwindang.com.au/wp-content/uploads/2026/11/Cozy-Copper-Bowl-Indian-Feast-1536x864.png",
+      "kind": "srcset",
+      "alt": "Mild Indian curry with naan and rice on a dining table."
+    },
+    {
+      "url": "https://crownindianwindang.com.au/wp-content/uploads/2026/11/Cozy-Copper-Bowl-Indian-Feast.png",
+      "kind": "srcset",
+      "alt": "Mild Indian curry with naan and rice on a dining table."
+    },
+    {
+      "url": "https://crownindianwindang.com.au/wp-content/uploads/2026/11/Warm-Mother-Daughter-Indian-Feast-1024x577.png",
+      "kind": "img-lazy",
+      "alt": "Mother and daughter enjoying Indian curry and naan at Crown Indian Cuisine Windang.",
+      "width": "1024",
+      "height": "577"
+    },
+    {
+      "url": "https://crownindianwindang.com.au/wp-content/uploads/2026/11/Warm-Mother-Daughter-Indian-Feast-300x169.png",
+      "kind": "srcset",
+      "alt": "Mother and daughter enjoying Indian curry and naan at Crown Indian Cuisine Windang."
+    },
+    {
+      "url": "https://crownindianwindang.com.au/wp-content/uploads/2026/11/Warm-Mother-Daughter-Indian-Feast-767x432.png",
+      "kind": "srcset",
+      "alt": "Mother and daughter enjoying Indian curry and naan at Crown Indian Cuisine Windang."
+    },
+    {
+      "url": "https://crownindianwindang.com.au/wp-content/uploads/2026/11/Warm-Mother-Daughter-Indian-Feast-1536x865.png",
+      "kind": "srcset",
+      "alt": "Mother and daughter enjoying Indian curry and naan at Crown Indian Cuisine Windang."
+    },
+    {
+      "url": "https://crownindianwindang.com.au/wp-content/uploads/2026/11/Warm-Mother-Daughter-Indian-Feast.png",
+      "kind": "srcset",
+      "alt": "Mother and daughter enjoying Indian curry and naan at Crown Indian Cuisine Windang."
+    },
+    {
+      "url": "https://crownindianwindang.com.au/wp-content/uploads/2025/09/whislod.png",
+      "kind": "img-lazy",
+      "alt": "alt=\"logo2\"",
+      "width": "280",
+      "height": "160"
+    },
+    {
+      "url": "https://crownindianwindang.com.au/wp-content/uploads/2026/10/WhatsApp-Image-2026-10-23-at-4.52.25-PM-2-819x1024.jpeg",
+      "kind": "img-lazy",
+      "alt": "Crown Indian Cuisine Windang closed sign due to rush.",
+      "width": "819",
+      "height": "1024"
+    },
+    {
+      "url": "https://crownindianwindang.com.au/wp-content/uploads/2026/10/WhatsApp-Image-2026-10-23-at-4.52.25-PM-2-240x300.jpeg",
+      "kind": "srcset",
+      "alt": "Crown Indian Cuisine Windang closed sign due to rush."
+    },
+    {
+      "url": "https://crownindianwindang.com.au/wp-content/uploads/2026/10/WhatsApp-Image-2026-10-23-at-4.52.25-PM-2-768x960.jpeg",
+      "kind": "srcset",
+      "alt": "Crown Indian Cuisine Windang closed sign due to rush."
+    },
+    {
+      "url": "https://crownindianwindang.com.au/wp-content/uploads/2026/10/WhatsApp-Image-2026-10-23-at-4.52.25-PM-2-1229x1536.jpeg",
+      "kind": "srcset",
+      "alt": "Crown Indian Cuisine Windang closed sign due to rush."
+    },
+    {
+      "url": "https://crownindianwindang.com.au/wp-content/uploads/2026/10/WhatsApp-Image-2026-10-23-at-4.52.25-PM-2.jpeg",
+      "kind": "srcset",
+      "alt": "Crown Indian Cuisine Windang closed sign due to rush."
+    },
+    {
+      "url": "https://crownindianwindang.com.au/wp-content/uploads/2025/09/favnew.png",
+      "kind": "meta-image"
+    }
+  ]
+}

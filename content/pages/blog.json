@@ -1,0 +1,702 @@
+{
+  "id": 32,
+  "slug": "blog",
+  "route": "/blog/",
+  "url": "https://crownindianwindang.com.au/blog/",
+  "isHomepage": false,
+  "date": "2025-09-11T10:16:15",
+  "modified": "2025-10-27T05:09:44",
+  "wpTitle": "Blog",
+  "template": null,
+  "featuredImage": null,
+  "seo": {
+    "title": "Blog - Crown Indian Cuisine Windang",
+    "canonical": "https://crownindianwindang.com.au/blog/",
+    "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+    "description": null,
+    "meta": {
+      "viewport": "width=device-width, initial-scale=1",
+      "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+      "generator": "Elementor 3.31.5; features: e_font_icon_svg, additional_custom_breakpoints, e_element_cache; settings: css_print_method-external, google_font-enabled, font_display-swap",
+      "msapplication-TileImage": "https://crownindianwindang.com.au/wp-content/uploads/2025/09/favnew.png"
+    },
+    "openGraph": {
+      "og:locale": "en_US",
+      "og:type": "article",
+      "og:title": "Blog - Crown Indian Cuisine Windang",
+      "og:description": "Contact Us",
+      "og:url": "https://crownindianwindang.com.au/blog/",
+      "og:site_name": "Crown Indian Cuisine Windang",
+      "article:publisher": "https://www.facebook.com/crownindianwindang",
+      "article:modified_time": "2025-10-27T05:09:44+00:00"
+    },
+    "twitter": {
+      "twitter:card": "summary_large_image",
+      "twitter:label1": "Est. reading time",
+      "twitter:data1": "3 minutes"
+    },
+    "links": {
+      "canonical": "https://crownindianwindang.com.au/blog/",
+      "icon": [
+        "https://crownindianwindang.com.au/wp-content/uploads/2025/09/favnew.png",
+        "https://crownindianwindang.com.au/wp-content/uploads/2025/09/favnew.png"
+      ],
+      "apple-touch-icon": "https://crownindianwindang.com.au/wp-content/uploads/2025/09/favnew.png"
+    },
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebPage",
+            "@id": "https://crownindianwindang.com.au/blog/",
+            "url": "https://crownindianwindang.com.au/blog/",
+            "name": "Blog - Crown Indian Cuisine Windang",
+            "isPartOf": {
+              "@id": "https://crownindianwindang.com.au/#website"
+            },
+            "datePublished": "2025-09-11T10:16:15+00:00",
+            "dateModified": "2025-10-27T05:09:44+00:00",
+            "breadcrumb": {
+              "@id": "https://crownindianwindang.com.au/blog/#breadcrumb"
+            },
+            "inLanguage": "en-US",
+            "potentialAction": [
+              {
+                "@type": "ReadAction",
+                "target": [
+                  "https://crownindianwindang.com.au/blog/"
+                ]
+              }
+            ]
+          },
+          {
+            "@type": "BreadcrumbList",
+            "@id": "https://crownindianwindang.com.au/blog/#breadcrumb",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://crownindianwindang.com.au/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Blog"
+              }
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://crownindianwindang.com.au/#website",
+            "url": "https://crownindianwindang.com.au/",
+            "name": "Crown Indian Cuisine Windang",
+            "description": "",
+            "publisher": {
+              "@id": "https://crownindianwindang.com.au/#organization"
+            },
+            "potentialAction": [
+              {
+                "@type": "SearchAction",
+                "target": {
+                  "@type": "EntryPoint",
+                  "urlTemplate": "https://crownindianwindang.com.au/?s={search_term_string}"
+                },
+                "query-input": {
+                  "@type": "PropertyValueSpecification",
+                  "valueRequired": true,
+                  "valueName": "search_term_string"
+                }
+              }
+            ],
+            "inLanguage": "en-US"
+          },
+          {
+            "@type": "Organization",
+            "@id": "https://crownindianwindang.com.au/#organization",
+            "name": "Crown Indian Cuisine Windang",
+            "url": "https://crownindianwindang.com.au/",
+            "logo": {
+              "@type": "ImageObject",
+              "inLanguage": "en-US",
+              "@id": "https://crownindianwindang.com.au/#/schema/logo/image/",
+              "url": "https://crownindianwindang.com.au/wp-content/uploads/2025/09/whislod.png",
+              "contentUrl": "https://crownindianwindang.com.au/wp-content/uploads/2025/09/whislod.png",
+              "width": 280,
+              "height": 160,
+              "caption": "Crown Indian Cuisine Windang"
+            },
+            "image": {
+              "@id": "https://crownindianwindang.com.au/#/schema/logo/image/"
+            },
+            "sameAs": [
+              "https://www.facebook.com/crownindianwindang",
+              "https://www.instagram.com/crownindianwindang/",
+              "https://www.youtube.com/@CrownIndianWindang"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "yoastHeadJson": {
+    "title": "Blog - Crown Indian Cuisine Windang",
+    "robots": {
+      "index": "index",
+      "follow": "follow",
+      "max-snippet": "max-snippet:-1",
+      "max-image-preview": "max-image-preview:large",
+      "max-video-preview": "max-video-preview:-1"
+    },
+    "canonical": "https://crownindianwindang.com.au/blog/",
+    "og_locale": "en_US",
+    "og_type": "article",
+    "og_title": "Blog - Crown Indian Cuisine Windang",
+    "og_description": "Contact Us",
+    "og_url": "https://crownindianwindang.com.au/blog/",
+    "og_site_name": "Crown Indian Cuisine Windang",
+    "article_publisher": "https://www.facebook.com/crownindianwindang",
+    "article_modified_time": "2025-10-27T05:09:44+00:00",
+    "twitter_card": "summary_large_image",
+    "twitter_misc": {
+      "Est. reading time": "3 minutes"
+    },
+    "schema": {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebPage",
+          "@id": "https://crownindianwindang.com.au/blog/",
+          "url": "https://crownindianwindang.com.au/blog/",
+          "name": "Blog - Crown Indian Cuisine Windang",
+          "isPartOf": {
+            "@id": "https://crownindianwindang.com.au/#website"
+          },
+          "datePublished": "2025-09-11T10:16:15+00:00",
+          "dateModified": "2025-10-27T05:09:44+00:00",
+          "breadcrumb": {
+            "@id": "https://crownindianwindang.com.au/blog/#breadcrumb"
+          },
+          "inLanguage": "en-US",
+          "potentialAction": [
+            {
+              "@type": "ReadAction",
+              "target": [
+                "https://crownindianwindang.com.au/blog/"
+              ]
+            }
+          ]
+        },
+        {
+          "@type": "BreadcrumbList",
+          "@id": "https://crownindianwindang.com.au/blog/#breadcrumb",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://crownindianwindang.com.au/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Blog"
+            }
+          ]
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://crownindianwindang.com.au/#website",
+          "url": "https://crownindianwindang.com.au/",
+          "name": "Crown Indian Cuisine Windang",
+          "description": "",
+          "publisher": {
+            "@id": "https://crownindianwindang.com.au/#organization"
+          },
+          "potentialAction": [
+            {
+              "@type": "SearchAction",
+              "target": {
+                "@type": "EntryPoint",
+                "urlTemplate": "https://crownindianwindang.com.au/?s={search_term_string}"
+              },
+              "query-input": {
+                "@type": "PropertyValueSpecification",
+                "valueRequired": true,
+                "valueName": "search_term_string"
+              }
+            }
+          ],
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "Organization",
+          "@id": "https://crownindianwindang.com.au/#organization",
+          "name": "Crown Indian Cuisine Windang",
+          "url": "https://crownindianwindang.com.au/",
+          "logo": {
+            "@type": "ImageObject",
+            "inLanguage": "en-US",
+            "@id": "https://crownindianwindang.com.au/#/schema/logo/image/",
+            "url": "https://crownindianwindang.com.au/wp-content/uploads/2025/09/whislod.png",
+            "contentUrl": "https://crownindianwindang.com.au/wp-content/uploads/2025/09/whislod.png",
+            "width": 280,
+            "height": 160,
+            "caption": "Crown Indian Cuisine Windang"
+          },
+          "image": {
+            "@id": "https://crownindianwindang.com.au/#/schema/logo/image/"
+          },
+          "sameAs": [
+            "https://www.facebook.com/crownindianwindang",
+            "https://www.instagram.com/crownindianwindang/",
+            "https://www.youtube.com/@CrownIndianWindang"
+          ]
+        }
+      ]
+    }
+  },
+  "structure": {
+    "headings": [
+      {
+        "level": "h2",
+        "text": "Blog"
+      },
+      {
+        "level": "h2",
+        "text": "Contact Us"
+      },
+      {
+        "level": "h3",
+        "text": "Best indian food in Windang: what’s recommended for the first time indian dinner"
+      },
+      {
+        "level": "h3",
+        "text": "Mild Indian Dishes for Children: How to Order Without Making the Whole Meal Bland"
+      },
+      {
+        "level": "h3",
+        "text": "Takeaway Indian Food: How to Reheat Curry, Rice and Naan Without Drying Them Out"
+      },
+      {
+        "level": "h3",
+        "text": "Birthday Bash Or Group Dinners: Is The Indian Banquet Menu An Appropriate Choice To Impress Guests?"
+      },
+      {
+        "level": "h3",
+        "text": "How To Adjust The Spice Levels Of Indian Curries?"
+      },
+      {
+        "level": "h3",
+        "text": "Smart Ordering: How to Order Indian Restaurant Dishes for Both Children and Adults"
+      }
+    ],
+    "links": [
+      {
+        "href": "https://crownindianwindang.com.au/first-indian-dinner-windang/",
+        "text": ""
+      },
+      {
+        "href": "https://crownindianwindang.com.au/first-indian-dinner-windang/",
+        "text": "Best indian food in Windang: what’s recommended for the first time indian dinner"
+      },
+      {
+        "href": "https://crownindianwindang.com.au/first-indian-dinner-windang/",
+        "text": "Read More »"
+      },
+      {
+        "href": "https://crownindianwindang.com.au/mild-indian-dishes-for-children-how-to-order-without-making-the-whole-meal-bland/",
+        "text": ""
+      },
+      {
+        "href": "https://crownindianwindang.com.au/mild-indian-dishes-for-children-how-to-order-without-making-the-whole-meal-bland/",
+        "text": "Mild Indian Dishes for Children: How to Order Without Making the Whole Meal Bland"
+      },
+      {
+        "href": "https://crownindianwindang.com.au/mild-indian-dishes-for-children-how-to-order-without-making-the-whole-meal-bland/",
+        "text": "Read More »"
+      },
+      {
+        "href": "https://crownindianwindang.com.au/takeaway-indian-food-how-to-reheat-curry-rice-and-naan-without-drying-them-out/",
+        "text": ""
+      },
+      {
+        "href": "https://crownindianwindang.com.au/takeaway-indian-food-how-to-reheat-curry-rice-and-naan-without-drying-them-out/",
+        "text": "Takeaway Indian Food: How to Reheat Curry, Rice and Naan Without Drying Them Out"
+      },
+      {
+        "href": "https://crownindianwindang.com.au/takeaway-indian-food-how-to-reheat-curry-rice-and-naan-without-drying-them-out/",
+        "text": "Read More »"
+      },
+      {
+        "href": "https://crownindianwindang.com.au/birthday-bash-or-group-dinners-is-the-indian-banquet-menu-an-appropriate-choice-to-impress-guests/",
+        "text": ""
+      },
+      {
+        "href": "https://crownindianwindang.com.au/birthday-bash-or-group-dinners-is-the-indian-banquet-menu-an-appropriate-choice-to-impress-guests/",
+        "text": "Birthday Bash Or Group Dinners: Is The Indian Banquet Menu An Appropriate Choice To Impress Guests?"
+      },
+      {
+        "href": "https://crownindianwindang.com.au/birthday-bash-or-group-dinners-is-the-indian-banquet-menu-an-appropriate-choice-to-impress-guests/",
+        "text": "Read More »"
+      },
+      {
+        "href": "https://crownindianwindang.com.au/how-to-adjust-the-spice-levels-of-indian-curries/",
+        "text": ""
+      },
+      {
+        "href": "https://crownindianwindang.com.au/how-to-adjust-the-spice-levels-of-indian-curries/",
+        "text": "How To Adjust The Spice Levels Of Indian Curries?"
+      },
+      {
+        "href": "https://crownindianwindang.com.au/how-to-adjust-the-spice-levels-of-indian-curries/",
+        "text": "Read More »"
+      },
+      {
+        "href": "https://crownindianwindang.com.au/smart-ordering-how-to-order-indian-restaurant-dishes-for-both-children-and-adults/",
+        "text": ""
+      },
+      {
+        "href": "https://crownindianwindang.com.au/smart-ordering-how-to-order-indian-restaurant-dishes-for-both-children-and-adults/",
+        "text": "Smart Ordering: How to Order Indian Restaurant Dishes for Both Children and Adults"
+      },
+      {
+        "href": "https://crownindianwindang.com.au/smart-ordering-how-to-order-indian-restaurant-dishes-for-both-children-and-adults/",
+        "text": "Read More »"
+      },
+      {
+        "href": "https://crownindianwindang.com.au/blog/2/",
+        "text": "Next »"
+      }
+    ],
+    "forms": [
+      {
+        "action": "/blog/#wpcf7-f388-p32-o1",
+        "method": "post",
+        "className": "wpcf7-form init",
+        "fields": [
+          {
+            "tag": "input",
+            "type": "hidden",
+            "name": "_wpcf7",
+            "id": null,
+            "placeholder": null,
+            "required": false,
+            "value": "388",
+            "text": null
+          },
+          {
+            "tag": "input",
+            "type": "hidden",
+            "name": "_wpcf7_version",
+            "id": null,
+            "placeholder": null,
+            "required": false,
+            "value": "6.1.5",
+            "text": null
+          },
+          {
+            "tag": "input",
+            "type": "hidden",
+            "name": "_wpcf7_locale",
+            "id": null,
+            "placeholder": null,
+            "required": false,
+            "value": "en_US",
+            "text": null
+          },
+          {
+            "tag": "input",
+            "type": "hidden",
+            "name": "_wpcf7_unit_tag",
+            "id": null,
+            "placeholder": null,
+            "required": false,
+            "value": "wpcf7-f388-p32-o1",
+            "text": null
+          },
+          {
+            "tag": "input",
+            "type": "hidden",
+            "name": "_wpcf7_container_post",
+            "id": null,
+            "placeholder": null,
+            "required": false,
+            "value": "32",
+            "text": null
+          },
+          {
+            "tag": "input",
+            "type": "hidden",
+            "name": "_wpcf7_posted_data_hash",
+            "id": null,
+            "placeholder": null,
+            "required": false,
+            "value": null,
+            "text": null
+          },
+          {
+            "tag": "input",
+            "type": "hidden",
+            "name": "_wpcf7_recaptcha_response",
+            "id": null,
+            "placeholder": null,
+            "required": false,
+            "value": null,
+            "text": null
+          },
+          {
+            "tag": "input",
+            "type": "text",
+            "name": "text-822",
+            "id": null,
+            "placeholder": "Enter your name",
+            "required": false,
+            "value": null,
+            "text": null
+          },
+          {
+            "tag": "input",
+            "type": "email",
+            "name": "email-115",
+            "id": null,
+            "placeholder": "Enter your email",
+            "required": false,
+            "value": null,
+            "text": null
+          },
+          {
+            "tag": "input",
+            "type": "tel",
+            "name": "tel-318",
+            "id": null,
+            "placeholder": "Enter your phone number",
+            "required": false,
+            "value": null,
+            "text": null
+          },
+          {
+            "tag": "textarea",
+            "type": null,
+            "name": "textarea-157",
+            "id": null,
+            "placeholder": "Type you message here...",
+            "required": false,
+            "value": null,
+            "text": null
+          },
+          {
+            "tag": "input",
+            "type": "submit",
+            "name": null,
+            "id": null,
+            "placeholder": null,
+            "required": false,
+            "value": "Submit",
+            "text": null
+          },
+          {
+            "tag": "input",
+            "type": "hidden",
+            "name": null,
+            "id": null,
+            "placeholder": null,
+            "required": false,
+            "value": "{\"closepopup\":false,\"closedelay\":0,\"openpopup\":false,\"openpopup_id\":0}",
+            "text": null
+          }
+        ]
+      }
+    ],
+    "iframes": []
+  },
+  "content": {
+    "html": "<div class=\"elementor-element elementor-element-ac62e1f e-flex e-con-boxed e-con e-parent\" data-id=\"ac62e1f\" data-element_type=\"container\" data-settings=\"{&quot;background_background&quot;:&quot;classic&quot;}\"><div class=\"e-con-inner\"><div class=\"elementor-element elementor-element-0c723c2 e-con-full e-flex e-con e-child\" data-id=\"0c723c2\" data-element_type=\"container\"><div class=\"elementor-element elementor-element-8c65565 elementor-widget elementor-widget-heading\" data-id=\"8c65565\" data-element_type=\"widget\" data-widget_type=\"heading.default\"><h2 class=\"elementor-heading-title elementor-size-default\">Blog</h2></div></div></div></div><div class=\"elementor-element elementor-element-0f870ee e-flex e-con-boxed e-con e-parent\" data-id=\"0f870ee\" data-element_type=\"container\"><div class=\"e-con-inner\"><div class=\"elementor-element elementor-element-b10876c e-con-full e-flex e-con e-child\" data-id=\"b10876c\" data-element_type=\"container\"><div class=\"elementor-element elementor-element-3c57e03 e-con-full e-flex e-con e-child\" data-id=\"3c57e03\" data-element_type=\"container\"><div class=\"elementor-element elementor-element-d09ca66 e-con-full e-flex e-con e-child\" data-id=\"d09ca66\" data-element_type=\"container\" data-settings=\"{&quot;background_background&quot;:&quot;classic&quot;}\"><div class=\"elementor-element elementor-element-975e64c elementor-widget elementor-widget-heading\" data-id=\"975e64c\" data-element_type=\"widget\" data-widget_type=\"heading.default\"><h2 class=\"elementor-heading-title elementor-size-default\">Contact Us</h2></div><div class=\"elementor-element elementor-element-72cf787 elementor-widget elementor-widget-shortcode\" data-id=\"72cf787\" data-element_type=\"widget\" data-widget_type=\"shortcode.default\"><div class=\"elementor-shortcode\"><div class=\"wpcf7 no-js\" id=\"wpcf7-f388-p32-o1\" lang=\"en-US\" dir=\"ltr\" data-wpcf7-id=\"388\"><div class=\"screen-reader-response\"><p role=\"status\" aria-live=\"polite\" aria-atomic=\"true\"></p><ul></ul></div><form action=\"/blog/#wpcf7-f388-p32-o1\" method=\"post\" class=\"wpcf7-form init\" aria-label=\"Contact form\" novalidate=\"novalidate\" data-status=\"init\"><fieldset class=\"hidden-fields-container\"><input type=\"hidden\" name=\"_wpcf7\" value=\"388\"><input type=\"hidden\" name=\"_wpcf7_version\" value=\"6.1.5\"><input type=\"hidden\" name=\"_wpcf7_locale\" value=\"en_US\"><input type=\"hidden\" name=\"_wpcf7_unit_tag\" value=\"wpcf7-f388-p32-o1\"><input type=\"hidden\" name=\"_wpcf7_container_post\" value=\"32\"><input type=\"hidden\" name=\"_wpcf7_posted_data_hash\" value=\"\"><input type=\"hidden\" name=\"_wpcf7_recaptcha_response\" value=\"\"></fieldset><div class=\"bsm-1\"><div class=\"bsm-2\"><p><label> <span class=\"wpcf7-form-control-wrap\" data-name=\"text-822\"><input size=\"40\" maxlength=\"400\" class=\"wpcf7-form-control wpcf7-text wpcf7-validates-as-required\" aria-required=\"true\" aria-invalid=\"false\" placeholder=\"Enter your name\" value=\"\" type=\"text\" name=\"text-822\"></span> </label></p></div><div class=\"bsm-2\"><p><label><span class=\"wpcf7-form-control-wrap\" data-name=\"email-115\"><input size=\"40\" maxlength=\"400\" class=\"wpcf7-form-control wpcf7-email wpcf7-validates-as-required wpcf7-text wpcf7-validates-as-email\" aria-required=\"true\" aria-invalid=\"false\" placeholder=\"Enter your email\" value=\"\" type=\"email\" name=\"email-115\"></span></label></p></div></div><div class=\"bsm-3\"><p><label> <span class=\"wpcf7-form-control-wrap\" data-name=\"tel-318\"><input size=\"40\" maxlength=\"400\" class=\"wpcf7-form-control wpcf7-tel wpcf7-validates-as-required wpcf7-text wpcf7-validates-as-tel\" aria-required=\"true\" aria-invalid=\"false\" placeholder=\"Enter your phone number\" value=\"\" type=\"tel\" name=\"tel-318\"></span> </label></p></div><div class=\"bsm-3\"><p><label><span class=\"wpcf7-form-control-wrap\" data-name=\"textarea-157\"><textarea cols=\"40\" rows=\"10\" maxlength=\"2000\" class=\"wpcf7-form-control wpcf7-textarea wpcf7-validates-as-required\" aria-required=\"true\" aria-invalid=\"false\" placeholder=\"Type you message here...\" name=\"textarea-157\"></textarea></span></label></p></div><p><input class=\"wpcf7-form-control wpcf7-submit has-spinner\" type=\"submit\" value=\"Submit\"></p><input type=\"hidden\" class=\"wpcf7-pum\" value=\"{&quot;closepopup&quot;:false,&quot;closedelay&quot;:0,&quot;openpopup&quot;:false,&quot;openpopup_id&quot;:0}\"><div class=\"wpcf7-response-output\" aria-hidden=\"true\"></div></form></div></div></div></div></div><div class=\"elementor-element elementor-element-d5c9f01 e-con-full e-flex e-con e-child\" data-id=\"d5c9f01\" data-element_type=\"container\"><div class=\"elementor-element elementor-element-81d5310 elementor-grid-1 elementor-grid-tablet-1 elementor-grid-mobile-1 elementor-posts--thumbnail-top elementor-widget elementor-widget-posts\" data-id=\"81d5310\" data-element_type=\"widget\" data-settings=\"{&quot;classic_columns&quot;:&quot;1&quot;,&quot;pagination_type&quot;:&quot;prev_next&quot;,&quot;classic_columns_tablet&quot;:&quot;1&quot;,&quot;classic_columns_mobile&quot;:&quot;1&quot;,&quot;classic_row_gap&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:35,&quot;sizes&quot;:[]},&quot;classic_row_gap_tablet&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;classic_row_gap_mobile&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]}}\" data-widget_type=\"posts.classic\"><div class=\"elementor-widget-container\"><div class=\"elementor-posts-container elementor-posts elementor-posts--skin-classic elementor-grid\"><article class=\"elementor-post elementor-grid-item post-1856 post type-post status-publish format-standard has-post-thumbnail hentry category-indian-food tag-indian-food\">\n<a class=\"elementor-post__thumbnail__link\" href=\"https://crownindianwindang.com.au/first-indian-dinner-windang/\" tabindex=\"-1\"><div class=\"elementor-post__thumbnail\"><img src=\"https://crownindianwindang.com.au/wp-content/uploads/2026/12/First-Indian-Dinner-in-Windang-1.png\" fetchpriority=\"high\" decoding=\"async\" alt=\"Indian dinner spread with curry, rice, naan, samosas, chutney, and mango drink.\" class=\"attachment-full size-full wp-image-1857\" height=\"941\" width=\"1672\" data-sizes=\"(max-width: 1672px) 100vw, 1672px\" srcset=\"https://crownindianwindang.com.au/wp-content/uploads/2026/12/First-Indian-Dinner-in-Windang-1.png, https://crownindianwindang.com.au/wp-content/uploads/2026/12/First-Indian-Dinner-in-Windang-1-300x169.png, https://crownindianwindang.com.au/wp-content/uploads/2026/12/First-Indian-Dinner-in-Windang-1-768x432.png, https://crownindianwindang.com.au/wp-content/uploads/2026/12/First-Indian-Dinner-in-Windang-1-1024x576.png, https://crownindianwindang.com.au/wp-content/uploads/2026/12/First-Indian-Dinner-in-Windang-1-1536x864.png\"></div>\n</a><div class=\"elementor-post__text\"><h3 class=\"elementor-post__title\">\n<a href=\"https://crownindianwindang.com.au/first-indian-dinner-windang/\">\nBest indian food in Windang: what’s recommended for the first time indian dinner\t\t\t</a></h3><div class=\"elementor-post__meta-data\">\n<span class=\"elementor-post-date\">\nDecember 16, 2026\t\t</span></div><div class=\"elementor-post__excerpt\"><p>Indian food is defined by flavours, consistency and preparation quality.&nbsp; Authentic Indian food feels comforting and layered rather than overpowering. Windang diners judge the Indian</p></div>\n<a class=\"elementor-post__read-more\" href=\"https://crownindianwindang.com.au/first-indian-dinner-windang/\" aria-label=\"Read more about Best indian food in Windang: what’s recommended for the first time indian dinner\" tabindex=\"-1\">\nRead More »\t\t</a></div></article><article class=\"elementor-post elementor-grid-item post-1810 post type-post status-publish format-standard has-post-thumbnail hentry category-uncategorized\">\n<a class=\"elementor-post__thumbnail__link\" href=\"https://crownindianwindang.com.au/mild-indian-dishes-for-children-how-to-order-without-making-the-whole-meal-bland/\" tabindex=\"-1\"><div class=\"elementor-post__thumbnail\"><img src=\"https://crownindianwindang.com.au/wp-content/uploads/2026/11/Mild-Indian-Dishes-for-Children.png\" decoding=\"async\" alt=\"Child enjoying mild Indian dishes at Crown Indian Cuisine Windang.\" class=\"attachment-full size-full wp-image-1811\" height=\"941\" width=\"1672\" data-sizes=\"(max-width: 1672px) 100vw, 1672px\" srcset=\"https://crownindianwindang.com.au/wp-content/uploads/2026/11/Mild-Indian-Dishes-for-Children.png, https://crownindianwindang.com.au/wp-content/uploads/2026/11/Mild-Indian-Dishes-for-Children-300x169.png, https://crownindianwindang.com.au/wp-content/uploads/2026/11/Mild-Indian-Dishes-for-Children-1024x576.png, https://crownindianwindang.com.au/wp-content/uploads/2026/11/Mild-Indian-Dishes-for-Children-768x432.png, https://crownindianwindang.com.au/wp-content/uploads/2026/11/Mild-Indian-Dishes-for-Children-1536x864.png\"></div>\n</a><div class=\"elementor-post__text\"><h3 class=\"elementor-post__title\">\n<a href=\"https://crownindianwindang.com.au/mild-indian-dishes-for-children-how-to-order-without-making-the-whole-meal-bland/\">\nMild Indian Dishes for Children: How to Order Without Making the Whole Meal Bland\t\t\t</a></h3><div class=\"elementor-post__meta-data\">\n<span class=\"elementor-post-date\">\nNovember 12, 2026\t\t</span></div><div class=\"elementor-post__excerpt\"><p>You may be wondering if Indian food is okay for children because of what it’s known for- spicy! You do not have to worry about</p></div>\n<a class=\"elementor-post__read-more\" href=\"https://crownindianwindang.com.au/mild-indian-dishes-for-children-how-to-order-without-making-the-whole-meal-bland/\" aria-label=\"Read more about Mild Indian Dishes for Children: How to Order Without Making the Whole Meal Bland\" tabindex=\"-1\">\nRead More »\t\t</a></div></article><article class=\"elementor-post elementor-grid-item post-1806 post type-post status-publish format-standard has-post-thumbnail hentry category-uncategorized\">\n<a class=\"elementor-post__thumbnail__link\" href=\"https://crownindianwindang.com.au/takeaway-indian-food-how-to-reheat-curry-rice-and-naan-without-drying-them-out/\" tabindex=\"-1\"><div class=\"elementor-post__thumbnail\"><img src=\"https://crownindianwindang.com.au/wp-content/uploads/2026/11/Reheating-Indian-Takeaway-Without-Drying-Out.png\" loading=\"lazy\" decoding=\"async\" alt=\"Crown Indian Cuisine Windang takeaway image with curry, rice and naan.\" class=\"attachment-full size-full wp-image-1807\" height=\"941\" width=\"1672\" data-sizes=\"(max-width: 1672px) 100vw, 1672px\" srcset=\"https://crownindianwindang.com.au/wp-content/uploads/2026/11/Reheating-Indian-Takeaway-Without-Drying-Out.png, https://crownindianwindang.com.au/wp-content/uploads/2026/11/Reheating-Indian-Takeaway-Without-Drying-Out-300x169.png, https://crownindianwindang.com.au/wp-content/uploads/2026/11/Reheating-Indian-Takeaway-Without-Drying-Out-1024x576.png, https://crownindianwindang.com.au/wp-content/uploads/2026/11/Reheating-Indian-Takeaway-Without-Drying-Out-768x432.png, https://crownindianwindang.com.au/wp-content/uploads/2026/11/Reheating-Indian-Takeaway-Without-Drying-Out-1536x864.png\"></div>\n</a><div class=\"elementor-post__text\"><h3 class=\"elementor-post__title\">\n<a href=\"https://crownindianwindang.com.au/takeaway-indian-food-how-to-reheat-curry-rice-and-naan-without-drying-them-out/\">\nTakeaway Indian Food: How to Reheat Curry, Rice and Naan Without Drying Them Out\t\t\t</a></h3><div class=\"elementor-post__meta-data\">\n<span class=\"elementor-post-date\">\nNovember 2, 2026\t\t</span></div><div class=\"elementor-post__excerpt\"><p>Takeaway refers to food you buy or order from a restaurant so that you can eat it at home or wherever you are comfortable. The</p></div>\n<a class=\"elementor-post__read-more\" href=\"https://crownindianwindang.com.au/takeaway-indian-food-how-to-reheat-curry-rice-and-naan-without-drying-them-out/\" aria-label=\"Read more about Takeaway Indian Food: How to Reheat Curry, Rice and Naan Without Drying Them Out\" tabindex=\"-1\">\nRead More »\t\t</a></div></article><article class=\"elementor-post elementor-grid-item post-1774 post type-post status-publish format-standard has-post-thumbnail hentry category-catering category-indian-food\">\n<a class=\"elementor-post__thumbnail__link\" href=\"https://crownindianwindang.com.au/birthday-bash-or-group-dinners-is-the-indian-banquet-menu-an-appropriate-choice-to-impress-guests/\" tabindex=\"-1\"><div class=\"elementor-post__thumbnail\"><img src=\"https://crownindianwindang.com.au/wp-content/uploads/2026/10/Indian-Banquet-Birthday-Celebration.png\" loading=\"lazy\" decoding=\"async\" alt=\"Indian banquet with curries, naan, and rice at Crown Indian Cuisine Windang.\" class=\"attachment-full size-full wp-image-1775\" height=\"941\" width=\"1672\" data-sizes=\"(max-width: 1672px) 100vw, 1672px\" srcset=\"https://crownindianwindang.com.au/wp-content/uploads/2026/10/Indian-Banquet-Birthday-Celebration.png, https://crownindianwindang.com.au/wp-content/uploads/2026/10/Indian-Banquet-Birthday-Celebration-300x169.png, https://crownindianwindang.com.au/wp-content/uploads/2026/10/Indian-Banquet-Birthday-Celebration-1024x576.png, https://crownindianwindang.com.au/wp-content/uploads/2026/10/Indian-Banquet-Birthday-Celebration-768x432.png, https://crownindianwindang.com.au/wp-content/uploads/2026/10/Indian-Banquet-Birthday-Celebration-1536x864.png\"></div>\n</a><div class=\"elementor-post__text\"><h3 class=\"elementor-post__title\">\n<a href=\"https://crownindianwindang.com.au/birthday-bash-or-group-dinners-is-the-indian-banquet-menu-an-appropriate-choice-to-impress-guests/\">\nBirthday Bash Or Group Dinners: Is The Indian Banquet Menu An Appropriate Choice To Impress Guests?\t\t\t</a></h3><div class=\"elementor-post__meta-data\">\n<span class=\"elementor-post-date\">\nOctober 17, 2026\t\t</span></div><div class=\"elementor-post__excerpt\"><p>A meal from an Indian banquet gives a reason to make the birthday celebration exciting, to linger after a meeting or group dinner and to</p></div>\n<a class=\"elementor-post__read-more\" href=\"https://crownindianwindang.com.au/birthday-bash-or-group-dinners-is-the-indian-banquet-menu-an-appropriate-choice-to-impress-guests/\" aria-label=\"Read more about Birthday Bash Or Group Dinners: Is The Indian Banquet Menu An Appropriate Choice To Impress Guests?\" tabindex=\"-1\">\nRead More »\t\t</a></div></article><article class=\"elementor-post elementor-grid-item post-1771 post type-post status-publish format-standard has-post-thumbnail hentry category-indian-restaurant\">\n<a class=\"elementor-post__thumbnail__link\" href=\"https://crownindianwindang.com.au/how-to-adjust-the-spice-levels-of-indian-curries/\" tabindex=\"-1\"><div class=\"elementor-post__thumbnail\"><img src=\"https://crownindianwindang.com.au/wp-content/uploads/2026/10/Adjusting-Indian-Curry-Spice-Levels.png\" loading=\"lazy\" decoding=\"async\" alt=\"Indian curry spice levels: mild, medium, hot with ingredients and garnishes.\" class=\"attachment-full size-full wp-image-1772\" height=\"941\" width=\"1672\" data-sizes=\"(max-width: 1672px) 100vw, 1672px\" srcset=\"https://crownindianwindang.com.au/wp-content/uploads/2026/10/Adjusting-Indian-Curry-Spice-Levels.png, https://crownindianwindang.com.au/wp-content/uploads/2026/10/Adjusting-Indian-Curry-Spice-Levels-300x169.png, https://crownindianwindang.com.au/wp-content/uploads/2026/10/Adjusting-Indian-Curry-Spice-Levels-1024x576.png, https://crownindianwindang.com.au/wp-content/uploads/2026/10/Adjusting-Indian-Curry-Spice-Levels-768x432.png, https://crownindianwindang.com.au/wp-content/uploads/2026/10/Adjusting-Indian-Curry-Spice-Levels-1536x864.png\"></div>\n</a><div class=\"elementor-post__text\"><h3 class=\"elementor-post__title\">\n<a href=\"https://crownindianwindang.com.au/how-to-adjust-the-spice-levels-of-indian-curries/\">\nHow To Adjust The Spice Levels Of Indian Curries?\t\t\t</a></h3><div class=\"elementor-post__meta-data\">\n<span class=\"elementor-post-date\">\nOctober 10, 2026\t\t</span></div><div class=\"elementor-post__excerpt\"><p>Sometimes there are occasions when you have misjudged the spice blend or heat of chilli or, by mistake, made the curry too hot to eat.</p></div>\n<a class=\"elementor-post__read-more\" href=\"https://crownindianwindang.com.au/how-to-adjust-the-spice-levels-of-indian-curries/\" aria-label=\"Read more about How To Adjust The Spice Levels Of Indian Curries?\" tabindex=\"-1\">\nRead More »\t\t</a></div></article><article class=\"elementor-post elementor-grid-item post-1767 post type-post status-publish format-standard has-post-thumbnail hentry category-uncategorized\">\n<a class=\"elementor-post__thumbnail__link\" href=\"https://crownindianwindang.com.au/smart-ordering-how-to-order-indian-restaurant-dishes-for-both-children-and-adults/\" tabindex=\"-1\"><div class=\"elementor-post__thumbnail\"><img src=\"https://crownindianwindang.com.au/wp-content/uploads/2026/09/ChatGPT-Image-Sep-29-2026-05_47_56-PM.png\" loading=\"lazy\" decoding=\"async\" alt=\"Family enjoying Indian food at a restaurant table with various dishes.\" class=\"attachment-full size-full wp-image-1768\" height=\"941\" width=\"1672\" data-sizes=\"(max-width: 1672px) 100vw, 1672px\" srcset=\"https://crownindianwindang.com.au/wp-content/uploads/2026/09/ChatGPT-Image-Sep-29-2026-05_47_56-PM.png, https://crownindianwindang.com.au/wp-content/uploads/2026/09/ChatGPT-Image-Sep-29-2026-05_47_56-PM-300x169.png, https://crownindianwindang.com.au/wp-content/uploads/2026/09/ChatGPT-Image-Sep-29-2026-05_47_56-PM-1024x576.png, https://crownindianwindang.com.au/wp-content/uploads/2026/09/ChatGPT-Image-Sep-29-2026-05_47_56-PM-768x432.png, https://crownindianwindang.com.au/wp-content/uploads/2026/09/ChatGPT-Image-Sep-29-2026-05_47_56-PM-1536x864.png\"></div>\n</a><div class=\"elementor-post__text\"><h3 class=\"elementor-post__title\">\n<a href=\"https://crownindianwindang.com.au/smart-ordering-how-to-order-indian-restaurant-dishes-for-both-children-and-adults/\">\nSmart Ordering: How to Order Indian Restaurant Dishes for Both Children and Adults\t\t\t</a></h3><div class=\"elementor-post__meta-data\">\n<span class=\"elementor-post-date\">\nSeptember 29, 2026\t\t</span></div><div class=\"elementor-post__excerpt\"><p>It is rightly said about Indian cuisine that it includes numerous flavor profiles with vast options to satisfy both children and adults. Since the taste</p></div>\n<a class=\"elementor-post__read-more\" href=\"https://crownindianwindang.com.au/smart-ordering-how-to-order-indian-restaurant-dishes-for-both-children-and-adults/\" aria-label=\"Read more about Smart Ordering: How to Order Indian Restaurant Dishes for Both Children and Adults\" tabindex=\"-1\">\nRead More »\t\t</a></div></article></div><div class=\"e-load-more-anchor\" data-page=\"1\" data-max-page=\"9\" data-next-page=\"https://crownindianwindang.com.au/blog/2/\"></div><nav class=\"elementor-pagination\" aria-label=\"Pagination\">\n<span class=\"page-numbers prev\">« Previous</span>\n<a class=\"page-numbers next\" href=\"https://crownindianwindang.com.au/blog/2/\">Next »</a></nav></div></div></div></div></div></div>",
+    "wpRenderedHtml": "\t\t<div data-elementor-type=\"wp-page\" data-elementor-id=\"32\" class=\"elementor elementor-32\" data-elementor-post-type=\"page\">\n\t\t\t\t<div class=\"elementor-element elementor-element-ac62e1f e-flex e-con-boxed e-con e-parent\" data-id=\"ac62e1f\" data-element_type=\"container\" data-settings=\"{&quot;background_background&quot;:&quot;classic&quot;}\">\n\t\t\t\t\t<div class=\"e-con-inner\">\n\t\t<div class=\"elementor-element elementor-element-0c723c2 e-con-full e-flex e-con e-child\" data-id=\"0c723c2\" data-element_type=\"container\">\n\t\t\t\t</div>\n\t\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t<div class=\"elementor-element elementor-element-0f870ee e-flex e-con-boxed e-con e-parent\" data-id=\"0f870ee\" data-element_type=\"container\">\n\t\t\t\t\t<div class=\"e-con-inner\">\n\t\t<div class=\"elementor-element elementor-element-b10876c e-con-full e-flex e-con e-child\" data-id=\"b10876c\" data-element_type=\"container\">\n\t\t<div class=\"elementor-element elementor-element-3c57e03 e-con-full e-flex e-con e-child\" data-id=\"3c57e03\" data-element_type=\"container\">\n\t\t<div class=\"elementor-element elementor-element-d09ca66 e-con-full e-flex e-con e-child\" data-id=\"d09ca66\" data-element_type=\"container\" data-settings=\"{&quot;background_background&quot;:&quot;classic&quot;}\">\n\t\t\t\t<div class=\"elementor-element elementor-element-975e64c elementor-widget elementor-widget-heading\" data-id=\"975e64c\" data-element_type=\"widget\" data-widget_type=\"heading.default\">\n\t\t\t\t\t<h2 class=\"elementor-heading-title elementor-size-default\">Contact Us\n</h2>\t\t\t\t</div>\n\t\t\t\t<div class=\"elementor-element elementor-element-72cf787 elementor-widget elementor-widget-shortcode\" data-id=\"72cf787\" data-element_type=\"widget\" data-widget_type=\"shortcode.default\">\n\t\t\t\t\t\t\t<div class=\"elementor-shortcode\">\n<div class=\"wpcf7 no-js\" id=\"wpcf7-f388-o4\" lang=\"en-US\" dir=\"ltr\" data-wpcf7-id=\"388\">\n<div class=\"screen-reader-response\"><p role=\"status\" aria-live=\"polite\" aria-atomic=\"true\"></p> <ul></ul></div>\n<form action=\"/wp-json/wp/v2/pages?per_page=100&#038;page=1#wpcf7-f388-o4\" method=\"post\" class=\"wpcf7-form init\" aria-label=\"Contact form\" novalidate=\"novalidate\" data-status=\"init\">\n<fieldset class=\"hidden-fields-container\"><input type=\"hidden\" name=\"_wpcf7\" value=\"388\" /><input type=\"hidden\" name=\"_wpcf7_version\" value=\"6.1.5\" /><input type=\"hidden\" name=\"_wpcf7_locale\" value=\"en_US\" /><input type=\"hidden\" name=\"_wpcf7_unit_tag\" value=\"wpcf7-f388-o4\" /><input type=\"hidden\" name=\"_wpcf7_container_post\" value=\"0\" /><input type=\"hidden\" name=\"_wpcf7_posted_data_hash\" value=\"\" /><input type=\"hidden\" name=\"_wpcf7_recaptcha_response\" value=\"\" />\n</fieldset>\n<div class=\"bsm-1\">\n\t<div class=\"bsm-2\">\n\t\t<p><label> <span class=\"wpcf7-form-control-wrap\" data-name=\"text-822\"><input size=\"40\" maxlength=\"400\" class=\"wpcf7-form-control wpcf7-text wpcf7-validates-as-required\" aria-required=\"true\" aria-invalid=\"false\" placeholder=\"Enter your name\" value=\"\" type=\"text\" name=\"text-822\" /></span> </label>\n\t\t</p>\n\t</div>\n\t<div class=\"bsm-2\">\n\t\t<p><label><span class=\"wpcf7-form-control-wrap\" data-name=\"email-115\"><input size=\"40\" maxlength=\"400\" class=\"wpcf7-form-control wpcf7-email wpcf7-validates-as-required wpcf7-text wpcf7-validates-as-email\" aria-required=\"true\" aria-invalid=\"false\" placeholder=\"Enter your email\" value=\"\" type=\"email\" name=\"email-115\" /></span></label>\n\t\t</p>\n\t</div>\n</div>\n<div class=\"bsm-3\">\n\t<p><label> <span class=\"wpcf7-form-control-wrap\" data-name=\"tel-318\"><input size=\"40\" maxlength=\"400\" class=\"wpcf7-form-control wpcf7-tel wpcf7-validates-as-required wpcf7-text wpcf7-validates-as-tel\" aria-required=\"true\" aria-invalid=\"false\" placeholder=\"Enter your phone number\" value=\"\" type=\"tel\" name=\"tel-318\" /></span> </label>\n\t</p>\n</div>\n<div class=\"bsm-3\">\n\t<p><label><span class=\"wpcf7-form-control-wrap\" data-name=\"textarea-157\"><textarea cols=\"40\" rows=\"10\" maxlength=\"2000\" class=\"wpcf7-form-control wpcf7-textarea wpcf7-validates-as-required\" aria-required=\"true\" aria-invalid=\"false\" placeholder=\"Type you message here...\" name=\"textarea-157\"></textarea></span></label>\n\t</p>\n</div>\n<p><input class=\"wpcf7-form-control wpcf7-submit has-spinner\" type=\"submit\" value=\"Submit\" />\n</p><input type='hidden' class='wpcf7-pum' value='{\"closepopup\":false,\"closedelay\":0,\"openpopup\":false,\"openpopup_id\":0}' /><div class=\"wpcf7-response-output\" aria-hidden=\"true\"></div>\n</form>\n</div>\n</div>\n\t\t\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t<div class=\"elementor-element elementor-element-d5c9f01 e-con-full e-flex e-con e-child\" data-id=\"d5c9f01\" data-element_type=\"container\">\n\t\t\t\t<div class=\"elementor-element elementor-element-81d5310 elementor-grid-1 elementor-grid-tablet-1 elementor-grid-mobile-1 elementor-posts--thumbnail-top elementor-widget elementor-widget-posts\" data-id=\"81d5310\" data-element_type=\"widget\" data-settings=\"{&quot;classic_columns&quot;:&quot;1&quot;,&quot;pagination_type&quot;:&quot;prev_next&quot;,&quot;classic_columns_tablet&quot;:&quot;1&quot;,&quot;classic_columns_mobile&quot;:&quot;1&quot;,&quot;classic_row_gap&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:35,&quot;sizes&quot;:[]},&quot;classic_row_gap_tablet&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;classic_row_gap_mobile&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]}}\" data-widget_type=\"posts.classic\">\n\t\t\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t<div class=\"elementor-posts-container elementor-posts elementor-posts--skin-classic elementor-grid\">\n\t\t\t\t<article class=\"elementor-post elementor-grid-item post-1856 post type-post status-publish format-standard has-post-thumbnail hentry category-indian-food tag-indian-food\">\n\t\t\t\t<a class=\"elementor-post__thumbnail__link\" href=\"https://crownindianwindang.com.au/first-indian-dinner-windang/\" tabindex=\"-1\" >\n\t\t\t<div class=\"elementor-post__thumbnail\"><img fetchpriority=\"high\" decoding=\"async\" alt=\"Indian dinner spread with curry, rice, naan, samosas, chutney, and mango drink.\" class=\"attachment-full size-full wp-image-1857\" height=\"941\" src=\"https://crownindianwindang.com.au/wp-content/uploads/2026/12/First-Indian-Dinner-in-Windang-1.png\" width=\"1672\" srcset=\"https://crownindianwindang.com.au/wp-content/uploads/2026/12/First-Indian-Dinner-in-Windang-1.png 1672w, https://crownindianwindang.com.au/wp-content/uploads/2026/12/First-Indian-Dinner-in-Windang-1-300x169.png 300w, https://crownindianwindang.com.au/wp-content/uploads/2026/12/First-Indian-Dinner-in-Windang-1-768x432.png 768w, https://crownindianwindang.com.au/wp-content/uploads/2026/12/First-Indian-Dinner-in-Windang-1-1024x576.png 1024w, https://crownindianwindang.com.au/wp-content/uploads/2026/12/First-Indian-Dinner-in-Windang-1-1536x864.png 1536w\" sizes=\"(max-width: 1672px) 100vw, 1672px\" /></div>\n\t\t</a>\n\t\t\t\t<div class=\"elementor-post__text\">\n\t\t\t\t<h3 class=\"elementor-post__title\">\n\t\t\t<a href=\"https://crownindianwindang.com.au/first-indian-dinner-windang/\" >\n\t\t\t\tBest indian food in Windang: what&#8217;s recommended for the first time indian dinner\t\t\t</a>\n\t\t</h3>\n\t\t\t\t<div class=\"elementor-post__meta-data\">\n\t\t\t\t\t<span class=\"elementor-post-date\">\n\t\t\tDecember 16, 2026\t\t</span>\n\t\t\t\t</div>\n\t\t\t\t<div class=\"elementor-post__excerpt\">\n\t\t\t<p>Indian food is defined by flavours, consistency and preparation quality.&nbsp; Authentic Indian food feels comforting and layered rather than overpowering. Windang diners judge the Indian</p>\n\t\t</div>\n\t\t\n\t\t<a class=\"elementor-post__read-more\" href=\"https://crownindianwindang.com.au/first-indian-dinner-windang/\" aria-label=\"Read more about Best indian food in Windang: what&#8217;s recommended for the first time indian dinner\" tabindex=\"-1\" >\n\t\t\tRead More »\t\t</a>\n\n\t\t\t\t</div>\n\t\t\t\t</article>\n\t\t\t\t<article class=\"elementor-post elementor-grid-item post-1810 post type-post status-publish format-standard has-post-thumbnail hentry category-uncategorized\">\n\t\t\t\t<a class=\"elementor-post__thumbnail__link\" href=\"https://crownindianwindang.com.au/mild-indian-dishes-for-children-how-to-order-without-making-the-whole-meal-bland/\" tabindex=\"-1\" >\n\t\t\t<div class=\"elementor-post__thumbnail\"><img decoding=\"async\" alt=\"Child enjoying mild Indian dishes at Crown Indian Cuisine Windang.\" class=\"attachment-full size-full wp-image-1811\" height=\"941\" src=\"https://crownindianwindang.com.au/wp-content/uploads/2026/11/Mild-Indian-Dishes-for-Children.png\" width=\"1672\" srcset=\"https://crownindianwindang.com.au/wp-content/uploads/2026/11/Mild-Indian-Dishes-for-Children.png 1672w, https://crownindianwindang.com.au/wp-content/uploads/2026/11/Mild-Indian-Dishes-for-Children-300x169.png 300w, https://crownindianwindang.com.au/wp-content/uploads/2026/11/Mild-Indian-Dishes-for-Children-1024x576.png 1024w, https://crownindianwindang.com.au/wp-content/uploads/2026/11/Mild-Indian-Dishes-for-Children-768x432.png 768w, https://crownindianwindang.com.au/wp-content/uploads/2026/11/Mild-Indian-Dishes-for-Children-1536x864.png 1536w\" sizes=\"(max-width: 1672px) 100vw, 1672px\" /></div>\n\t\t</a>\n\t\t\t\t<div class=\"elementor-post__text\">\n\t\t\t\t<h3 class=\"elementor-post__title\">\n\t\t\t<a href=\"https://crownindianwindang.com.au/mild-indian-dishes-for-children-how-to-order-without-making-the-whole-meal-bland/\" >\n\t\t\t\tMild Indian Dishes for Children: How to Order Without Making the Whole Meal Bland\t\t\t</a>\n\t\t</h3>\n\t\t\t\t<div class=\"elementor-post__meta-data\">\n\t\t\t\t\t<span class=\"elementor-post-date\">\n\t\t\tNovember 12, 2026\t\t</span>\n\t\t\t\t</div>\n\t\t\t\t<div class=\"elementor-post__excerpt\">\n\t\t\t<p>You may be wondering if Indian food is okay for children because of what it&#8217;s known for- spicy! You do not have to worry about</p>\n\t\t</div>\n\t\t\n\t\t<a class=\"elementor-post__read-more\" href=\"https://crownindianwindang.com.au/mild-indian-dishes-for-children-how-to-order-without-making-the-whole-meal-bland/\" aria-label=\"Read more about Mild Indian Dishes for Children: How to Order Without Making the Whole Meal Bland\" tabindex=\"-1\" >\n\t\t\tRead More »\t\t</a>\n\n\t\t\t\t</div>\n\t\t\t\t</article>\n\t\t\t\t<article class=\"elementor-post elementor-grid-item post-1806 post type-post status-publish format-standard has-post-thumbnail hentry category-uncategorized\">\n\t\t\t\t<a class=\"elementor-post__thumbnail__link\" href=\"https://crownindianwindang.com.au/takeaway-indian-food-how-to-reheat-curry-rice-and-naan-without-drying-them-out/\" tabindex=\"-1\" >\n\t\t\t<div class=\"elementor-post__thumbnail\"><img decoding=\"async\" alt=\"Crown Indian Cuisine Windang takeaway image with curry, rice and naan.\" class=\"attachment-full size-full wp-image-1807\" height=\"941\" src=\"https://crownindianwindang.com.au/wp-content/uploads/2026/11/Reheating-Indian-Takeaway-Without-Drying-Out.png\" width=\"1672\" srcset=\"https://crownindianwindang.com.au/wp-content/uploads/2026/11/Reheating-Indian-Takeaway-Without-Drying-Out.png 1672w, https://crownindianwindang.com.au/wp-content/uploads/2026/11/Reheating-Indian-Takeaway-Without-Drying-Out-300x169.png 300w, https://crownindianwindang.com.au/wp-content/uploads/2026/11/Reheating-Indian-Takeaway-Without-Drying-Out-1024x576.png 1024w, https://crownindianwindang.com.au/wp-content/uploads/2026/11/Reheating-Indian-Takeaway-Without-Drying-Out-768x432.png 768w, https://crownindianwindang.com.au/wp-content/uploads/2026/11/Reheating-Indian-Takeaway-Without-Drying-Out-1536x864.png 1536w\" sizes=\"(max-width: 1672px) 100vw, 1672px\" /></div>\n\t\t</a>\n\t\t\t\t<div class=\"elementor-post__text\">\n\t\t\t\t<h3 class=\"elementor-post__title\">\n\t\t\t<a href=\"https://crownindianwindang.com.au/takeaway-indian-food-how-to-reheat-curry-rice-and-naan-without-drying-them-out/\" >\n\t\t\t\tTakeaway Indian Food: How to Reheat Curry, Rice and Naan Without Drying Them Out\t\t\t</a>\n\t\t</h3>\n\t\t\t\t<div class=\"elementor-post__meta-data\">\n\t\t\t\t\t<span class=\"elementor-post-date\">\n\t\t\tNovember 2, 2026\t\t</span>\n\t\t\t\t</div>\n\t\t\t\t<div class=\"elementor-post__excerpt\">\n\t\t\t<p>Takeaway refers to food you buy or order from a restaurant so that you can eat it at home or wherever you are comfortable. The</p>\n\t\t</div>\n\t\t\n\t\t<a class=\"elementor-post__read-more\" href=\"https://crownindianwindang.com.au/takeaway-indian-food-how-to-reheat-curry-rice-and-naan-without-drying-them-out/\" aria-label=\"Read more about Takeaway Indian Food: How to Reheat Curry, Rice and Naan Without Drying Them Out\" tabindex=\"-1\" >\n\t\t\tRead More »\t\t</a>\n\n\t\t\t\t</div>\n\t\t\t\t</article>\n\t\t\t\t<article class=\"elementor-post elementor-grid-item post-1774 post type-post status-publish format-standard has-post-thumbnail hentry category-catering category-indian-food\">\n\t\t\t\t<a class=\"elementor-post__thumbnail__link\" href=\"https://crownindianwindang.com.au/birthday-bash-or-group-dinners-is-the-indian-banquet-menu-an-appropriate-choice-to-impress-guests/\" tabindex=\"-1\" >\n\t\t\t<div class=\"elementor-post__thumbnail\"><img loading=\"lazy\" decoding=\"async\" alt=\"Indian banquet with curries, naan, and rice at Crown Indian Cuisine Windang.\" class=\"attachment-full size-full wp-image-1775\" height=\"941\" src=\"https://crownindianwindang.com.au/wp-content/uploads/2026/10/Indian-Banquet-Birthday-Celebration.png\" width=\"1672\" srcset=\"https://crownindianwindang.com.au/wp-content/uploads/2026/10/Indian-Banquet-Birthday-Celebration.png 1672w, https://crownindianwindang.com.au/wp-content/uploads/2026/10/Indian-Banquet-Birthday-Celebration-300x169.png 300w, https://crownindianwindang.com.au/wp-content/uploads/2026/10/Indian-Banquet-Birthday-Celebration-1024x576.png 1024w, https://crownindianwindang.com.au/wp-content/uploads/2026/10/Indian-Banquet-Birthday-Celebration-768x432.png 768w, https://crownindianwindang.com.au/wp-content/uploads/2026/10/Indian-Banquet-Birthday-Celebration-1536x864.png 1536w\" sizes=\"(max-width: 1672px) 100vw, 1672px\" /></div>\n\t\t</a>\n\t\t\t\t<div class=\"elementor-post__text\">\n\t\t\t\t<h3 class=\"elementor-post__title\">\n\t\t\t<a href=\"https://crownindianwindang.com.au/birthday-bash-or-group-dinners-is-the-indian-banquet-menu-an-appropriate-choice-to-impress-guests/\" >\n\t\t\t\tBirthday Bash Or Group Dinners: Is The Indian Banquet Menu An Appropriate Choice To Impress Guests?\t\t\t</a>\n\t\t</h3>\n\t\t\t\t<div class=\"elementor-post__meta-data\">\n\t\t\t\t\t<span class=\"elementor-post-date\">\n\t\t\tOctober 17, 2026\t\t</span>\n\t\t\t\t</div>\n\t\t\t\t<div class=\"elementor-post__excerpt\">\n\t\t\t<p>A meal from an Indian banquet gives a reason to make the birthday celebration exciting, to linger after a meeting or group dinner and to</p>\n\t\t</div>\n\t\t\n\t\t<a class=\"elementor-post__read-more\" href=\"https://crownindianwindang.com.au/birthday-bash-or-group-dinners-is-the-indian-banquet-menu-an-appropriate-choice-to-impress-guests/\" aria-label=\"Read more about Birthday Bash Or Group Dinners: Is The Indian Banquet Menu An Appropriate Choice To Impress Guests?\" tabindex=\"-1\" >\n\t\t\tRead More »\t\t</a>\n\n\t\t\t\t</div>\n\t\t\t\t</article>\n\t\t\t\t<article class=\"elementor-post elementor-grid-item post-1771 post type-post status-publish format-standard has-post-thumbnail hentry category-indian-restaurant\">\n\t\t\t\t<a class=\"elementor-post__thumbnail__link\" href=\"https://crownindianwindang.com.au/how-to-adjust-the-spice-levels-of-indian-curries/\" tabindex=\"-1\" >\n\t\t\t<div class=\"elementor-post__thumbnail\"><img loading=\"lazy\" decoding=\"async\" alt=\"Indian curry spice levels: mild, medium, hot with ingredients and garnishes.\" class=\"attachment-full size-full wp-image-1772\" height=\"941\" src=\"https://crownindianwindang.com.au/wp-content/uploads/2026/10/Adjusting-Indian-Curry-Spice-Levels.png\" width=\"1672\" srcset=\"https://crownindianwindang.com.au/wp-content/uploads/2026/10/Adjusting-Indian-Curry-Spice-Levels.png 1672w, https://crownindianwindang.com.au/wp-content/uploads/2026/10/Adjusting-Indian-Curry-Spice-Levels-300x169.png 300w, https://crownindianwindang.com.au/wp-content/uploads/2026/10/Adjusting-Indian-Curry-Spice-Levels-1024x576.png 1024w, https://crownindianwindang.com.au/wp-content/uploads/2026/10/Adjusting-Indian-Curry-Spice-Levels-768x432.png 768w, https://crownindianwindang.com.au/wp-content/uploads/2026/10/Adjusting-Indian-Curry-Spice-Levels-1536x864.png 1536w\" sizes=\"(max-width: 1672px) 100vw, 1672px\" /></div>\n\t\t</a>\n\t\t\t\t<div class=\"elementor-post__text\">\n\t\t\t\t<h3 class=\"elementor-post__title\">\n\t\t\t<a href=\"https://crownindianwindang.com.au/how-to-adjust-the-spice-levels-of-indian-curries/\" >\n\t\t\t\tHow To Adjust The Spice Levels Of Indian Curries?\t\t\t</a>\n\t\t</h3>\n\t\t\t\t<div class=\"elementor-post__meta-data\">\n\t\t\t\t\t<span class=\"elementor-post-date\">\n\t\t\tOctober 10, 2026\t\t</span>\n\t\t\t\t</div>\n\t\t\t\t<div class=\"elementor-post__excerpt\">\n\t\t\t<p>Sometimes there are occasions when you have misjudged the spice blend or heat of chilli or, by mistake, made the curry too hot to eat.</p>\n\t\t</div>\n\t\t\n\t\t<a class=\"elementor-post__read-more\" href=\"https://crownindianwindang.com.au/how-to-adjust-the-spice-levels-of-indian-curries/\" aria-label=\"Read more about How To Adjust The Spice Levels Of Indian Curries?\" tabindex=\"-1\" >\n\t\t\tRead More »\t\t</a>\n\n\t\t\t\t</div>\n\t\t\t\t</article>\n\t\t\t\t<article class=\"elementor-post elementor-grid-item post-1767 post type-post status-publish format-standard has-post-thumbnail hentry category-uncategorized\">\n\t\t\t\t<a class=\"elementor-post__thumbnail__link\" href=\"https://crownindianwindang.com.au/smart-ordering-how-to-order-indian-restaurant-dishes-for-both-children-and-adults/\" tabindex=\"-1\" >\n\t\t\t<div class=\"elementor-post__thumbnail\"><img loading=\"lazy\" decoding=\"async\" alt=\"Family enjoying Indian food at a restaurant table with various dishes.\" class=\"attachment-full size-full wp-image-1768\" height=\"941\" src=\"https://crownindianwindang.com.au/wp-content/uploads/2026/09/ChatGPT-Image-Sep-29-2026-05_47_56-PM.png\" width=\"1672\" srcset=\"https://crownindianwindang.com.au/wp-content/uploads/2026/09/ChatGPT-Image-Sep-29-2026-05_47_56-PM.png 1672w, https://crownindianwindang.com.au/wp-content/uploads/2026/09/ChatGPT-Image-Sep-29-2026-05_47_56-PM-300x169.png 300w, https://crownindianwindang.com.au/wp-content/uploads/2026/09/ChatGPT-Image-Sep-29-2026-05_47_56-PM-1024x576.png 1024w, https://crownindianwindang.com.au/wp-content/uploads/2026/09/ChatGPT-Image-Sep-29-2026-05_47_56-PM-768x432.png 768w, https://crownindianwindang.com.au/wp-content/uploads/2026/09/ChatGPT-Image-Sep-29-2026-05_47_56-PM-1536x864.png 1536w\" sizes=\"(max-width: 1672px) 100vw, 1672px\" /></div>\n\t\t</a>\n\t\t\t\t<div class=\"elementor-post__text\">\n\t\t\t\t<h3 class=\"elementor-post__title\">\n\t\t\t<a href=\"https://crownindianwindang.com.au/smart-ordering-how-to-order-indian-restaurant-dishes-for-both-children-and-adults/\" >\n\t\t\t\tSmart Ordering: How to Order Indian Restaurant Dishes for Both Children and Adults\t\t\t</a>\n\t\t</h3>\n\t\t\t\t<div class=\"elementor-post__meta-data\">\n\t\t\t\t\t<span class=\"elementor-post-date\">\n\t\t\tSeptember 29, 2026\t\t</span>\n\t\t\t\t</div>\n\t\t\t\t<div class=\"elementor-post__excerpt\">\n\t\t\t<p>It is rightly said about Indian cuisine that it includes numerous flavor profiles with vast options to satisfy both children and adults. Since the taste</p>\n\t\t</div>\n\t\t\n\t\t<a class=\"elementor-post__read-more\" href=\"https://crownindianwindang.com.au/smart-ordering-how-to-order-indian-restaurant-dishes-for-both-children-and-adults/\" aria-label=\"Read more about Smart Ordering: How to Order Indian Restaurant Dishes for Both Children and Adults\" tabindex=\"-1\" >\n\t\t\tRead More »\t\t</a>\n\n\t\t\t\t</div>\n\t\t\t\t</article>\n\t\t\t\t</div>\n\t\t\n\t\t\t\t<div class=\"e-load-more-anchor\" data-page=\"1\" data-max-page=\"9\" data-next-page=\"https://crownindianwindang.com.au/wp-json/wp/v2/pages/page/2/?per_page=100&#038;page=1\"></div>\n\t\t\t\t<nav class=\"elementor-pagination\" aria-label=\"Pagination\">\n\t\t\t<span class=\"page-numbers prev\">&laquo; Previous</span>\n<a class=\"page-numbers next\" href=\"https://crownindianwindang.com.au/wp-json/wp/v2/pages/page/2/?per_page=100&#038;page=1\">Next &raquo;</a>\t\t</nav>\n\t\t\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t",
+    "markdown": "## Blog\n\n## Contact Us\n\n[\n\n![Indian dinner spread with curry, rice, naan, samosas, chutney, and mango drink.](https://crownindianwindang.com.au/wp-content/uploads/2026/12/First-Indian-Dinner-in-Windang-1.png)\n\n](https://crownindianwindang.com.au/first-indian-dinner-windang/)\n\n### [Best indian food in Windang: what’s recommended for the first time indian dinner](https://crownindianwindang.com.au/first-indian-dinner-windang/)\n\nDecember 16, 2026\n\nIndian food is defined by flavours, consistency and preparation quality.  Authentic Indian food feels comforting and layered rather than overpowering. Windang diners judge the Indian\n\n[Read More »](https://crownindianwindang.com.au/first-indian-dinner-windang/)\n\n[\n\n![Child enjoying mild Indian dishes at Crown Indian Cuisine Windang.](https://crownindianwindang.com.au/wp-content/uploads/2026/11/Mild-Indian-Dishes-for-Children.png)\n\n](https://crownindianwindang.com.au/mild-indian-dishes-for-children-how-to-order-without-making-the-whole-meal-bland/)\n\n### [Mild Indian Dishes for Children: How to Order Without Making the Whole Meal Bland](https://crownindianwindang.com.au/mild-indian-dishes-for-children-how-to-order-without-making-the-whole-meal-bland/)\n\nNovember 12, 2026\n\nYou may be wondering if Indian food is okay for children because of what it’s known for- spicy! You do not have to worry about\n\n[Read More »](https://crownindianwindang.com.au/mild-indian-dishes-for-children-how-to-order-without-making-the-whole-meal-bland/)\n\n[\n\n![Crown Indian Cuisine Windang takeaway image with curry, rice and naan.](https://crownindianwindang.com.au/wp-content/uploads/2026/11/Reheating-Indian-Takeaway-Without-Drying-Out.png)\n\n](https://crownindianwindang.com.au/takeaway-indian-food-how-to-reheat-curry-rice-and-naan-without-drying-them-out/)\n\n### [Takeaway Indian Food: How to Reheat Curry, Rice and Naan Without Drying Them Out](https://crownindianwindang.com.au/takeaway-indian-food-how-to-reheat-curry-rice-and-naan-without-drying-them-out/)\n\nNovember 2, 2026\n\nTakeaway refers to food you buy or order from a restaurant so that you can eat it at home or wherever you are comfortable. The\n\n[Read More »](https://crownindianwindang.com.au/takeaway-indian-food-how-to-reheat-curry-rice-and-naan-without-drying-them-out/)\n\n[\n\n![Indian banquet with curries, naan, and rice at Crown Indian Cuisine Windang.](https://crownindianwindang.com.au/wp-content/uploads/2026/10/Indian-Banquet-Birthday-Celebration.png)\n\n](https://crownindianwindang.com.au/birthday-bash-or-group-dinners-is-the-indian-banquet-menu-an-appropriate-choice-to-impress-guests/)\n\n### [Birthday Bash Or Group Dinners: Is The Indian Banquet Menu An Appropriate Choice To Impress Guests?](https://crownindianwindang.com.au/birthday-bash-or-group-dinners-is-the-indian-banquet-menu-an-appropriate-choice-to-impress-guests/)\n\nOctober 17, 2026\n\nA meal from an Indian banquet gives a reason to make the birthday celebration exciting, to linger after a meeting or group dinner and to\n\n[Read More »](https://crownindianwindang.com.au/birthday-bash-or-group-dinners-is-the-indian-banquet-menu-an-appropriate-choice-to-impress-guests/)\n\n[\n\n![Indian curry spice levels: mild, medium, hot with ingredients and garnishes.](https://crownindianwindang.com.au/wp-content/uploads/2026/10/Adjusting-Indian-Curry-Spice-Levels.png)\n\n](https://crownindianwindang.com.au/how-to-adjust-the-spice-levels-of-indian-curries/)\n\n### [How To Adjust The Spice Levels Of Indian Curries?](https://crownindianwindang.com.au/how-to-adjust-the-spice-levels-of-indian-curries/)\n\nOctober 10, 2026\n\nSometimes there are occasions when you have misjudged the spice blend or heat of chilli or, by mistake, made the curry too hot to eat.\n\n[Read More »](https://crownindianwindang.com.au/how-to-adjust-the-spice-levels-of-indian-curries/)\n\n[\n\n![Family enjoying Indian food at a restaurant table with various dishes.](https://crownindianwindang.com.au/wp-content/uploads/2026/09/ChatGPT-Image-Sep-29-2026-05_47_56-PM.png)\n\n](https://crownindianwindang.com.au/smart-ordering-how-to-order-indian-restaurant-dishes-for-both-children-and-adults/)\n\n### [Smart Ordering: How to Order Indian Restaurant Dishes for Both Children and Adults](https://crownindianwindang.com.au/smart-ordering-how-to-order-indian-restaurant-dishes-for-both-children-and-adults/)\n\nSeptember 29, 2026\n\nIt is rightly said about Indian cuisine that it includes numerous flavor profiles with vast options to satisfy both children and adults. Since the taste\n\n[Read More »](https://crownindianwindang.com.au/smart-ordering-how-to-order-indian-restaurant-dishes-for-both-children-and-adults/)\n\n« Previous [Next »](https://crownindianwindang.com.au/blog/2/)",
+    "plainText": "BlogContact Us Best indian food in Windang: what’s recommended for the first time indian dinner December 16, 2026 Indian food is defined by flavours, consistency and preparation quality. Authentic Indian food feels comforting and layered rather than overpowering. Windang diners judge the Indian Read More » Mild Indian Dishes for Children: How to Order Without Making the Whole Meal Bland November 12, 2026 You may be wondering if Indian food is okay for children because of what it’s known for- spicy! You do not have to worry about Read More » Takeaway Indian Food: How to Reheat Curry, Rice and Naan Without Drying Them Out November 2, 2026 Takeaway refers to food you buy or order from a restaurant so that you can eat it at home or wherever you are comfortable. The Read More » Birthday Bash Or Group Dinners: Is The Indian Banquet Menu An Appropriate Choice To Impress Guests? October 17, 2026 A meal from an Indian banquet gives a reason to make the birthday celebration exciting, to linger after a meeting or group dinner and to Read More » How To Adjust The Spice Levels Of Indian Curries? October 10, 2026 Sometimes there are occasions when you have misjudged the spice blend or heat of chilli or, by mistake, made the curry too hot to eat. Read More » Smart Ordering: How to Order Indian Restaurant Dishes for Both Children and Adults September 29, 2026 It is rightly said about Indian cuisine that it includes numerous flavor profiles with vast options to satisfy both children and adults. Since the taste Read More » « Previous Next »"
+  },
+  "mediaUsed": [
+    {
+      "url": "https://crownindianwindang.com.au/wp-content/uploads/2025/09/crom.png",
+      "kind": "img-lazy",
+      "alt": "alt=\"logo1\"",
+      "width": "280",
+      "height": "160"
+    },
+    {
+      "url": "https://crownindianwindang.com.au/wp-content/uploads/2026/12/First-Indian-Dinner-in-Windang-1.png",
+      "kind": "img-lazy",
+      "alt": "Indian dinner spread with curry, rice, naan, samosas, chutney, and mango drink.",
+      "width": "1672",
+      "height": "941"
+    },
+    {
+      "url": "https://crownindianwindang.com.au/wp-content/uploads/2026/12/First-Indian-Dinner-in-Windang-1-300x169.png",
+      "kind": "srcset",
+      "alt": "Indian dinner spread with curry, rice, naan, samosas, chutney, and mango drink."
+    },
+    {
+      "url": "https://crownindianwindang.com.au/wp-content/uploads/2026/12/First-Indian-Dinner-in-Windang-1-768x432.png",
+      "kind": "srcset",
+      "alt": "Indian dinner spread with curry, rice, naan, samosas, chutney, and mango drink."
+    },
+    {
+      "url": "https://crownindianwindang.com.au/wp-content/uploads/2026/12/First-Indian-Dinner-in-Windang-1-1024x576.png",
+      "kind": "srcset",
+      "alt": "Indian dinner spread with curry, rice, naan, samosas, chutney, and mango drink."
+    },
+    {
+      "url": "https://crownindianwindang.com.au/wp-content/uploads/2026/12/First-Indian-Dinner-in-Windang-1-1536x864.png",
+      "kind": "srcset",
+      "alt": "Indian dinner spread with curry, rice, naan, samosas, chutney, and mango drink."
+    },
+    {
+      "url": "https://crownindianwindang.com.au/wp-content/uploads/2026/11/Mild-Indian-Dishes-for-Children.png",
+      "kind": "img-lazy",
+      "alt": "Child enjoying mild Indian dishes at Crown Indian Cuisine Windang.",
+      "width": "1672",
+      "height": "941"
+    },
+    {
+      "url": "https://crownindianwindang.com.au/wp-content/uploads/2026/11/Mild-Indian-Dishes-for-Children-300x169.png",
+      "kind": "srcset",
+      "alt": "Child enjoying mild Indian dishes at Crown Indian Cuisine Windang."
+    },
+    {
+      "url": "https://crownindianwindang.com.au/wp-content/uploads/2026/11/Mild-Indian-Dishes-for-Children-1024x576.png",
+      "kind": "srcset",
+      "alt": "Child enjoying mild Indian dishes at Crown Indian Cuisine Windang."
+    },
+    {
+      "url": "https://crownindianwindang.com.au/wp-content/uploads/2026/11/Mild-Indian-Dishes-for-Children-768x432.png",
+      "kind": "srcset",
+      "alt": "Child enjoying mild Indian dishes at Crown Indian Cuisine Windang."
+    },
+    {
+      "url": "https://crownindianwindang.com.au/wp-content/uploads/2026/11/Mild-Indian-Dishes-for-Children-1536x864.png",
+      "kind": "srcset",
+      "alt": "Child enjoying mild Indian dishes at Crown Indian Cuisine Windang."
+    },
+    {
+      "url": "https://crownindianwindang.com.au/wp-content/uploads/2026/11/Reheating-Indian-Takeaway-Without-Drying-Out.png",
+      "kind": "img-lazy",
+      "alt": "Crown Indian Cuisine Windang takeaway image with curry, rice and naan.",
+      "width": "1672",
+      "height": "941"
+    },
+    {
+      "url": "https://crownindianwindang.com.au/wp-content/uploads/2026/11/Reheating-Indian-Takeaway-Without-Drying-Out-300x169.png",
+      "kind": "srcset",
+      "alt": "Crown Indian Cuisine Windang takeaway image with curry, rice and naan."
+    },
+    {
+      "url": "https://crownindianwindang.com.au/wp-content/uploads/2026/11/Reheating-Indian-Takeaway-Without-Drying-Out-1024x576.png",
+      "kind": "srcset",
+      "alt": "Crown Indian Cuisine Windang takeaway image with curry, rice and naan."
+    },
+    {
+      "url": "https://crownindianwindang.com.au/wp-content/uploads/2026/11/Reheating-Indian-Takeaway-Without-Drying-Out-768x432.png",
+      "kind": "srcset",
+      "alt": "Crown Indian Cuisine Windang takeaway image with curry, rice and naan."
+    },
+    {
+      "url": "https://crownindianwindang.com.au/wp-content/uploads/2026/11/Reheating-Indian-Takeaway-Without-Drying-Out-1536x864.png",
+      "kind": "srcset",
+      "alt": "Crown Indian Cuisine Windang takeaway image with curry, rice and naan."
+    },
+    {
+      "url": "https://crownindianwindang.com.au/wp-content/uploads/2026/10/Indian-Banquet-Birthday-Celebration.png",
+      "kind": "img-lazy",
+      "alt": "Indian banquet with curries, naan, and rice at Crown Indian Cuisine Windang.",
+      "width": "1672",
+      "height": "941"
+    },
+    {
+      "url": "https://crownindianwindang.com.au/wp-content/uploads/2026/10/Indian-Banquet-Birthday-Celebration-300x169.png",
+      "kind": "srcset",
+      "alt": "Indian banquet with curries, naan, and rice at Crown Indian Cuisine Windang."
+    },
+    {
+      "url": "https://crownindianwindang.com.au/wp-content/uploads/2026/10/Indian-Banquet-Birthday-Celebration-1024x576.png",
+      "kind": "srcset",
+      "alt": "Indian banquet with curries, naan, and rice at Crown Indian Cuisine Windang."
+    },
+    {
+      "url": "https://crownindianwindang.com.au/wp-content/uploads/2026/10/Indian-Banquet-Birthday-Celebration-768x432.png",
+      "kind": "srcset",
+      "alt": "Indian banquet with curries, naan, and rice at Crown Indian Cuisine Windang."
+    },
+    {
+      "url": "https://crownindianwindang.com.au/wp-content/uploads/2026/10/Indian-Banquet-Birthday-Celebration-1536x864.png",
+      "kind": "srcset",
+      "alt": "Indian banquet with curries, naan, and rice at Crown Indian Cuisine Windang."
+    },
+    {
+      "url": "https://crownindianwindang.com.au/wp-content/uploads/2026/10/Adjusting-Indian-Curry-Spice-Levels.png",
+      "kind": "img-lazy",
+      "alt": "Indian curry spice levels: mild, medium, hot with ingredients and garnishes.",
+      "width": "1672",
+      "height": "941"
+    },
+    {
+      "url": "https://crownindianwindang.com.au/wp-content/uploads/2026/10/Adjusting-Indian-Curry-Spice-Levels-300x169.png",
+      "kind": "srcset",
+      "alt": "Indian curry spice levels: mild, medium, hot with ingredients and garnishes."
+    },
+    {
+      "url": "https://crownindianwindang.com.au/wp-content/uploads/2026/10/Adjusting-Indian-Curry-Spice-Levels-1024x576.png",
+      "kind": "srcset",
+      "alt": "Indian curry spice levels: mild, medium, hot with ingredients and garnishes."
+    },
+    {
+      "url": "https://crownindianwindang.com.au/wp-content/uploads/2026/10/Adjusting-Indian-Curry-Spice-Levels-768x432.png",
+      "kind": "srcset",
+      "alt": "Indian curry spice levels: mild, medium, hot with ingredients and garnishes."
+    },
+    {
+      "url": "https://crownindianwindang.com.au/wp-content/uploads/2026/10/Adjusting-Indian-Curry-Spice-Levels-1536x864.png",
+      "kind": "srcset",
+      "alt": "Indian curry spice levels: mild, medium, hot with ingredients and garnishes."
+    },
+    {
+      "url": "https://crownindianwindang.com.au/wp-content/uploads/2026/09/ChatGPT-Image-Sep-29-2026-05_47_56-PM.png",
+      "kind": "img-lazy",
+      "alt": "Family enjoying Indian food at a restaurant table with various dishes.",
+      "width": "1672",
+      "height": "941"
+    },
+    {
+      "url": "https://crownindianwindang.com.au/wp-content/uploads/2026/09/ChatGPT-Image-Sep-29-2026-05_47_56-PM-300x169.png",
+      "kind": "srcset",
+      "alt": "Family enjoying Indian food at a restaurant table with various dishes."
+    },
+    {
+      "url": "https://crownindianwindang.com.au/wp-content/uploads/2026/09/ChatGPT-Image-Sep-29-2026-05_47_56-PM-1024x576.png",
+      "kind": "srcset",
+      "alt": "Family enjoying Indian food at a restaurant table with various dishes."
+    },
+    {
+      "url": "https://crownindianwindang.com.au/wp-content/uploads/2026/09/ChatGPT-Image-Sep-29-2026-05_47_56-PM-768x432.png",
+      "kind": "srcset",
+      "alt": "Family enjoying Indian food at a restaurant table with various dishes."
+    },
+    {
+      "url": "https://crownindianwindang.com.au/wp-content/uploads/2026/09/ChatGPT-Image-Sep-29-2026-05_47_56-PM-1536x864.png",
+      "kind": "srcset",
+      "alt": "Family enjoying Indian food at a restaurant table with various dishes."
+    },
+    {
+      "url": "https://crownindianwindang.com.au/wp-content/uploads/2025/09/whislod.png",
+      "kind": "img-lazy",
+      "alt": "alt=\"logo2\"",
+      "width": "280",
+      "height": "160"
+    },
+    {
+      "url": "https://crownindianwindang.com.au/wp-content/uploads/2025/09/favnew.png",
+      "kind": "meta-image"
+    }
+  ]
+}

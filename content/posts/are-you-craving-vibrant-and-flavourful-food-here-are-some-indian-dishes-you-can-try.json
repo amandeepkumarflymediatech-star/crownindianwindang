@@ -1,0 +1,540 @@
+{
+  "id": 1627,
+  "slug": "are-you-craving-vibrant-and-flavourful-food-here-are-some-indian-dishes-you-can-try",
+  "route": "/are-you-craving-vibrant-and-flavourful-food-here-are-some-indian-dishes-you-can-try/",
+  "url": "https://crownindianwindang.com.au/are-you-craving-vibrant-and-flavourful-food-here-are-some-indian-dishes-you-can-try/",
+  "date": "2026-04-06T09:56:04",
+  "dateGmt": "2026-04-06T09:56:04",
+  "modified": "2026-05-11T07:30:43",
+  "modifiedGmt": "2026-05-11T07:30:43",
+  "wpTitle": "Are You Craving Vibrant and Flavourful Food ? Here Are Some Indian Dishes You Can Try",
+  "excerptHtml": "<p>Enjoy a variety of Indian dishes such as butter chicken, paneer tikka masala, biryani and chole bhature. Each dish has its own taste that ranges from savoury, sweet, tangy and spicy. You can enjoy these dishes with some aromatic rice like basmati rice or different flatbreads of your choice, such as Roti, Naan, Paratha and [&hellip;]</p>\n",
+  "excerptText": "Enjoy a variety of Indian dishes such as butter chicken, paneer tikka masala, biryani and chole bhature. Each dish has its own taste that ranges from savoury, sweet, tangy and spicy. You can enjoy these dishes with some aromatic rice like basmati rice or different flatbreads of your choice, such as Roti, Naan, Paratha and […]",
+  "author": {
+    "id": 1,
+    "name": "admin",
+    "slug": "admin_79tmk8fe"
+  },
+  "categories": [
+    {
+      "id": 9,
+      "name": "Indian Food",
+      "slug": "indian-food"
+    },
+    {
+      "id": 10,
+      "name": "Indian Restaurant",
+      "slug": "indian-restaurant"
+    }
+  ],
+  "tags": [],
+  "featuredImage": {
+    "id": 1673,
+    "url": "https://crownindianwindang.com.au/wp-content/uploads/2026/04/4-1.png",
+    "alt": "Delicious Indian dishes including curries, biryanis, and vegetarian options at Crown Indian Windang.",
+    "width": 1280,
+    "height": 720
+  },
+  "seo": {
+    "title": "Craving Bold Flavours? Must-Try Indian Dishes for Every Food Lover - Crown Indian Cuisine Windang",
+    "canonical": "https://crownindianwindang.com.au/are-you-craving-vibrant-and-flavourful-food-here-are-some-indian-dishes-you-can-try/",
+    "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+    "description": "Looking for vibrant and flavourful food? Discover some of the best Indian dishes packed with spices, aroma, and rich taste you must try.",
+    "meta": {
+      "viewport": "width=device-width, initial-scale=1",
+      "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+      "description": "Looking for vibrant and flavourful food? Discover some of the best Indian dishes packed with spices, aroma, and rich taste you must try.",
+      "author": "admin",
+      "generator": "Elementor 3.31.5; features: e_font_icon_svg, additional_custom_breakpoints, e_element_cache; settings: css_print_method-external, google_font-enabled, font_display-swap",
+      "msapplication-TileImage": "https://crownindianwindang.com.au/wp-content/uploads/2025/09/favnew.png"
+    },
+    "openGraph": {
+      "og:locale": "en_US",
+      "og:type": "article",
+      "og:title": "Craving Bold Flavours? Must-Try Indian Dishes for Every Food Lover - Crown Indian Cuisine Windang",
+      "og:description": "Looking for vibrant and flavourful food? Discover some of the best Indian dishes packed with spices, aroma, and rich taste you must try.",
+      "og:url": "https://crownindianwindang.com.au/are-you-craving-vibrant-and-flavourful-food-here-are-some-indian-dishes-you-can-try/",
+      "og:site_name": "Crown Indian Cuisine Windang",
+      "article:publisher": "https://www.facebook.com/crownindianwindang",
+      "article:published_time": "2026-04-06T09:56:04+00:00",
+      "article:modified_time": "2026-05-11T07:30:43+00:00",
+      "og:image": "https://crownindianwindang.com.au/wp-content/uploads/2026/04/4-1.png",
+      "og:image:width": "1280",
+      "og:image:height": "720",
+      "og:image:type": "image/png"
+    },
+    "twitter": {
+      "twitter:card": "summary_large_image",
+      "twitter:label1": "Written by",
+      "twitter:data1": "admin",
+      "twitter:label2": "Est. reading time",
+      "twitter:data2": "3 minutes"
+    },
+    "links": {
+      "canonical": "https://crownindianwindang.com.au/are-you-craving-vibrant-and-flavourful-food-here-are-some-indian-dishes-you-can-try/",
+      "icon": [
+        "https://crownindianwindang.com.au/wp-content/uploads/2025/09/favnew.png",
+        "https://crownindianwindang.com.au/wp-content/uploads/2025/09/favnew.png"
+      ],
+      "apple-touch-icon": "https://crownindianwindang.com.au/wp-content/uploads/2025/09/favnew.png"
+    },
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "Article",
+            "@id": "https://crownindianwindang.com.au/are-you-craving-vibrant-and-flavourful-food-here-are-some-indian-dishes-you-can-try/#article",
+            "isPartOf": {
+              "@id": "https://crownindianwindang.com.au/are-you-craving-vibrant-and-flavourful-food-here-are-some-indian-dishes-you-can-try/"
+            },
+            "author": {
+              "name": "admin",
+              "@id": "https://crownindianwindang.com.au/#/schema/person/58afb82a2d5e4fcf8664652c3e50338d"
+            },
+            "headline": "Are You Craving Vibrant and Flavourful Food ? Here Are Some Indian Dishes You Can Try",
+            "datePublished": "2026-04-06T09:56:04+00:00",
+            "dateModified": "2026-05-11T07:30:43+00:00",
+            "mainEntityOfPage": {
+              "@id": "https://crownindianwindang.com.au/are-you-craving-vibrant-and-flavourful-food-here-are-some-indian-dishes-you-can-try/"
+            },
+            "wordCount": 653,
+            "commentCount": 0,
+            "publisher": {
+              "@id": "https://crownindianwindang.com.au/#organization"
+            },
+            "image": {
+              "@id": "https://crownindianwindang.com.au/are-you-craving-vibrant-and-flavourful-food-here-are-some-indian-dishes-you-can-try/#primaryimage"
+            },
+            "thumbnailUrl": "https://crownindianwindang.com.au/wp-content/uploads/2026/04/4-1.png",
+            "articleSection": [
+              "Indian Food",
+              "Indian Restaurant"
+            ],
+            "inLanguage": "en-US",
+            "potentialAction": [
+              {
+                "@type": "CommentAction",
+                "name": "Comment",
+                "target": [
+                  "https://crownindianwindang.com.au/are-you-craving-vibrant-and-flavourful-food-here-are-some-indian-dishes-you-can-try/#respond"
+                ]
+              }
+            ]
+          },
+          {
+            "@type": "WebPage",
+            "@id": "https://crownindianwindang.com.au/are-you-craving-vibrant-and-flavourful-food-here-are-some-indian-dishes-you-can-try/",
+            "url": "https://crownindianwindang.com.au/are-you-craving-vibrant-and-flavourful-food-here-are-some-indian-dishes-you-can-try/",
+            "name": "Craving Bold Flavours? Must-Try Indian Dishes for Every Food Lover - Crown Indian Cuisine Windang",
+            "isPartOf": {
+              "@id": "https://crownindianwindang.com.au/#website"
+            },
+            "primaryImageOfPage": {
+              "@id": "https://crownindianwindang.com.au/are-you-craving-vibrant-and-flavourful-food-here-are-some-indian-dishes-you-can-try/#primaryimage"
+            },
+            "image": {
+              "@id": "https://crownindianwindang.com.au/are-you-craving-vibrant-and-flavourful-food-here-are-some-indian-dishes-you-can-try/#primaryimage"
+            },
+            "thumbnailUrl": "https://crownindianwindang.com.au/wp-content/uploads/2026/04/4-1.png",
+            "datePublished": "2026-04-06T09:56:04+00:00",
+            "dateModified": "2026-05-11T07:30:43+00:00",
+            "description": "Looking for vibrant and flavourful food? Discover some of the best Indian dishes packed with spices, aroma, and rich taste you must try.",
+            "breadcrumb": {
+              "@id": "https://crownindianwindang.com.au/are-you-craving-vibrant-and-flavourful-food-here-are-some-indian-dishes-you-can-try/#breadcrumb"
+            },
+            "inLanguage": "en-US",
+            "potentialAction": [
+              {
+                "@type": "ReadAction",
+                "target": [
+                  "https://crownindianwindang.com.au/are-you-craving-vibrant-and-flavourful-food-here-are-some-indian-dishes-you-can-try/"
+                ]
+              }
+            ]
+          },
+          {
+            "@type": "ImageObject",
+            "inLanguage": "en-US",
+            "@id": "https://crownindianwindang.com.au/are-you-craving-vibrant-and-flavourful-food-here-are-some-indian-dishes-you-can-try/#primaryimage",
+            "url": "https://crownindianwindang.com.au/wp-content/uploads/2026/04/4-1.png",
+            "contentUrl": "https://crownindianwindang.com.au/wp-content/uploads/2026/04/4-1.png",
+            "width": 1280,
+            "height": 720,
+            "caption": "Experience vibrant, flavorful Indian food with a variety of traditional dishes at Crown Indian Windang."
+          },
+          {
+            "@type": "BreadcrumbList",
+            "@id": "https://crownindianwindang.com.au/are-you-craving-vibrant-and-flavourful-food-here-are-some-indian-dishes-you-can-try/#breadcrumb",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://crownindianwindang.com.au/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Are You Craving Vibrant and Flavourful Food ? Here Are Some Indian Dishes You Can Try"
+              }
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://crownindianwindang.com.au/#website",
+            "url": "https://crownindianwindang.com.au/",
+            "name": "Crown Indian Cuisine Windang",
+            "description": "",
+            "publisher": {
+              "@id": "https://crownindianwindang.com.au/#organization"
+            },
+            "potentialAction": [
+              {
+                "@type": "SearchAction",
+                "target": {
+                  "@type": "EntryPoint",
+                  "urlTemplate": "https://crownindianwindang.com.au/?s={search_term_string}"
+                },
+                "query-input": {
+                  "@type": "PropertyValueSpecification",
+                  "valueRequired": true,
+                  "valueName": "search_term_string"
+                }
+              }
+            ],
+            "inLanguage": "en-US"
+          },
+          {
+            "@type": "Organization",
+            "@id": "https://crownindianwindang.com.au/#organization",
+            "name": "Crown Indian Cuisine Windang",
+            "url": "https://crownindianwindang.com.au/",
+            "logo": {
+              "@type": "ImageObject",
+              "inLanguage": "en-US",
+              "@id": "https://crownindianwindang.com.au/#/schema/logo/image/",
+              "url": "https://crownindianwindang.com.au/wp-content/uploads/2025/09/whislod.png",
+              "contentUrl": "https://crownindianwindang.com.au/wp-content/uploads/2025/09/whislod.png",
+              "width": 280,
+              "height": 160,
+              "caption": "Crown Indian Cuisine Windang"
+            },
+            "image": {
+              "@id": "https://crownindianwindang.com.au/#/schema/logo/image/"
+            },
+            "sameAs": [
+              "https://www.facebook.com/crownindianwindang",
+              "https://www.instagram.com/crownindianwindang/",
+              "https://www.youtube.com/@CrownIndianWindang"
+            ]
+          },
+          {
+            "@type": "Person",
+            "@id": "https://crownindianwindang.com.au/#/schema/person/58afb82a2d5e4fcf8664652c3e50338d",
+            "name": "admin",
+            "image": {
+              "@type": "ImageObject",
+              "inLanguage": "en-US",
+              "@id": "https://crownindianwindang.com.au/wp-content/litespeed/avatar/36d01b5a7e6c9204a34bcf2fa1a4d3e2.jpg?ver=1797706579",
+              "url": "https://crownindianwindang.com.au/wp-content/litespeed/avatar/36d01b5a7e6c9204a34bcf2fa1a4d3e2.jpg?ver=1797706579",
+              "contentUrl": "https://crownindianwindang.com.au/wp-content/litespeed/avatar/36d01b5a7e6c9204a34bcf2fa1a4d3e2.jpg?ver=1797706579",
+              "caption": "admin"
+            },
+            "sameAs": [
+              "https://mittalforgings.in/crown02"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "yoastHeadJson": {
+    "title": "Craving Bold Flavours? Must-Try Indian Dishes for Every Food Lover - Crown Indian Cuisine Windang",
+    "description": "Looking for vibrant and flavourful food? Discover some of the best Indian dishes packed with spices, aroma, and rich taste you must try.",
+    "robots": {
+      "index": "index",
+      "follow": "follow",
+      "max-snippet": "max-snippet:-1",
+      "max-image-preview": "max-image-preview:large",
+      "max-video-preview": "max-video-preview:-1"
+    },
+    "canonical": "https://crownindianwindang.com.au/are-you-craving-vibrant-and-flavourful-food-here-are-some-indian-dishes-you-can-try/",
+    "og_locale": "en_US",
+    "og_type": "article",
+    "og_title": "Craving Bold Flavours? Must-Try Indian Dishes for Every Food Lover - Crown Indian Cuisine Windang",
+    "og_description": "Looking for vibrant and flavourful food? Discover some of the best Indian dishes packed with spices, aroma, and rich taste you must try.",
+    "og_url": "https://crownindianwindang.com.au/are-you-craving-vibrant-and-flavourful-food-here-are-some-indian-dishes-you-can-try/",
+    "og_site_name": "Crown Indian Cuisine Windang",
+    "article_publisher": "https://www.facebook.com/crownindianwindang",
+    "article_published_time": "2026-04-06T09:56:04+00:00",
+    "article_modified_time": "2026-05-11T07:30:43+00:00",
+    "og_image": [
+      {
+        "width": 1280,
+        "height": 720,
+        "url": "https://crownindianwindang.com.au/wp-content/uploads/2026/04/4-1.png",
+        "type": "image/png"
+      }
+    ],
+    "author": "admin",
+    "twitter_card": "summary_large_image",
+    "twitter_misc": {
+      "Written by": "admin",
+      "Est. reading time": "3 minutes"
+    },
+    "schema": {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Article",
+          "@id": "https://crownindianwindang.com.au/are-you-craving-vibrant-and-flavourful-food-here-are-some-indian-dishes-you-can-try/#article",
+          "isPartOf": {
+            "@id": "https://crownindianwindang.com.au/are-you-craving-vibrant-and-flavourful-food-here-are-some-indian-dishes-you-can-try/"
+          },
+          "author": {
+            "name": "admin",
+            "@id": "https://crownindianwindang.com.au/#/schema/person/58afb82a2d5e4fcf8664652c3e50338d"
+          },
+          "headline": "Are You Craving Vibrant and Flavourful Food ? Here Are Some Indian Dishes You Can Try",
+          "datePublished": "2026-04-06T09:56:04+00:00",
+          "dateModified": "2026-05-11T07:30:43+00:00",
+          "mainEntityOfPage": {
+            "@id": "https://crownindianwindang.com.au/are-you-craving-vibrant-and-flavourful-food-here-are-some-indian-dishes-you-can-try/"
+          },
+          "wordCount": 653,
+          "commentCount": 0,
+          "publisher": {
+            "@id": "https://crownindianwindang.com.au/#organization"
+          },
+          "image": {
+            "@id": "https://crownindianwindang.com.au/are-you-craving-vibrant-and-flavourful-food-here-are-some-indian-dishes-you-can-try/#primaryimage"
+          },
+          "thumbnailUrl": "https://crownindianwindang.com.au/wp-content/uploads/2026/04/4-1.png",
+          "articleSection": [
+            "Indian Food",
+            "Indian Restaurant"
+          ],
+          "inLanguage": "en-US",
+          "potentialAction": [
+            {
+              "@type": "CommentAction",
+              "name": "Comment",
+              "target": [
+                "https://crownindianwindang.com.au/are-you-craving-vibrant-and-flavourful-food-here-are-some-indian-dishes-you-can-try/#respond"
+              ]
+            }
+          ]
+        },
+        {
+          "@type": "WebPage",
+          "@id": "https://crownindianwindang.com.au/are-you-craving-vibrant-and-flavourful-food-here-are-some-indian-dishes-you-can-try/",
+          "url": "https://crownindianwindang.com.au/are-you-craving-vibrant-and-flavourful-food-here-are-some-indian-dishes-you-can-try/",
+          "name": "Craving Bold Flavours? Must-Try Indian Dishes for Every Food Lover - Crown Indian Cuisine Windang",
+          "isPartOf": {
+            "@id": "https://crownindianwindang.com.au/#website"
+          },
+          "primaryImageOfPage": {
+            "@id": "https://crownindianwindang.com.au/are-you-craving-vibrant-and-flavourful-food-here-are-some-indian-dishes-you-can-try/#primaryimage"
+          },
+          "image": {
+            "@id": "https://crownindianwindang.com.au/are-you-craving-vibrant-and-flavourful-food-here-are-some-indian-dishes-you-can-try/#primaryimage"
+          },
+          "thumbnailUrl": "https://crownindianwindang.com.au/wp-content/uploads/2026/04/4-1.png",
+          "datePublished": "2026-04-06T09:56:04+00:00",
+          "dateModified": "2026-05-11T07:30:43+00:00",
+          "description": "Looking for vibrant and flavourful food? Discover some of the best Indian dishes packed with spices, aroma, and rich taste you must try.",
+          "breadcrumb": {
+            "@id": "https://crownindianwindang.com.au/are-you-craving-vibrant-and-flavourful-food-here-are-some-indian-dishes-you-can-try/#breadcrumb"
+          },
+          "inLanguage": "en-US",
+          "potentialAction": [
+            {
+              "@type": "ReadAction",
+              "target": [
+                "https://crownindianwindang.com.au/are-you-craving-vibrant-and-flavourful-food-here-are-some-indian-dishes-you-can-try/"
+              ]
+            }
+          ]
+        },
+        {
+          "@type": "ImageObject",
+          "inLanguage": "en-US",
+          "@id": "https://crownindianwindang.com.au/are-you-craving-vibrant-and-flavourful-food-here-are-some-indian-dishes-you-can-try/#primaryimage",
+          "url": "https://crownindianwindang.com.au/wp-content/uploads/2026/04/4-1.png",
+          "contentUrl": "https://crownindianwindang.com.au/wp-content/uploads/2026/04/4-1.png",
+          "width": 1280,
+          "height": 720,
+          "caption": "Experience vibrant, flavorful Indian food with a variety of traditional dishes at Crown Indian Windang."
+        },
+        {
+          "@type": "BreadcrumbList",
+          "@id": "https://crownindianwindang.com.au/are-you-craving-vibrant-and-flavourful-food-here-are-some-indian-dishes-you-can-try/#breadcrumb",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://crownindianwindang.com.au/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Are You Craving Vibrant and Flavourful Food ? Here Are Some Indian Dishes You Can Try"
+            }
+          ]
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://crownindianwindang.com.au/#website",
+          "url": "https://crownindianwindang.com.au/",
+          "name": "Crown Indian Cuisine Windang",
+          "description": "",
+          "publisher": {
+            "@id": "https://crownindianwindang.com.au/#organization"
+          },
+          "potentialAction": [
+            {
+              "@type": "SearchAction",
+              "target": {
+                "@type": "EntryPoint",
+                "urlTemplate": "https://crownindianwindang.com.au/?s={search_term_string}"
+              },
+              "query-input": {
+                "@type": "PropertyValueSpecification",
+                "valueRequired": true,
+                "valueName": "search_term_string"
+              }
+            }
+          ],
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "Organization",
+          "@id": "https://crownindianwindang.com.au/#organization",
+          "name": "Crown Indian Cuisine Windang",
+          "url": "https://crownindianwindang.com.au/",
+          "logo": {
+            "@type": "ImageObject",
+            "inLanguage": "en-US",
+            "@id": "https://crownindianwindang.com.au/#/schema/logo/image/",
+            "url": "https://crownindianwindang.com.au/wp-content/uploads/2025/09/whislod.png",
+            "contentUrl": "https://crownindianwindang.com.au/wp-content/uploads/2025/09/whislod.png",
+            "width": 280,
+            "height": 160,
+            "caption": "Crown Indian Cuisine Windang"
+          },
+          "image": {
+            "@id": "https://crownindianwindang.com.au/#/schema/logo/image/"
+          },
+          "sameAs": [
+            "https://www.facebook.com/crownindianwindang",
+            "https://www.instagram.com/crownindianwindang/",
+            "https://www.youtube.com/@CrownIndianWindang"
+          ]
+        },
+        {
+          "@type": "Person",
+          "@id": "https://crownindianwindang.com.au/#/schema/person/58afb82a2d5e4fcf8664652c3e50338d",
+          "name": "admin",
+          "image": {
+            "@type": "ImageObject",
+            "inLanguage": "en-US",
+            "@id": "https://crownindianwindang.com.au/wp-content/litespeed/avatar/36d01b5a7e6c9204a34bcf2fa1a4d3e2.jpg?ver=1797706579",
+            "url": "https://crownindianwindang.com.au/wp-content/litespeed/avatar/36d01b5a7e6c9204a34bcf2fa1a4d3e2.jpg?ver=1797706579",
+            "contentUrl": "https://crownindianwindang.com.au/wp-content/litespeed/avatar/36d01b5a7e6c9204a34bcf2fa1a4d3e2.jpg?ver=1797706579",
+            "caption": "admin"
+          },
+          "sameAs": [
+            "https://mittalforgings.in/crown02"
+          ]
+        }
+      ]
+    }
+  },
+  "headings": [
+    {
+      "level": "h2",
+      "text": "Contact Us"
+    },
+    {
+      "level": "h1",
+      "text": "Are You Craving Vibrant and Flavourful Food ? Here Are Some Indian Dishes You Can Try"
+    }
+  ],
+  "content": {
+    "wpRenderedHtml": "\n<p class=\"wp-block-paragraph\">Enjoy a variety of Indian dishes such as butter chicken, paneer tikka masala, biryani and chole bhature. Each dish has its own taste that ranges from savoury, sweet, tangy and spicy. You can enjoy these dishes with some aromatic rice like basmati rice or different flatbreads of your choice, such as Roti, Naan, Paratha and Puri. These dishes are not only delicious, but they are also nutritious. If you are planning on exploring different dishes, then this blog will help you know the most famous dishes in India that you can try at an Indian restaurant.&nbsp;</p>\n\n\n\n<p class=\"wp-block-paragraph\"><strong>Dal makhani&nbsp;</strong></p>\n\n\n\n<p class=\"wp-block-paragraph\">This is a Punjabi dish that is creamy and buttery. This is a lentil creamy or buttery dish that originates from the Punjab. The dish has a combination of different ingredients, such as whole black lentils and kidney beans. The beans are slowly cooked and mixed with a rich, creamy, or buttery gravy, which is mildly spicy with a smoky undertone from the slow cooking. It can be enjoyed with rice or any flatbread.&nbsp;</p>\n\n\n\n<p class=\"wp-block-paragraph\"><strong>Butter chicken&nbsp;</strong></p>\n\n\n\n<p class=\"wp-block-paragraph\">This is one of the most cherished dishes. Butter chicken is a tender, well-marinated and charred chicken. It incorporates ingredients like fresh cream yoghurt, spices and tomato paste. The chicken is firstly well marinated and then cooked in a tandoor oven, which gives it a smoky taste and tenderness. Then, from there, it is added to the creamy gravy. This dish can be savoured with some rice or flatbreads for lunch or dinner.&nbsp;</p>\n\n\n\n<p class=\"wp-block-paragraph\"><strong>Paneer tikka masala&nbsp;</strong></p>\n\n\n\n<p class=\"wp-block-paragraph\">Indians are the best when it comes to creating vegetarian dishes. Paneer is a type of cheese that is usually incorporated in Indian veg dishes. In this particular dish, paneer is marinated and grilled, then later on added to a creamy gravy. It is mildly spicy. You would love this dish just in the same way you would love butter chicken.</p>\n\n\n\n<p class=\"wp-block-paragraph\"><strong>Chole bhature&nbsp;</strong></p>\n\n\n\n<p class=\"wp-block-paragraph\">This dish is loved by the Punjabi people. It is a savoury dish that has different ingredients like tomatoes, chickpeas, garlic, ginger and a blend of spices. The dish is loved because of its spicy and tangy flavour. It is served with a fluffy puffed bread, which is deep-fried. This dish is served hot and with some salad on the side.&nbsp;</p>\n\n\n\n<p class=\"wp-block-paragraph\"><strong>Biryani&nbsp;</strong></p>\n\n\n\n<p class=\"wp-block-paragraph\">This is one of the most famous dishes. Biryani has a delightful combination of aromatic spices such as cloves, cardamom, cumin seeds and bay leaves. The meat is well marinated and cooked together with the rice and the spices in one pot. Its region has their own type of biryani, whether it is veg or non-veg. It can range from mild spicy to hot spicy.&nbsp;</p>\n\n\n\n<p class=\"wp-block-paragraph\"><strong>Conclusion&nbsp;</strong></p>\n\n\n\n<p class=\"wp-block-paragraph\">These are just a few of the most famous dishes from India that you can explore with your loved ones. These are scrumptious and finger-licking good. Take time to check out Crown Indian Cuisine, pioneered by<strong> Sandeep</strong>. Our restaurant offers a variety of Indian dishes that you can enjoy, from the appetisers to the desserts. We prioritise bringing the authenticity of Indian culture and taste from the original and fresh ingredients. Get in touch with us, and you will get to experience a unique taste of Indian food.&nbsp;</p>\n\n\n\n<p class=\"wp-block-paragraph\"><strong>FAQ’s&nbsp;</strong></p>\n\n\n\n<ol class=\"wp-block-list\">\n<li><strong>How is Chole bhature prepared?</strong></li>\n</ol>\n\n\n\n<p class=\"wp-block-paragraph\">Chole bhature is a famous Punjabi dish that incorporates chickpeas and a special type of fried bread. The chick peas are slowly cooked with some spices, whilst the bread or bhatura is made of refined flour, semolina and yoghurt, rested first before deep frying it to give it a puffy shape.&nbsp;</p>\n\n\n\n<ol start=\"2\" class=\"wp-block-list\">\n<li><strong>What are the most famous Indian desserts?</strong></li>\n</ol>\n\n\n\n<p class=\"wp-block-paragraph\">There are a variety of Indian desserts that are usually made with milk, ghee, nuts and sugar. Examples of these desserts would be Jalebi, Gulab Jamun, Ladoo, Kulfi, and Rasmali.</p>\n",
+    "liveMainHtml": "<div class=\"elementor-element elementor-element-2b4230e e-flex e-con-boxed e-con e-parent\" data-id=\"2b4230e\" data-element_type=\"container\" data-settings=\"{&quot;background_background&quot;:&quot;classic&quot;}\"><div class=\"e-con-inner\"></div></div><div class=\"elementor-element elementor-element-4c99c263 e-flex e-con-boxed e-con e-parent\" data-id=\"4c99c263\" data-element_type=\"container\"><div class=\"e-con-inner\"><div class=\"elementor-element elementor-element-33cb3df e-con-full e-flex e-con e-child\" data-id=\"33cb3df\" data-element_type=\"container\"><div class=\"elementor-element elementor-element-f9fb667 e-con-full e-flex e-con e-child\" data-id=\"f9fb667\" data-element_type=\"container\"><div class=\"elementor-element elementor-element-2cbc1b4d e-con-full e-flex e-con e-child\" data-id=\"2cbc1b4d\" data-element_type=\"container\" data-settings=\"{&quot;background_background&quot;:&quot;classic&quot;}\"><div class=\"elementor-element elementor-element-4da18246 elementor-widget elementor-widget-heading\" data-id=\"4da18246\" data-element_type=\"widget\" data-widget_type=\"heading.default\"><h2 class=\"elementor-heading-title elementor-size-default\">Contact Us</h2></div><div class=\"elementor-element elementor-element-7a55fac7 elementor-widget elementor-widget-shortcode\" data-id=\"7a55fac7\" data-element_type=\"widget\" data-widget_type=\"shortcode.default\"><div class=\"elementor-shortcode\"><div class=\"wpcf7 no-js\" id=\"wpcf7-f388-p1627-o1\" lang=\"en-US\" dir=\"ltr\" data-wpcf7-id=\"388\"><div class=\"screen-reader-response\"><p role=\"status\" aria-live=\"polite\" aria-atomic=\"true\"></p><ul></ul></div><form action=\"/are-you-craving-vibrant-and-flavourful-food-here-are-some-indian-dishes-you-can-try/#wpcf7-f388-p1627-o1\" method=\"post\" class=\"wpcf7-form init\" aria-label=\"Contact form\" novalidate=\"novalidate\" data-status=\"init\"><fieldset class=\"hidden-fields-container\"><input type=\"hidden\" name=\"_wpcf7\" value=\"388\"><input type=\"hidden\" name=\"_wpcf7_version\" value=\"6.1.5\"><input type=\"hidden\" name=\"_wpcf7_locale\" value=\"en_US\"><input type=\"hidden\" name=\"_wpcf7_unit_tag\" value=\"wpcf7-f388-p1627-o1\"><input type=\"hidden\" name=\"_wpcf7_container_post\" value=\"1627\"><input type=\"hidden\" name=\"_wpcf7_posted_data_hash\" value=\"\"><input type=\"hidden\" name=\"_wpcf7_recaptcha_response\" value=\"\"></fieldset><div class=\"bsm-1\"><div class=\"bsm-2\"><p><label> <span class=\"wpcf7-form-control-wrap\" data-name=\"text-822\"><input size=\"40\" maxlength=\"400\" class=\"wpcf7-form-control wpcf7-text wpcf7-validates-as-required\" aria-required=\"true\" aria-invalid=\"false\" placeholder=\"Enter your name\" value=\"\" type=\"text\" name=\"text-822\"></span> </label></p></div><div class=\"bsm-2\"><p><label><span class=\"wpcf7-form-control-wrap\" data-name=\"email-115\"><input size=\"40\" maxlength=\"400\" class=\"wpcf7-form-control wpcf7-email wpcf7-validates-as-required wpcf7-text wpcf7-validates-as-email\" aria-required=\"true\" aria-invalid=\"false\" placeholder=\"Enter your email\" value=\"\" type=\"email\" name=\"email-115\"></span></label></p></div></div><div class=\"bsm-3\"><p><label> <span class=\"wpcf7-form-control-wrap\" data-name=\"tel-318\"><input size=\"40\" maxlength=\"400\" class=\"wpcf7-form-control wpcf7-tel wpcf7-validates-as-required wpcf7-text wpcf7-validates-as-tel\" aria-required=\"true\" aria-invalid=\"false\" placeholder=\"Enter your phone number\" value=\"\" type=\"tel\" name=\"tel-318\"></span> </label></p></div><div class=\"bsm-3\"><p><label><span class=\"wpcf7-form-control-wrap\" data-name=\"textarea-157\"><textarea cols=\"40\" rows=\"10\" maxlength=\"2000\" class=\"wpcf7-form-control wpcf7-textarea wpcf7-validates-as-required\" aria-required=\"true\" aria-invalid=\"false\" placeholder=\"Type you message here...\" name=\"textarea-157\"></textarea></span></label></p></div><p><input class=\"wpcf7-form-control wpcf7-submit has-spinner\" type=\"submit\" value=\"Submit\"></p><input type=\"hidden\" class=\"wpcf7-pum\" value=\"{&quot;closepopup&quot;:false,&quot;closedelay&quot;:0,&quot;openpopup&quot;:false,&quot;openpopup_id&quot;:0}\"><div class=\"wpcf7-response-output\" aria-hidden=\"true\"></div></form></div></div></div></div></div><div class=\"elementor-element elementor-element-4e200391 e-con-full e-flex e-con e-child\" data-id=\"4e200391\" data-element_type=\"container\"><div class=\"elementor-element elementor-element-b89ebdf elementor-widget elementor-widget-theme-post-featured-image elementor-widget-image\" data-id=\"b89ebdf\" data-element_type=\"widget\" data-widget_type=\"theme-post-featured-image.default\">\n<img src=\"https://crownindianwindang.com.au/wp-content/uploads/2026/04/4-1.png\" loading=\"lazy\" alt=\"Delicious Indian dishes including curries, biryanis, and vegetarian options at Crown Indian Windang.\" class=\"attachment-full size-full wp-image-1673\" height=\"720\" data-sizes=\"(max-width: 1280px) 100vw, 1280px\" width=\"1280\" srcset=\"https://crownindianwindang.com.au/wp-content/uploads/2026/04/4-1.png, https://crownindianwindang.com.au/wp-content/uploads/2026/04/4-1-300x169.png, https://crownindianwindang.com.au/wp-content/uploads/2026/04/4-1-1024x576.png, https://crownindianwindang.com.au/wp-content/uploads/2026/04/4-1-768x432.png\"></div><div class=\"elementor-element elementor-element-14c91e3 elementor-widget elementor-widget-theme-post-title elementor-page-title elementor-widget-heading\" data-id=\"14c91e3\" data-element_type=\"widget\" data-widget_type=\"theme-post-title.default\"><h1 class=\"elementor-heading-title elementor-size-default\">Are You Craving Vibrant and Flavourful Food ? Here Are Some Indian Dishes You Can Try</h1></div><div class=\"elementor-element elementor-element-f0f5293 elementor-widget elementor-widget-theme-post-content\" data-id=\"f0f5293\" data-element_type=\"widget\" data-widget_type=\"theme-post-content.default\"><div class=\"post-views content-post post-1627 entry-meta pvc-container pvc-views load-static\" data-pvc-metric=\"views\" data-pvc-type=\"post\" data-pvc-id=\"1627\" data-pvc-period=\"total\" data-pvc-server-formatted=\"true\"><span class=\"pvc-icon\" aria-hidden=\"true\"></span> <span class=\"post-views-label pvc-label\">Views:</span> <span class=\"post-views-count pvc-count\">40</span></div><p class=\"wp-block-paragraph\">Enjoy a variety of Indian dishes such as butter chicken, paneer tikka masala, biryani and chole bhature. Each dish has its own taste that ranges from savoury, sweet, tangy and spicy. You can enjoy these dishes with some aromatic rice like basmati rice or different flatbreads of your choice, such as Roti, Naan, Paratha and Puri. These dishes are not only delicious, but they are also nutritious. If you are planning on exploring different dishes, then this blog will help you know the most famous dishes in India that you can try at an Indian restaurant.&nbsp;</p><p class=\"wp-block-paragraph\"><strong>Dal makhani&nbsp;</strong></p><p class=\"wp-block-paragraph\">This is a Punjabi dish that is creamy and buttery. This is a lentil creamy or buttery dish that originates from the Punjab. The dish has a combination of different ingredients, such as whole black lentils and kidney beans. The beans are slowly cooked and mixed with a rich, creamy, or buttery gravy, which is mildly spicy with a smoky undertone from the slow cooking. It can be enjoyed with rice or any flatbread.&nbsp;</p><p class=\"wp-block-paragraph\"><strong>Butter chicken&nbsp;</strong></p><p class=\"wp-block-paragraph\">This is one of the most cherished dishes. Butter chicken is a tender, well-marinated and charred chicken. It incorporates ingredients like fresh cream yoghurt, spices and tomato paste. The chicken is firstly well marinated and then cooked in a tandoor oven, which gives it a smoky taste and tenderness. Then, from there, it is added to the creamy gravy. This dish can be savoured with some rice or flatbreads for lunch or dinner.&nbsp;</p><p class=\"wp-block-paragraph\"><strong>Paneer tikka masala&nbsp;</strong></p><p class=\"wp-block-paragraph\">Indians are the best when it comes to creating vegetarian dishes. Paneer is a type of cheese that is usually incorporated in Indian veg dishes. In this particular dish, paneer is marinated and grilled, then later on added to a creamy gravy. It is mildly spicy. You would love this dish just in the same way you would love butter chicken.</p><p class=\"wp-block-paragraph\"><strong>Chole bhature&nbsp;</strong></p><p class=\"wp-block-paragraph\">This dish is loved by the Punjabi people. It is a savoury dish that has different ingredients like tomatoes, chickpeas, garlic, ginger and a blend of spices. The dish is loved because of its spicy and tangy flavour. It is served with a fluffy puffed bread, which is deep-fried. This dish is served hot and with some salad on the side.&nbsp;</p><p class=\"wp-block-paragraph\"><strong>Biryani&nbsp;</strong></p><p class=\"wp-block-paragraph\">This is one of the most famous dishes. Biryani has a delightful combination of aromatic spices such as cloves, cardamom, cumin seeds and bay leaves. The meat is well marinated and cooked together with the rice and the spices in one pot. Its region has their own type of biryani, whether it is veg or non-veg. It can range from mild spicy to hot spicy.&nbsp;</p><p class=\"wp-block-paragraph\"><strong>Conclusion&nbsp;</strong></p><p class=\"wp-block-paragraph\">These are just a few of the most famous dishes from India that you can explore with your loved ones. These are scrumptious and finger-licking good. Take time to check out Crown Indian Cuisine, pioneered by<strong> Sandeep</strong>. Our restaurant offers a variety of Indian dishes that you can enjoy, from the appetisers to the desserts. We prioritise bringing the authenticity of Indian culture and taste from the original and fresh ingredients. Get in touch with us, and you will get to experience a unique taste of Indian food.&nbsp;</p><p class=\"wp-block-paragraph\"><strong>FAQ’s&nbsp;</strong></p><ol class=\"wp-block-list\"><li><strong>How is Chole bhature prepared?</strong></li></ol><p class=\"wp-block-paragraph\">Chole bhature is a famous Punjabi dish that incorporates chickpeas and a special type of fried bread. The chick peas are slowly cooked with some spices, whilst the bread or bhatura is made of refined flour, semolina and yoghurt, rested first before deep frying it to give it a puffy shape.&nbsp;</p><ol start=\"2\" class=\"wp-block-list\"><li><strong>What are the most famous Indian desserts?</strong></li></ol><p class=\"wp-block-paragraph\">There are a variety of Indian desserts that are usually made with milk, ghee, nuts and sugar. Examples of these desserts would be Jalebi, Gulab Jamun, Ladoo, Kulfi, and Rasmali.</p></div></div></div></div></div>",
+    "markdown": "Enjoy a variety of Indian dishes such as butter chicken, paneer tikka masala, biryani and chole bhature. Each dish has its own taste that ranges from savoury, sweet, tangy and spicy. You can enjoy these dishes with some aromatic rice like basmati rice or different flatbreads of your choice, such as Roti, Naan, Paratha and Puri. These dishes are not only delicious, but they are also nutritious. If you are planning on exploring different dishes, then this blog will help you know the most famous dishes in India that you can try at an Indian restaurant. \n\n**Dal makhani** \n\nThis is a Punjabi dish that is creamy and buttery. This is a lentil creamy or buttery dish that originates from the Punjab. The dish has a combination of different ingredients, such as whole black lentils and kidney beans. The beans are slowly cooked and mixed with a rich, creamy, or buttery gravy, which is mildly spicy with a smoky undertone from the slow cooking. It can be enjoyed with rice or any flatbread. \n\n**Butter chicken** \n\nThis is one of the most cherished dishes. Butter chicken is a tender, well-marinated and charred chicken. It incorporates ingredients like fresh cream yoghurt, spices and tomato paste. The chicken is firstly well marinated and then cooked in a tandoor oven, which gives it a smoky taste and tenderness. Then, from there, it is added to the creamy gravy. This dish can be savoured with some rice or flatbreads for lunch or dinner. \n\n**Paneer tikka masala** \n\nIndians are the best when it comes to creating vegetarian dishes. Paneer is a type of cheese that is usually incorporated in Indian veg dishes. In this particular dish, paneer is marinated and grilled, then later on added to a creamy gravy. It is mildly spicy. You would love this dish just in the same way you would love butter chicken.\n\n**Chole bhature** \n\nThis dish is loved by the Punjabi people. It is a savoury dish that has different ingredients like tomatoes, chickpeas, garlic, ginger and a blend of spices. The dish is loved because of its spicy and tangy flavour. It is served with a fluffy puffed bread, which is deep-fried. This dish is served hot and with some salad on the side. \n\n**Biryani** \n\nThis is one of the most famous dishes. Biryani has a delightful combination of aromatic spices such as cloves, cardamom, cumin seeds and bay leaves. The meat is well marinated and cooked together with the rice and the spices in one pot. Its region has their own type of biryani, whether it is veg or non-veg. It can range from mild spicy to hot spicy. \n\n**Conclusion** \n\nThese are just a few of the most famous dishes from India that you can explore with your loved ones. These are scrumptious and finger-licking good. Take time to check out Crown Indian Cuisine, pioneered by **Sandeep**. Our restaurant offers a variety of Indian dishes that you can enjoy, from the appetisers to the desserts. We prioritise bringing the authenticity of Indian culture and taste from the original and fresh ingredients. Get in touch with us, and you will get to experience a unique taste of Indian food. \n\n**FAQ’s** \n\n1.  **How is Chole bhature prepared?**\n\nChole bhature is a famous Punjabi dish that incorporates chickpeas and a special type of fried bread. The chick peas are slowly cooked with some spices, whilst the bread or bhatura is made of refined flour, semolina and yoghurt, rested first before deep frying it to give it a puffy shape. \n\n2.  **What are the most famous Indian desserts?**\n\nThere are a variety of Indian desserts that are usually made with milk, ghee, nuts and sugar. Examples of these desserts would be Jalebi, Gulab Jamun, Ladoo, Kulfi, and Rasmali.",
+    "plainText": "Enjoy a variety of Indian dishes such as butter chicken, paneer tikka masala, biryani and chole bhature. Each dish has its own taste that ranges from savoury, sweet, tangy and spicy. You can enjoy these dishes with some aromatic rice like basmati rice or different flatbreads of your choice, such as Roti, Naan, Paratha and Puri. These dishes are not only delicious, but they are also nutritious. If you are planning on exploring different dishes, then this blog will help you know the most famous dishes in India that you can try at an Indian restaurant. Dal makhani This is a Punjabi dish that is creamy and buttery. This is a lentil creamy or buttery dish that originates from the Punjab. The dish has a combination of different ingredients, such as whole black lentils and kidney beans. The beans are slowly cooked and mixed with a rich, creamy, or buttery gravy, which is mildly spicy with a smoky undertone from the slow cooking. It can be enjoyed with rice or any flatbread. Butter chicken This is one of the most cherished dishes. Butter chicken is a tender, well-marinated and charred chicken. It incorporates ingredients like fresh cream yoghurt, spices and tomato paste. The chicken is firstly well marinated and then cooked in a tandoor oven, which gives it a smoky taste and tenderness. Then, from there, it is added to the creamy gravy. This dish can be savoured with some rice or flatbreads for lunch or dinner. Paneer tikka masala Indians are the best when it comes to creating vegetarian dishes. Paneer is a type of cheese that is usually incorporated in Indian veg dishes. In this particular dish, paneer is marinated and grilled, then later on added to a creamy gravy. It is mildly spicy. You would love this dish just in the same way you would love butter chicken. Chole bhature This dish is loved by the Punjabi people. It is a savoury dish that has different ingredients like tomatoes, chickpeas, garlic, ginger and a blend of spices. The dish is loved because of its spicy and tangy flavour. It is served with a fluffy puffed bread, which is deep-fried. This dish is served hot and with some salad on the side. Biryani This is one of the most famous dishes. Biryani has a delightful combination of aromatic spices such as cloves, cardamom, cumin seeds and bay leaves. The meat is well marinated and cooked together with the rice and the spices in one pot. Its region has their own type of biryani, whether it is veg or non-veg. It can range from mild spicy to hot spicy. Conclusion These are just a few of the most famous dishes from India that you can explore with your loved ones. These are scrumptious and finger-licking good. Take time to check out Crown Indian Cuisine, pioneered by Sandeep. Our restaurant offers a variety of Indian dishes that you can enjoy, from the appetisers to the desserts. We prioritise bringing the authenticity of Indian culture and taste from the original and fresh ingredients. Get in touch with us, and you will get to experience a unique taste of Indian food. FAQ’s How is Chole bhature prepared? Chole bhature is a famous Punjabi dish that incorporates chickpeas and a special type of fried bread. The chick peas are slowly cooked with some spices, whilst the bread or bhatura is made of refined flour, semolina and yoghurt, rested first before deep frying it to give it a puffy shape. What are the most famous Indian desserts? There are a variety of Indian desserts that are usually made with milk, ghee, nuts and sugar. Examples of these desserts would be Jalebi, Gulab Jamun, Ladoo, Kulfi, and Rasmali."
+  },
+  "mediaUsed": [
+    {
+      "url": "https://crownindianwindang.com.au/wp-content/uploads/2025/09/crom.png",
+      "kind": "img-lazy",
+      "alt": "alt=\"logo1\"",
+      "width": "280",
+      "height": "160"
+    },
+    {
+      "url": "https://crownindianwindang.com.au/wp-content/uploads/2026/04/4-1.png",
+      "kind": "img-lazy",
+      "alt": "Delicious Indian dishes including curries, biryanis, and vegetarian options at Crown Indian Windang.",
+      "width": "1280",
+      "height": "720"
+    },
+    {
+      "url": "https://crownindianwindang.com.au/wp-content/uploads/2026/04/4-1-300x169.png",
+      "kind": "srcset",
+      "alt": "Delicious Indian dishes including curries, biryanis, and vegetarian options at Crown Indian Windang."
+    },
+    {
+      "url": "https://crownindianwindang.com.au/wp-content/uploads/2026/04/4-1-1024x576.png",
+      "kind": "srcset",
+      "alt": "Delicious Indian dishes including curries, biryanis, and vegetarian options at Crown Indian Windang."
+    },
+    {
+      "url": "https://crownindianwindang.com.au/wp-content/uploads/2026/04/4-1-768x432.png",
+      "kind": "srcset",
+      "alt": "Delicious Indian dishes including curries, biryanis, and vegetarian options at Crown Indian Windang."
+    },
+    {
+      "url": "https://crownindianwindang.com.au/wp-content/uploads/2025/09/whislod.png",
+      "kind": "img-lazy",
+      "alt": "alt=\"logo2\"",
+      "width": "280",
+      "height": "160"
+    },
+    {
+      "url": "https://crownindianwindang.com.au/wp-content/uploads/2026/10/WhatsApp-Image-2026-10-23-at-4.52.25-PM-2-819x1024.jpeg",
+      "kind": "img-lazy",
+      "alt": "Crown Indian Cuisine Windang closed sign due to rush.",
+      "width": "819",
+      "height": "1024"
+    },
+    {
+      "url": "https://crownindianwindang.com.au/wp-content/uploads/2026/10/WhatsApp-Image-2026-10-23-at-4.52.25-PM-2-240x300.jpeg",
+      "kind": "srcset",
+      "alt": "Crown Indian Cuisine Windang closed sign due to rush."
+    },
+    {
+      "url": "https://crownindianwindang.com.au/wp-content/uploads/2026/10/WhatsApp-Image-2026-10-23-at-4.52.25-PM-2-768x960.jpeg",
+      "kind": "srcset",
+      "alt": "Crown Indian Cuisine Windang closed sign due to rush."
+    },
+    {
+      "url": "https://crownindianwindang.com.au/wp-content/uploads/2026/10/WhatsApp-Image-2026-10-23-at-4.52.25-PM-2-1229x1536.jpeg",
+      "kind": "srcset",
+      "alt": "Crown Indian Cuisine Windang closed sign due to rush."
+    },
+    {
+      "url": "https://crownindianwindang.com.au/wp-content/uploads/2026/10/WhatsApp-Image-2026-10-23-at-4.52.25-PM-2.jpeg",
+      "kind": "srcset",
+      "alt": "Crown Indian Cuisine Windang closed sign due to rush."
+    },
+    {
+      "url": "https://crownindianwindang.com.au/wp-content/uploads/2025/09/favnew.png",
+      "kind": "meta-image"
+    }
+  ]
+}

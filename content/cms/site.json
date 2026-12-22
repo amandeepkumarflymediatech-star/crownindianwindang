@@ -1,0 +1,161 @@
+{
+  "brandName": "Crown Indian Cuisine Windang",
+  "tagline": "Authentic Indian Dining & Takeaway in Windang, Wollongong",
+  "phone": "0242183242",
+  "email": "crownindianwindang@gmail.com",
+  "address": "4/239 Windang Road, Windang NSW 2528",
+  "orderOnlineUrl": "https://crown-indian-windang.square.site/s/order",
+  "googleMapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3128.4753935562176!2d150.8691403!3d-34.5326605!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6b1317404720077f%3A0xeff31e1ab4a6f830!2sCrown%20Indian%20Windang!5e1!3m2!1sen!2sin!4v1796358549514!5m2!1sen!2sin",
+  "logoDark": "/wp-content/uploads/2025/09/crom.png",
+  "logoLight": "/wp-content/uploads/2025/09/whislod.png",
+  "favicon": "/wp-content/uploads/2025/09/favnew.png",
+  "hours": {
+    "dailySummary": "Monday to Sunday: 4:00 PM – 9:00 PM",
+    "lunchHours": "11:30 AM – 3:00 PM (Fri–Sun 12:00 PM – 2:30 PM)",
+    "dinnerHours": "4:00 PM – 9:30 PM",
+    "weekly": [
+      {
+        "day": "Monday",
+        "hours": "4:00 PM – 9:00 PM"
+      },
+      {
+        "day": "Tuesday",
+        "hours": "4:00 PM – 9:00 PM"
+      },
+      {
+        "day": "Wednesday",
+        "hours": "4:00 PM – 9:00 PM"
+      },
+      {
+        "day": "Thursday",
+        "hours": "4:00 PM – 9:00 PM"
+      },
+      {
+        "day": "Friday",
+        "hours": "12:00 PM – 2:30 PM, 4:00 PM – 9:30 PM"
+      },
+      {
+        "day": "Saturday",
+        "hours": "12:00 PM – 2:30 PM, 4:00 PM – 9:30 PM"
+      },
+      {
+        "day": "Sunday",
+        "hours": "12:00 PM – 2:30 PM, 4:00 PM – 9:30 PM"
+      }
+    ]
+  },
+  "socials": {
+    "facebook": "https://www.facebook.com/crownindianwindang",
+    "instagram": "https://www.instagram.com/crownindianwindang/",
+    "twitter": "https://x.com/CrownWindang",
+    "pinterest": "https://in.pinterest.com/crownindian/",
+    "youtube": "https://www.youtube.com/@CrownIndianWindang"
+  },
+  "navigation": [
+    {
+      "id": "home",
+      "label": "Home",
+      "href": "/",
+      "icon": "home",
+      "showInSidebar": true,
+      "showInHeader": true
+    },
+    {
+      "id": "menu",
+      "label": "Our Menu",
+      "href": "/our-menu/",
+      "icon": "utensils",
+      "showInSidebar": true,
+      "showInHeader": true
+    },
+    {
+      "id": "offer",
+      "label": "Offers",
+      "href": "/offer/",
+      "icon": "sparkles",
+      "showInSidebar": true,
+      "showInHeader": true
+    },
+    {
+      "id": "catering",
+      "label": "Catering",
+      "href": "/catering/",
+      "icon": "chef",
+      "showInSidebar": true,
+      "showInHeader": true
+    },
+    {
+      "id": "gallery",
+      "label": "Gallery",
+      "href": "/gallery/",
+      "icon": "images",
+      "showInSidebar": true,
+      "showInHeader": true
+    },
+    {
+      "id": "blog",
+      "label": "Blog",
+      "href": "/blog/",
+      "icon": "book",
+      "showInSidebar": true,
+      "showInHeader": true
+    },
+    {
+      "id": "about",
+      "label": "About Us",
+      "href": "/about-us/",
+      "icon": "info",
+      "showInSidebar": true,
+      "showInHeader": true
+    },
+    {
+      "id": "book",
+      "label": "Book A Table",
+      "href": "/book-a-table/",
+      "icon": "calendar",
+      "showInSidebar": true,
+      "showInHeader": true
+    },
+    {
+      "id": "contact",
+      "label": "Contact Us",
+      "href": "/contact-us/",
+      "icon": "phone",
+      "showInSidebar": true,
+      "showInHeader": true
+    }
+  ],
+  "sidebar": {
+    "promoBadge": "Everyday Value",
+    "promoTitle": "Meal Boxes From $15.99",
+    "promoText": "Fresh curries, basmati rice, and tandoori naan prepared daily in Windang.",
+    "promoCtaLabel": "Explore Offers",
+    "promoCtaHref": "/offer/",
+    "showHoursWidget": true,
+    "showContactWidget": true
+  },
+  "footer": {
+    "aboutText": "Crown Indian Cuisine – Serving authentic Indian food with love in Windang, Wollongong. Join us today and experience the true taste of India, close to home.",
+    "copyright": "Copyright © 2025 Crown Indian Cuisine. All rights reserved."
+  },
+  "crawlers": {
+    "robotsAllow": [
+      "/"
+    ],
+    "robotsDisallow": [
+      "/admin/",
+      "/api/"
+    ],
+    "robotsIncludeSitemap": true,
+    "sitemapIncludeCategories": true,
+    "sitemapIncludeTags": false,
+    "llmsSummary": "Crown Indian Cuisine Windang is an authentic Indian restaurant in Windang, Wollongong, NSW offering dine-in, takeaway, online ordering, and event catering.",
+    "llmsExtraNotes": "Vegetarian (V), Gluten Free (GF), and Nut (N) dietary tags are clearly marked across the menu. Spice levels can be customized."
+  },
+  "turnstile": {
+    "enabled": false,
+    "siteKey": "",
+    "secretKey": "",
+    "theme": "auto"
+  }
+}

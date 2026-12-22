@@ -1,0 +1,533 @@
+{
+  "id": 1710,
+  "slug": "are-you-planning-on-exploring-different-types-of-restaurants-this-is-your-chance-to-try-out-indian-restaurants",
+  "route": "/are-you-planning-on-exploring-different-types-of-restaurants-this-is-your-chance-to-try-out-indian-restaurants/",
+  "url": "https://crownindianwindang.com.au/are-you-planning-on-exploring-different-types-of-restaurants-this-is-your-chance-to-try-out-indian-restaurants/",
+  "date": "2026-06-11T09:35:12",
+  "dateGmt": "2026-06-11T09:35:12",
+  "modified": "2026-12-08T07:54:11",
+  "modifiedGmt": "2026-12-08T07:54:11",
+  "wpTitle": "Are You Planning On Exploring Different Types Of Restaurants? This Is Your Chance To Try Out Indian Restaurants",
+  "excerptHtml": "<p>Indian restaurants are the ideal places to be when planning on exploring exciting dishes. They offer diverse, robust flavours of Indian dishes; their food is uniquely cooked, healthy, and it&#8217;s the best way to learn something about Indian culture. Different countries have their own unique delicacies, and India is one of a kind. You can [&hellip;]</p>\n",
+  "excerptText": "Indian restaurants are the ideal places to be when planning on exploring exciting dishes. They offer diverse, robust flavours of Indian dishes; their food is uniquely cooked, healthy, and it’s the best way to learn something about Indian culture. Different countries have their own unique delicacies, and India is one of a kind. You can […]",
+  "author": {
+    "id": 1,
+    "name": "admin",
+    "slug": "admin_79tmk8fe"
+  },
+  "categories": [
+    {
+      "id": 9,
+      "name": "Indian Food",
+      "slug": "indian-food"
+    }
+  ],
+  "tags": [],
+  "featuredImage": {
+    "id": 1524,
+    "url": "https://crownindianwindang.com.au/wp-content/uploads/2025/12/Why-are-Butter-Chicken-and-Kadhai-Chicken-the-Top-Orders-Read-to-Explore-the-Amazing-Flavours-of-Both-Dishes.png",
+    "alt": "This image describe Why are butter chicken and kadhai chicken are the top orders.",
+    "width": 1280,
+    "height": 720
+  },
+  "seo": {
+    "title": "Why Indian Restaurants Should Be on Every Food Lover’s Must-Try List - Crown Indian Cuisine Windang",
+    "canonical": "https://crownindianwindang.com.au/are-you-planning-on-exploring-different-types-of-restaurants-this-is-your-chance-to-try-out-indian-restaurants/",
+    "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+    "description": "Looking to explore new dining experiences? Discover what makes Indian restaurants unique, from diverse regional cuisines and rich spices to unforgettable flavors and authentic culinary traditions.",
+    "meta": {
+      "viewport": "width=device-width, initial-scale=1",
+      "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+      "description": "Looking to explore new dining experiences? Discover what makes Indian restaurants unique, from diverse regional cuisines and rich spices to unforgettable flavors and authentic culinary traditions.",
+      "author": "admin",
+      "generator": "Elementor 3.31.5; features: e_font_icon_svg, additional_custom_breakpoints, e_element_cache; settings: css_print_method-external, google_font-enabled, font_display-swap",
+      "msapplication-TileImage": "https://crownindianwindang.com.au/wp-content/uploads/2025/09/favnew.png"
+    },
+    "openGraph": {
+      "og:locale": "en_US",
+      "og:type": "article",
+      "og:title": "Why Indian Restaurants Should Be on Every Food Lover’s Must-Try List - Crown Indian Cuisine Windang",
+      "og:description": "Looking to explore new dining experiences? Discover what makes Indian restaurants unique, from diverse regional cuisines and rich spices to unforgettable flavors and authentic culinary traditions.",
+      "og:url": "https://crownindianwindang.com.au/are-you-planning-on-exploring-different-types-of-restaurants-this-is-your-chance-to-try-out-indian-restaurants/",
+      "og:site_name": "Crown Indian Cuisine Windang",
+      "article:publisher": "https://www.facebook.com/crownindianwindang",
+      "article:published_time": "2026-06-11T09:35:12+00:00",
+      "article:modified_time": "2026-12-08T07:54:11+00:00",
+      "og:image": "https://crownindianwindang.com.au/wp-content/uploads/2025/12/Why-are-Butter-Chicken-and-Kadhai-Chicken-the-Top-Orders-Read-to-Explore-the-Amazing-Flavours-of-Both-Dishes.png",
+      "og:image:width": "1280",
+      "og:image:height": "720",
+      "og:image:type": "image/png"
+    },
+    "twitter": {
+      "twitter:card": "summary_large_image",
+      "twitter:label1": "Written by",
+      "twitter:data1": "admin",
+      "twitter:label2": "Est. reading time",
+      "twitter:data2": "4 minutes"
+    },
+    "links": {
+      "canonical": "https://crownindianwindang.com.au/are-you-planning-on-exploring-different-types-of-restaurants-this-is-your-chance-to-try-out-indian-restaurants/",
+      "icon": [
+        "https://crownindianwindang.com.au/wp-content/uploads/2025/09/favnew.png",
+        "https://crownindianwindang.com.au/wp-content/uploads/2025/09/favnew.png"
+      ],
+      "apple-touch-icon": "https://crownindianwindang.com.au/wp-content/uploads/2025/09/favnew.png"
+    },
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "Article",
+            "@id": "https://crownindianwindang.com.au/are-you-planning-on-exploring-different-types-of-restaurants-this-is-your-chance-to-try-out-indian-restaurants/#article",
+            "isPartOf": {
+              "@id": "https://crownindianwindang.com.au/are-you-planning-on-exploring-different-types-of-restaurants-this-is-your-chance-to-try-out-indian-restaurants/"
+            },
+            "author": {
+              "name": "admin",
+              "@id": "https://crownindianwindang.com.au/#/schema/person/58afb82a2d5e4fcf8664652c3e50338d"
+            },
+            "headline": "Are You Planning On Exploring Different Types Of Restaurants? This Is Your Chance To Try Out Indian Restaurants",
+            "datePublished": "2026-06-11T09:35:12+00:00",
+            "dateModified": "2026-12-08T07:54:11+00:00",
+            "mainEntityOfPage": {
+              "@id": "https://crownindianwindang.com.au/are-you-planning-on-exploring-different-types-of-restaurants-this-is-your-chance-to-try-out-indian-restaurants/"
+            },
+            "wordCount": 709,
+            "commentCount": 0,
+            "publisher": {
+              "@id": "https://crownindianwindang.com.au/#organization"
+            },
+            "image": {
+              "@id": "https://crownindianwindang.com.au/are-you-planning-on-exploring-different-types-of-restaurants-this-is-your-chance-to-try-out-indian-restaurants/#primaryimage"
+            },
+            "thumbnailUrl": "https://crownindianwindang.com.au/wp-content/uploads/2025/12/Why-are-Butter-Chicken-and-Kadhai-Chicken-the-Top-Orders-Read-to-Explore-the-Amazing-Flavours-of-Both-Dishes.png",
+            "articleSection": [
+              "Indian Food"
+            ],
+            "inLanguage": "en-US",
+            "potentialAction": [
+              {
+                "@type": "CommentAction",
+                "name": "Comment",
+                "target": [
+                  "https://crownindianwindang.com.au/are-you-planning-on-exploring-different-types-of-restaurants-this-is-your-chance-to-try-out-indian-restaurants/#respond"
+                ]
+              }
+            ]
+          },
+          {
+            "@type": "WebPage",
+            "@id": "https://crownindianwindang.com.au/are-you-planning-on-exploring-different-types-of-restaurants-this-is-your-chance-to-try-out-indian-restaurants/",
+            "url": "https://crownindianwindang.com.au/are-you-planning-on-exploring-different-types-of-restaurants-this-is-your-chance-to-try-out-indian-restaurants/",
+            "name": "Why Indian Restaurants Should Be on Every Food Lover’s Must-Try List - Crown Indian Cuisine Windang",
+            "isPartOf": {
+              "@id": "https://crownindianwindang.com.au/#website"
+            },
+            "primaryImageOfPage": {
+              "@id": "https://crownindianwindang.com.au/are-you-planning-on-exploring-different-types-of-restaurants-this-is-your-chance-to-try-out-indian-restaurants/#primaryimage"
+            },
+            "image": {
+              "@id": "https://crownindianwindang.com.au/are-you-planning-on-exploring-different-types-of-restaurants-this-is-your-chance-to-try-out-indian-restaurants/#primaryimage"
+            },
+            "thumbnailUrl": "https://crownindianwindang.com.au/wp-content/uploads/2025/12/Why-are-Butter-Chicken-and-Kadhai-Chicken-the-Top-Orders-Read-to-Explore-the-Amazing-Flavours-of-Both-Dishes.png",
+            "datePublished": "2026-06-11T09:35:12+00:00",
+            "dateModified": "2026-12-08T07:54:11+00:00",
+            "description": "Looking to explore new dining experiences? Discover what makes Indian restaurants unique, from diverse regional cuisines and rich spices to unforgettable flavors and authentic culinary traditions.",
+            "breadcrumb": {
+              "@id": "https://crownindianwindang.com.au/are-you-planning-on-exploring-different-types-of-restaurants-this-is-your-chance-to-try-out-indian-restaurants/#breadcrumb"
+            },
+            "inLanguage": "en-US",
+            "potentialAction": [
+              {
+                "@type": "ReadAction",
+                "target": [
+                  "https://crownindianwindang.com.au/are-you-planning-on-exploring-different-types-of-restaurants-this-is-your-chance-to-try-out-indian-restaurants/"
+                ]
+              }
+            ]
+          },
+          {
+            "@type": "ImageObject",
+            "inLanguage": "en-US",
+            "@id": "https://crownindianwindang.com.au/are-you-planning-on-exploring-different-types-of-restaurants-this-is-your-chance-to-try-out-indian-restaurants/#primaryimage",
+            "url": "https://crownindianwindang.com.au/wp-content/uploads/2025/12/Why-are-Butter-Chicken-and-Kadhai-Chicken-the-Top-Orders-Read-to-Explore-the-Amazing-Flavours-of-Both-Dishes.png",
+            "contentUrl": "https://crownindianwindang.com.au/wp-content/uploads/2025/12/Why-are-Butter-Chicken-and-Kadhai-Chicken-the-Top-Orders-Read-to-Explore-the-Amazing-Flavours-of-Both-Dishes.png",
+            "width": 1280,
+            "height": 720,
+            "caption": "Creamy butter chicken and spicy Kadhai chicken, the top Indian cuisine dishes at Crown Indian Cuisine Windang."
+          },
+          {
+            "@type": "BreadcrumbList",
+            "@id": "https://crownindianwindang.com.au/are-you-planning-on-exploring-different-types-of-restaurants-this-is-your-chance-to-try-out-indian-restaurants/#breadcrumb",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://crownindianwindang.com.au/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Are You Planning On Exploring Different Types Of Restaurants? This Is Your Chance To Try Out Indian Restaurants"
+              }
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://crownindianwindang.com.au/#website",
+            "url": "https://crownindianwindang.com.au/",
+            "name": "Crown Indian Cuisine Windang",
+            "description": "",
+            "publisher": {
+              "@id": "https://crownindianwindang.com.au/#organization"
+            },
+            "potentialAction": [
+              {
+                "@type": "SearchAction",
+                "target": {
+                  "@type": "EntryPoint",
+                  "urlTemplate": "https://crownindianwindang.com.au/?s={search_term_string}"
+                },
+                "query-input": {
+                  "@type": "PropertyValueSpecification",
+                  "valueRequired": true,
+                  "valueName": "search_term_string"
+                }
+              }
+            ],
+            "inLanguage": "en-US"
+          },
+          {
+            "@type": "Organization",
+            "@id": "https://crownindianwindang.com.au/#organization",
+            "name": "Crown Indian Cuisine Windang",
+            "url": "https://crownindianwindang.com.au/",
+            "logo": {
+              "@type": "ImageObject",
+              "inLanguage": "en-US",
+              "@id": "https://crownindianwindang.com.au/#/schema/logo/image/",
+              "url": "https://crownindianwindang.com.au/wp-content/uploads/2025/09/whislod.png",
+              "contentUrl": "https://crownindianwindang.com.au/wp-content/uploads/2025/09/whislod.png",
+              "width": 280,
+              "height": 160,
+              "caption": "Crown Indian Cuisine Windang"
+            },
+            "image": {
+              "@id": "https://crownindianwindang.com.au/#/schema/logo/image/"
+            },
+            "sameAs": [
+              "https://www.facebook.com/crownindianwindang",
+              "https://www.instagram.com/crownindianwindang/",
+              "https://www.youtube.com/@CrownIndianWindang"
+            ]
+          },
+          {
+            "@type": "Person",
+            "@id": "https://crownindianwindang.com.au/#/schema/person/58afb82a2d5e4fcf8664652c3e50338d",
+            "name": "admin",
+            "image": {
+              "@type": "ImageObject",
+              "inLanguage": "en-US",
+              "@id": "https://crownindianwindang.com.au/wp-content/litespeed/avatar/36d01b5a7e6c9204a34bcf2fa1a4d3e2.jpg?ver=1797706579",
+              "url": "https://crownindianwindang.com.au/wp-content/litespeed/avatar/36d01b5a7e6c9204a34bcf2fa1a4d3e2.jpg?ver=1797706579",
+              "contentUrl": "https://crownindianwindang.com.au/wp-content/litespeed/avatar/36d01b5a7e6c9204a34bcf2fa1a4d3e2.jpg?ver=1797706579",
+              "caption": "admin"
+            },
+            "sameAs": [
+              "https://mittalforgings.in/crown02"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "yoastHeadJson": {
+    "title": "Why Indian Restaurants Should Be on Every Food Lover’s Must-Try List - Crown Indian Cuisine Windang",
+    "description": "Looking to explore new dining experiences? Discover what makes Indian restaurants unique, from diverse regional cuisines and rich spices to unforgettable flavors and authentic culinary traditions.",
+    "robots": {
+      "index": "index",
+      "follow": "follow",
+      "max-snippet": "max-snippet:-1",
+      "max-image-preview": "max-image-preview:large",
+      "max-video-preview": "max-video-preview:-1"
+    },
+    "canonical": "https://crownindianwindang.com.au/are-you-planning-on-exploring-different-types-of-restaurants-this-is-your-chance-to-try-out-indian-restaurants/",
+    "og_locale": "en_US",
+    "og_type": "article",
+    "og_title": "Why Indian Restaurants Should Be on Every Food Lover’s Must-Try List - Crown Indian Cuisine Windang",
+    "og_description": "Looking to explore new dining experiences? Discover what makes Indian restaurants unique, from diverse regional cuisines and rich spices to unforgettable flavors and authentic culinary traditions.",
+    "og_url": "https://crownindianwindang.com.au/are-you-planning-on-exploring-different-types-of-restaurants-this-is-your-chance-to-try-out-indian-restaurants/",
+    "og_site_name": "Crown Indian Cuisine Windang",
+    "article_publisher": "https://www.facebook.com/crownindianwindang",
+    "article_published_time": "2026-06-11T09:35:12+00:00",
+    "article_modified_time": "2026-12-08T07:54:11+00:00",
+    "og_image": [
+      {
+        "width": 1280,
+        "height": 720,
+        "url": "https://crownindianwindang.com.au/wp-content/uploads/2025/12/Why-are-Butter-Chicken-and-Kadhai-Chicken-the-Top-Orders-Read-to-Explore-the-Amazing-Flavours-of-Both-Dishes.png",
+        "type": "image/png"
+      }
+    ],
+    "author": "admin",
+    "twitter_card": "summary_large_image",
+    "twitter_misc": {
+      "Written by": "admin",
+      "Est. reading time": "4 minutes"
+    },
+    "schema": {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Article",
+          "@id": "https://crownindianwindang.com.au/are-you-planning-on-exploring-different-types-of-restaurants-this-is-your-chance-to-try-out-indian-restaurants/#article",
+          "isPartOf": {
+            "@id": "https://crownindianwindang.com.au/are-you-planning-on-exploring-different-types-of-restaurants-this-is-your-chance-to-try-out-indian-restaurants/"
+          },
+          "author": {
+            "name": "admin",
+            "@id": "https://crownindianwindang.com.au/#/schema/person/58afb82a2d5e4fcf8664652c3e50338d"
+          },
+          "headline": "Are You Planning On Exploring Different Types Of Restaurants? This Is Your Chance To Try Out Indian Restaurants",
+          "datePublished": "2026-06-11T09:35:12+00:00",
+          "dateModified": "2026-12-08T07:54:11+00:00",
+          "mainEntityOfPage": {
+            "@id": "https://crownindianwindang.com.au/are-you-planning-on-exploring-different-types-of-restaurants-this-is-your-chance-to-try-out-indian-restaurants/"
+          },
+          "wordCount": 709,
+          "commentCount": 0,
+          "publisher": {
+            "@id": "https://crownindianwindang.com.au/#organization"
+          },
+          "image": {
+            "@id": "https://crownindianwindang.com.au/are-you-planning-on-exploring-different-types-of-restaurants-this-is-your-chance-to-try-out-indian-restaurants/#primaryimage"
+          },
+          "thumbnailUrl": "https://crownindianwindang.com.au/wp-content/uploads/2025/12/Why-are-Butter-Chicken-and-Kadhai-Chicken-the-Top-Orders-Read-to-Explore-the-Amazing-Flavours-of-Both-Dishes.png",
+          "articleSection": [
+            "Indian Food"
+          ],
+          "inLanguage": "en-US",
+          "potentialAction": [
+            {
+              "@type": "CommentAction",
+              "name": "Comment",
+              "target": [
+                "https://crownindianwindang.com.au/are-you-planning-on-exploring-different-types-of-restaurants-this-is-your-chance-to-try-out-indian-restaurants/#respond"
+              ]
+            }
+          ]
+        },
+        {
+          "@type": "WebPage",
+          "@id": "https://crownindianwindang.com.au/are-you-planning-on-exploring-different-types-of-restaurants-this-is-your-chance-to-try-out-indian-restaurants/",
+          "url": "https://crownindianwindang.com.au/are-you-planning-on-exploring-different-types-of-restaurants-this-is-your-chance-to-try-out-indian-restaurants/",
+          "name": "Why Indian Restaurants Should Be on Every Food Lover’s Must-Try List - Crown Indian Cuisine Windang",
+          "isPartOf": {
+            "@id": "https://crownindianwindang.com.au/#website"
+          },
+          "primaryImageOfPage": {
+            "@id": "https://crownindianwindang.com.au/are-you-planning-on-exploring-different-types-of-restaurants-this-is-your-chance-to-try-out-indian-restaurants/#primaryimage"
+          },
+          "image": {
+            "@id": "https://crownindianwindang.com.au/are-you-planning-on-exploring-different-types-of-restaurants-this-is-your-chance-to-try-out-indian-restaurants/#primaryimage"
+          },
+          "thumbnailUrl": "https://crownindianwindang.com.au/wp-content/uploads/2025/12/Why-are-Butter-Chicken-and-Kadhai-Chicken-the-Top-Orders-Read-to-Explore-the-Amazing-Flavours-of-Both-Dishes.png",
+          "datePublished": "2026-06-11T09:35:12+00:00",
+          "dateModified": "2026-12-08T07:54:11+00:00",
+          "description": "Looking to explore new dining experiences? Discover what makes Indian restaurants unique, from diverse regional cuisines and rich spices to unforgettable flavors and authentic culinary traditions.",
+          "breadcrumb": {
+            "@id": "https://crownindianwindang.com.au/are-you-planning-on-exploring-different-types-of-restaurants-this-is-your-chance-to-try-out-indian-restaurants/#breadcrumb"
+          },
+          "inLanguage": "en-US",
+          "potentialAction": [
+            {
+              "@type": "ReadAction",
+              "target": [
+                "https://crownindianwindang.com.au/are-you-planning-on-exploring-different-types-of-restaurants-this-is-your-chance-to-try-out-indian-restaurants/"
+              ]
+            }
+          ]
+        },
+        {
+          "@type": "ImageObject",
+          "inLanguage": "en-US",
+          "@id": "https://crownindianwindang.com.au/are-you-planning-on-exploring-different-types-of-restaurants-this-is-your-chance-to-try-out-indian-restaurants/#primaryimage",
+          "url": "https://crownindianwindang.com.au/wp-content/uploads/2025/12/Why-are-Butter-Chicken-and-Kadhai-Chicken-the-Top-Orders-Read-to-Explore-the-Amazing-Flavours-of-Both-Dishes.png",
+          "contentUrl": "https://crownindianwindang.com.au/wp-content/uploads/2025/12/Why-are-Butter-Chicken-and-Kadhai-Chicken-the-Top-Orders-Read-to-Explore-the-Amazing-Flavours-of-Both-Dishes.png",
+          "width": 1280,
+          "height": 720,
+          "caption": "Creamy butter chicken and spicy Kadhai chicken, the top Indian cuisine dishes at Crown Indian Cuisine Windang."
+        },
+        {
+          "@type": "BreadcrumbList",
+          "@id": "https://crownindianwindang.com.au/are-you-planning-on-exploring-different-types-of-restaurants-this-is-your-chance-to-try-out-indian-restaurants/#breadcrumb",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://crownindianwindang.com.au/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Are You Planning On Exploring Different Types Of Restaurants? This Is Your Chance To Try Out Indian Restaurants"
+            }
+          ]
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://crownindianwindang.com.au/#website",
+          "url": "https://crownindianwindang.com.au/",
+          "name": "Crown Indian Cuisine Windang",
+          "description": "",
+          "publisher": {
+            "@id": "https://crownindianwindang.com.au/#organization"
+          },
+          "potentialAction": [
+            {
+              "@type": "SearchAction",
+              "target": {
+                "@type": "EntryPoint",
+                "urlTemplate": "https://crownindianwindang.com.au/?s={search_term_string}"
+              },
+              "query-input": {
+                "@type": "PropertyValueSpecification",
+                "valueRequired": true,
+                "valueName": "search_term_string"
+              }
+            }
+          ],
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "Organization",
+          "@id": "https://crownindianwindang.com.au/#organization",
+          "name": "Crown Indian Cuisine Windang",
+          "url": "https://crownindianwindang.com.au/",
+          "logo": {
+            "@type": "ImageObject",
+            "inLanguage": "en-US",
+            "@id": "https://crownindianwindang.com.au/#/schema/logo/image/",
+            "url": "https://crownindianwindang.com.au/wp-content/uploads/2025/09/whislod.png",
+            "contentUrl": "https://crownindianwindang.com.au/wp-content/uploads/2025/09/whislod.png",
+            "width": 280,
+            "height": 160,
+            "caption": "Crown Indian Cuisine Windang"
+          },
+          "image": {
+            "@id": "https://crownindianwindang.com.au/#/schema/logo/image/"
+          },
+          "sameAs": [
+            "https://www.facebook.com/crownindianwindang",
+            "https://www.instagram.com/crownindianwindang/",
+            "https://www.youtube.com/@CrownIndianWindang"
+          ]
+        },
+        {
+          "@type": "Person",
+          "@id": "https://crownindianwindang.com.au/#/schema/person/58afb82a2d5e4fcf8664652c3e50338d",
+          "name": "admin",
+          "image": {
+            "@type": "ImageObject",
+            "inLanguage": "en-US",
+            "@id": "https://crownindianwindang.com.au/wp-content/litespeed/avatar/36d01b5a7e6c9204a34bcf2fa1a4d3e2.jpg?ver=1797706579",
+            "url": "https://crownindianwindang.com.au/wp-content/litespeed/avatar/36d01b5a7e6c9204a34bcf2fa1a4d3e2.jpg?ver=1797706579",
+            "contentUrl": "https://crownindianwindang.com.au/wp-content/litespeed/avatar/36d01b5a7e6c9204a34bcf2fa1a4d3e2.jpg?ver=1797706579",
+            "caption": "admin"
+          },
+          "sameAs": [
+            "https://mittalforgings.in/crown02"
+          ]
+        }
+      ]
+    }
+  },
+  "headings": [
+    {
+      "level": "h2",
+      "text": "Contact Us"
+    },
+    {
+      "level": "h1",
+      "text": "Are You Planning On Exploring Different Types Of Restaurants? This Is Your Chance To Try Out Indian Restaurants"
+    }
+  ],
+  "content": {
+    "wpRenderedHtml": "\n<p class=\"wp-block-paragraph\">Indian restaurants are the ideal places to be when planning on exploring exciting dishes. They offer diverse, robust flavours of Indian dishes; their food is uniquely cooked, healthy, and it&#8217;s the best way to learn something about Indian culture. Different countries have their own unique delicacies, and India is one of a kind. You can get to taste a wide range of flavours, and having this experience at an Indian restaurant elevates everything because you get to see and taste something out of the ordinary. This blog elaborates on why exploring Indian restaurants will be a great experience.&nbsp;</p>\n\n\n\n<p class=\"wp-block-paragraph\"><strong>Diverse and robust flavors&nbsp;</strong></p>\n\n\n\n<p class=\"wp-block-paragraph\">If you enjoy diverse flavours, then be ready to enjoy exciting flavours at <a href=\"https://bluginger.com.au/\" type=\"link\" id=\"https://bluginger.com.au/\">Indian restaurant</a>. Indian food has a range of mouth-watering flavours that range from spicy, sweet, tangy and savoury, along with different textures. This is because Indian food incorporates different spices and herbs that have a rich aroma, which excites your taste buds even before having a bite. </p>\n\n\n\n<p class=\"wp-block-paragraph\"><strong>Immense culinary variety&nbsp;</strong></p>\n\n\n\n<p class=\"wp-block-paragraph\">Indian restaurants are where you can have a taste of a wide variety of dishes. From the appetisers, main courses and desserts, there is so much you can enjoy like paneer tikka, Dahi vada, Seekh kebab, amritsari fish, tandoori chicken pakoras, and so much more. The dishes range in taste, and they indeed excite the taste buds for more. You can also explore different main courses like the biryani rice, butter chicken, paneer dishes, and vegetable curries, which can be enjoyed with rice or different flat breads such as Naan, roti and paratha.&nbsp;</p>\n\n\n\n<p class=\"wp-block-paragraph\"><strong>Unique cooking techniques&nbsp;</strong></p>\n\n\n\n<p class=\"wp-block-paragraph\">The Indian flavours don&#8217;t just come from the food or the spices, but also from the way they are cooked. Most Indian dishes have a unique way of cooking, such as tandoori chicken, butter chicken, Malai chicken, biryani rice and various flat breads. These dishes taste unique and are rich in flavour because of the cooking methods that bring out the delightful aromas. You can try these out in Indian restaurants where they have expert chefs who prepare these unique dishes.&nbsp;</p>\n\n\n\n<p class=\"wp-block-paragraph\"><strong>Healthy and nutritious options&nbsp;</strong></p>\n\n\n\n<p class=\"wp-block-paragraph\">Indian food is not only delicious but also nutritious. The dishes are made from fresh ingredients, and the cooking methods are healthy as well, so people of various age groups can still enjoy delicious, healthy food. Some dishes incorporate herbs that are greatly beneficial for the body.&nbsp;</p>\n\n\n\n<p class=\"wp-block-paragraph\"><strong>Cultural experience&nbsp;</strong></p>\n\n\n\n<p class=\"wp-block-paragraph\">Exploring Indian restaurants can offer an opportunity to get a glimpse of Indian culture. Indian etiquette is welcoming and values community and family. The unique way in which they serve the food, the warm, delicious meals are all intentionally made based on their culture or their religion. As such, you can explore Indian restaurants and learn something about their food, their culture and history.&nbsp;</p>\n\n\n\n<p class=\"wp-block-paragraph\"><strong>Conclusion&nbsp;</strong></p>\n\n\n\n<p class=\"wp-block-paragraph\">You can explore various Indian restaurants with loved ones or colleagues to try out scrumptious dishes or Indian beverages as well. The best Indian restaurants ensure that people get a taste of what Indian food truly tastes like by using original ingredients and authentic spices with their unique way of cooking. Crown Indian Cuisine is one of the top restaurants that offers authentic Indian food. You should be ready to enjoy a comprehensive menu from Mr Sandeep and his team at the restaurant and learn something about Indian culture.&nbsp;</p>\n\n\n\n<p class=\"wp-block-paragraph\"><strong>FAQ&#8217;s</strong></p>\n\n\n\n<p class=\"wp-block-paragraph\"><strong>Can I customize the spice level?</strong></p>\n\n\n\n<p class=\"wp-block-paragraph\">Yes, the waiters will always ask the level of spice you can tolerate so that they can make something customised to your preference.&nbsp;</p>\n\n\n\n<p class=\"wp-block-paragraph\"><strong>What can I order in an Indian restaurant as a beginner?&nbsp;</strong></p>\n\n\n\n<p class=\"wp-block-paragraph\">If you&#8217;re a vegetarian, you can try out the vegetable biryani rice, paneer kebabs, dal makhani or chana masala and enjoy it with some rice or flat breads and if you are non-veg, then you can try out the non-veg biryani rice, the butter chicken or the chicken korma.&nbsp;</p>\n\n\n\n<p class=\"wp-block-paragraph\"><strong>What types of flat breads can I try with butter chicken?&nbsp;</strong></p>\n\n\n\n<p class=\"wp-block-paragraph\">There are different types of breads to enjoy with butter chicken, such as butter naan, Tandoori roti, Kulcha or Lachha paratha.</p>\n",
+    "liveMainHtml": "<div class=\"elementor-element elementor-element-2b4230e e-flex e-con-boxed e-con e-parent\" data-id=\"2b4230e\" data-element_type=\"container\" data-settings=\"{&quot;background_background&quot;:&quot;classic&quot;}\"><div class=\"e-con-inner\"></div></div><div class=\"elementor-element elementor-element-4c99c263 e-flex e-con-boxed e-con e-parent\" data-id=\"4c99c263\" data-element_type=\"container\"><div class=\"e-con-inner\"><div class=\"elementor-element elementor-element-33cb3df e-con-full e-flex e-con e-child\" data-id=\"33cb3df\" data-element_type=\"container\"><div class=\"elementor-element elementor-element-f9fb667 e-con-full e-flex e-con e-child\" data-id=\"f9fb667\" data-element_type=\"container\"><div class=\"elementor-element elementor-element-2cbc1b4d e-con-full e-flex e-con e-child\" data-id=\"2cbc1b4d\" data-element_type=\"container\" data-settings=\"{&quot;background_background&quot;:&quot;classic&quot;}\"><div class=\"elementor-element elementor-element-4da18246 elementor-widget elementor-widget-heading\" data-id=\"4da18246\" data-element_type=\"widget\" data-widget_type=\"heading.default\"><h2 class=\"elementor-heading-title elementor-size-default\">Contact Us</h2></div><div class=\"elementor-element elementor-element-7a55fac7 elementor-widget elementor-widget-shortcode\" data-id=\"7a55fac7\" data-element_type=\"widget\" data-widget_type=\"shortcode.default\"><div class=\"elementor-shortcode\"><div class=\"wpcf7 no-js\" id=\"wpcf7-f388-p1710-o1\" lang=\"en-US\" dir=\"ltr\" data-wpcf7-id=\"388\"><div class=\"screen-reader-response\"><p role=\"status\" aria-live=\"polite\" aria-atomic=\"true\"></p><ul></ul></div><form action=\"/are-you-planning-on-exploring-different-types-of-restaurants-this-is-your-chance-to-try-out-indian-restaurants/#wpcf7-f388-p1710-o1\" method=\"post\" class=\"wpcf7-form init\" aria-label=\"Contact form\" novalidate=\"novalidate\" data-status=\"init\"><fieldset class=\"hidden-fields-container\"><input type=\"hidden\" name=\"_wpcf7\" value=\"388\"><input type=\"hidden\" name=\"_wpcf7_version\" value=\"6.1.5\"><input type=\"hidden\" name=\"_wpcf7_locale\" value=\"en_US\"><input type=\"hidden\" name=\"_wpcf7_unit_tag\" value=\"wpcf7-f388-p1710-o1\"><input type=\"hidden\" name=\"_wpcf7_container_post\" value=\"1710\"><input type=\"hidden\" name=\"_wpcf7_posted_data_hash\" value=\"\"><input type=\"hidden\" name=\"_wpcf7_recaptcha_response\" value=\"\"></fieldset><div class=\"bsm-1\"><div class=\"bsm-2\"><p><label> <span class=\"wpcf7-form-control-wrap\" data-name=\"text-822\"><input size=\"40\" maxlength=\"400\" class=\"wpcf7-form-control wpcf7-text wpcf7-validates-as-required\" aria-required=\"true\" aria-invalid=\"false\" placeholder=\"Enter your name\" value=\"\" type=\"text\" name=\"text-822\"></span> </label></p></div><div class=\"bsm-2\"><p><label><span class=\"wpcf7-form-control-wrap\" data-name=\"email-115\"><input size=\"40\" maxlength=\"400\" class=\"wpcf7-form-control wpcf7-email wpcf7-validates-as-required wpcf7-text wpcf7-validates-as-email\" aria-required=\"true\" aria-invalid=\"false\" placeholder=\"Enter your email\" value=\"\" type=\"email\" name=\"email-115\"></span></label></p></div></div><div class=\"bsm-3\"><p><label> <span class=\"wpcf7-form-control-wrap\" data-name=\"tel-318\"><input size=\"40\" maxlength=\"400\" class=\"wpcf7-form-control wpcf7-tel wpcf7-validates-as-required wpcf7-text wpcf7-validates-as-tel\" aria-required=\"true\" aria-invalid=\"false\" placeholder=\"Enter your phone number\" value=\"\" type=\"tel\" name=\"tel-318\"></span> </label></p></div><div class=\"bsm-3\"><p><label><span class=\"wpcf7-form-control-wrap\" data-name=\"textarea-157\"><textarea cols=\"40\" rows=\"10\" maxlength=\"2000\" class=\"wpcf7-form-control wpcf7-textarea wpcf7-validates-as-required\" aria-required=\"true\" aria-invalid=\"false\" placeholder=\"Type you message here...\" name=\"textarea-157\"></textarea></span></label></p></div><p><input class=\"wpcf7-form-control wpcf7-submit has-spinner\" type=\"submit\" value=\"Submit\"></p><input type=\"hidden\" class=\"wpcf7-pum\" value=\"{&quot;closepopup&quot;:false,&quot;closedelay&quot;:0,&quot;openpopup&quot;:false,&quot;openpopup_id&quot;:0}\"><div class=\"wpcf7-response-output\" aria-hidden=\"true\"></div></form></div></div></div></div></div><div class=\"elementor-element elementor-element-4e200391 e-con-full e-flex e-con e-child\" data-id=\"4e200391\" data-element_type=\"container\"><div class=\"elementor-element elementor-element-b89ebdf elementor-widget elementor-widget-theme-post-featured-image elementor-widget-image\" data-id=\"b89ebdf\" data-element_type=\"widget\" data-widget_type=\"theme-post-featured-image.default\">\n<img src=\"https://crownindianwindang.com.au/wp-content/uploads/2025/12/Why-are-Butter-Chicken-and-Kadhai-Chicken-the-Top-Orders-Read-to-Explore-the-Amazing-Flavours-of-Both-Dishes.png\" loading=\"lazy\" alt=\"This image describe Why are butter chicken and kadhai chicken are the top orders.\" class=\"attachment-full size-full wp-image-1524\" height=\"720\" data-sizes=\"(max-width: 1280px) 100vw, 1280px\" width=\"1280\" srcset=\"https://crownindianwindang.com.au/wp-content/uploads/2025/12/Why-are-Butter-Chicken-and-Kadhai-Chicken-the-Top-Orders-Read-to-Explore-the-Amazing-Flavours-of-Both-Dishes.png, https://crownindianwindang.com.au/wp-content/uploads/2025/12/Why-are-Butter-Chicken-and-Kadhai-Chicken-the-Top-Orders-Read-to-Explore-the-Amazing-Flavours-of-Both-Dishes-300x169.png, https://crownindianwindang.com.au/wp-content/uploads/2025/12/Why-are-Butter-Chicken-and-Kadhai-Chicken-the-Top-Orders-Read-to-Explore-the-Amazing-Flavours-of-Both-Dishes-1024x576.png, https://crownindianwindang.com.au/wp-content/uploads/2025/12/Why-are-Butter-Chicken-and-Kadhai-Chicken-the-Top-Orders-Read-to-Explore-the-Amazing-Flavours-of-Both-Dishes-768x432.png\"></div><div class=\"elementor-element elementor-element-14c91e3 elementor-widget elementor-widget-theme-post-title elementor-page-title elementor-widget-heading\" data-id=\"14c91e3\" data-element_type=\"widget\" data-widget_type=\"theme-post-title.default\"><h1 class=\"elementor-heading-title elementor-size-default\">Are You Planning On Exploring Different Types Of Restaurants? This Is Your Chance To Try Out Indian Restaurants</h1></div><div class=\"elementor-element elementor-element-f0f5293 elementor-widget elementor-widget-theme-post-content\" data-id=\"f0f5293\" data-element_type=\"widget\" data-widget_type=\"theme-post-content.default\"><div class=\"post-views content-post post-1710 entry-meta pvc-container pvc-views load-static\" data-pvc-metric=\"views\" data-pvc-type=\"post\" data-pvc-id=\"1710\" data-pvc-period=\"total\" data-pvc-server-formatted=\"true\"><span class=\"pvc-icon\" aria-hidden=\"true\"></span> <span class=\"post-views-label pvc-label\">Views:</span> <span class=\"post-views-count pvc-count\">40</span></div><p class=\"wp-block-paragraph\">Indian restaurants are the ideal places to be when planning on exploring exciting dishes. They offer diverse, robust flavours of Indian dishes; their food is uniquely cooked, healthy, and it’s the best way to learn something about Indian culture. Different countries have their own unique delicacies, and India is one of a kind. You can get to taste a wide range of flavours, and having this experience at an Indian restaurant elevates everything because you get to see and taste something out of the ordinary. This blog elaborates on why exploring Indian restaurants will be a great experience.&nbsp;</p><p class=\"wp-block-paragraph\"><strong>Diverse and robust flavors&nbsp;</strong></p><p class=\"wp-block-paragraph\">If you enjoy diverse flavours, then be ready to enjoy exciting flavours at <a href=\"https://bluginger.com.au/\" type=\"link\" id=\"https://bluginger.com.au/\">Indian restaurant</a>. Indian food has a range of mouth-watering flavours that range from spicy, sweet, tangy and savoury, along with different textures. This is because Indian food incorporates different spices and herbs that have a rich aroma, which excites your taste buds even before having a bite.&nbsp;</p><p class=\"wp-block-paragraph\"><strong>Immense culinary variety&nbsp;</strong></p><p class=\"wp-block-paragraph\">Indian restaurants are where you can have a taste of a wide variety of dishes. From the appetisers, main courses and desserts, there is so much you can enjoy like paneer tikka, Dahi vada, Seekh kebab, amritsari fish, tandoori chicken pakoras, and so much more. The dishes range in taste, and they indeed excite the taste buds for more. You can also explore different main courses like the biryani rice, butter chicken, paneer dishes, and vegetable curries, which can be enjoyed with rice or different flat breads such as Naan, roti and paratha.&nbsp;</p><p class=\"wp-block-paragraph\"><strong>Unique cooking techniques&nbsp;</strong></p><p class=\"wp-block-paragraph\">The Indian flavours don’t just come from the food or the spices, but also from the way they are cooked. Most Indian dishes have a unique way of cooking, such as tandoori chicken, butter chicken, Malai chicken, biryani rice and various flat breads. These dishes taste unique and are rich in flavour because of the cooking methods that bring out the delightful aromas. You can try these out in Indian restaurants where they have expert chefs who prepare these unique dishes.&nbsp;</p><p class=\"wp-block-paragraph\"><strong>Healthy and nutritious options&nbsp;</strong></p><p class=\"wp-block-paragraph\">Indian food is not only delicious but also nutritious. The dishes are made from fresh ingredients, and the cooking methods are healthy as well, so people of various age groups can still enjoy delicious, healthy food. Some dishes incorporate herbs that are greatly beneficial for the body.&nbsp;</p><p class=\"wp-block-paragraph\"><strong>Cultural experience&nbsp;</strong></p><p class=\"wp-block-paragraph\">Exploring Indian restaurants can offer an opportunity to get a glimpse of Indian culture. Indian etiquette is welcoming and values community and family. The unique way in which they serve the food, the warm, delicious meals are all intentionally made based on their culture or their religion. As such, you can explore Indian restaurants and learn something about their food, their culture and history.&nbsp;</p><p class=\"wp-block-paragraph\"><strong>Conclusion&nbsp;</strong></p><p class=\"wp-block-paragraph\">You can explore various Indian restaurants with loved ones or colleagues to try out scrumptious dishes or Indian beverages as well. The best Indian restaurants ensure that people get a taste of what Indian food truly tastes like by using original ingredients and authentic spices with their unique way of cooking. Crown Indian Cuisine is one of the top restaurants that offers authentic Indian food. You should be ready to enjoy a comprehensive menu from Mr Sandeep and his team at the restaurant and learn something about Indian culture.&nbsp;</p><p class=\"wp-block-paragraph\"><strong>FAQ’s</strong></p><p class=\"wp-block-paragraph\"><strong>Can I customize the spice level?</strong></p><p class=\"wp-block-paragraph\">Yes, the waiters will always ask the level of spice you can tolerate so that they can make something customised to your preference.&nbsp;</p><p class=\"wp-block-paragraph\"><strong>What can I order in an Indian restaurant as a beginner?&nbsp;</strong></p><p class=\"wp-block-paragraph\">If you’re a vegetarian, you can try out the vegetable biryani rice, paneer kebabs, dal makhani or chana masala and enjoy it with some rice or flat breads and if you are non-veg, then you can try out the non-veg biryani rice, the butter chicken or the chicken korma.&nbsp;</p><p class=\"wp-block-paragraph\"><strong>What types of flat breads can I try with butter chicken?&nbsp;</strong></p><p class=\"wp-block-paragraph\">There are different types of breads to enjoy with butter chicken, such as butter naan, Tandoori roti, Kulcha or Lachha paratha.</p></div></div></div></div></div>",
+    "markdown": "Indian restaurants are the ideal places to be when planning on exploring exciting dishes. They offer diverse, robust flavours of Indian dishes; their food is uniquely cooked, healthy, and it’s the best way to learn something about Indian culture. Different countries have their own unique delicacies, and India is one of a kind. You can get to taste a wide range of flavours, and having this experience at an Indian restaurant elevates everything because you get to see and taste something out of the ordinary. This blog elaborates on why exploring Indian restaurants will be a great experience. \n\n**Diverse and robust flavors** \n\nIf you enjoy diverse flavours, then be ready to enjoy exciting flavours at [Indian restaurant](https://bluginger.com.au/). Indian food has a range of mouth-watering flavours that range from spicy, sweet, tangy and savoury, along with different textures. This is because Indian food incorporates different spices and herbs that have a rich aroma, which excites your taste buds even before having a bite. \n\n**Immense culinary variety** \n\nIndian restaurants are where you can have a taste of a wide variety of dishes. From the appetisers, main courses and desserts, there is so much you can enjoy like paneer tikka, Dahi vada, Seekh kebab, amritsari fish, tandoori chicken pakoras, and so much more. The dishes range in taste, and they indeed excite the taste buds for more. You can also explore different main courses like the biryani rice, butter chicken, paneer dishes, and vegetable curries, which can be enjoyed with rice or different flat breads such as Naan, roti and paratha. \n\n**Unique cooking techniques** \n\nThe Indian flavours don’t just come from the food or the spices, but also from the way they are cooked. Most Indian dishes have a unique way of cooking, such as tandoori chicken, butter chicken, Malai chicken, biryani rice and various flat breads. These dishes taste unique and are rich in flavour because of the cooking methods that bring out the delightful aromas. You can try these out in Indian restaurants where they have expert chefs who prepare these unique dishes. \n\n**Healthy and nutritious options** \n\nIndian food is not only delicious but also nutritious. The dishes are made from fresh ingredients, and the cooking methods are healthy as well, so people of various age groups can still enjoy delicious, healthy food. Some dishes incorporate herbs that are greatly beneficial for the body. \n\n**Cultural experience** \n\nExploring Indian restaurants can offer an opportunity to get a glimpse of Indian culture. Indian etiquette is welcoming and values community and family. The unique way in which they serve the food, the warm, delicious meals are all intentionally made based on their culture or their religion. As such, you can explore Indian restaurants and learn something about their food, their culture and history. \n\n**Conclusion** \n\nYou can explore various Indian restaurants with loved ones or colleagues to try out scrumptious dishes or Indian beverages as well. The best Indian restaurants ensure that people get a taste of what Indian food truly tastes like by using original ingredients and authentic spices with their unique way of cooking. Crown Indian Cuisine is one of the top restaurants that offers authentic Indian food. You should be ready to enjoy a comprehensive menu from Mr Sandeep and his team at the restaurant and learn something about Indian culture. \n\n**FAQ’s**\n\n**Can I customize the spice level?**\n\nYes, the waiters will always ask the level of spice you can tolerate so that they can make something customised to your preference. \n\n**What can I order in an Indian restaurant as a beginner?** \n\nIf you’re a vegetarian, you can try out the vegetable biryani rice, paneer kebabs, dal makhani or chana masala and enjoy it with some rice or flat breads and if you are non-veg, then you can try out the non-veg biryani rice, the butter chicken or the chicken korma. \n\n**What types of flat breads can I try with butter chicken?** \n\nThere are different types of breads to enjoy with butter chicken, such as butter naan, Tandoori roti, Kulcha or Lachha paratha.",
+    "plainText": "Indian restaurants are the ideal places to be when planning on exploring exciting dishes. They offer diverse, robust flavours of Indian dishes; their food is uniquely cooked, healthy, and it’s the best way to learn something about Indian culture. Different countries have their own unique delicacies, and India is one of a kind. You can get to taste a wide range of flavours, and having this experience at an Indian restaurant elevates everything because you get to see and taste something out of the ordinary. This blog elaborates on why exploring Indian restaurants will be a great experience. Diverse and robust flavors If you enjoy diverse flavours, then be ready to enjoy exciting flavours at Indian restaurant. Indian food has a range of mouth-watering flavours that range from spicy, sweet, tangy and savoury, along with different textures. This is because Indian food incorporates different spices and herbs that have a rich aroma, which excites your taste buds even before having a bite. Immense culinary variety Indian restaurants are where you can have a taste of a wide variety of dishes. From the appetisers, main courses and desserts, there is so much you can enjoy like paneer tikka, Dahi vada, Seekh kebab, amritsari fish, tandoori chicken pakoras, and so much more. The dishes range in taste, and they indeed excite the taste buds for more. You can also explore different main courses like the biryani rice, butter chicken, paneer dishes, and vegetable curries, which can be enjoyed with rice or different flat breads such as Naan, roti and paratha. Unique cooking techniques The Indian flavours don’t just come from the food or the spices, but also from the way they are cooked. Most Indian dishes have a unique way of cooking, such as tandoori chicken, butter chicken, Malai chicken, biryani rice and various flat breads. These dishes taste unique and are rich in flavour because of the cooking methods that bring out the delightful aromas. You can try these out in Indian restaurants where they have expert chefs who prepare these unique dishes. Healthy and nutritious options Indian food is not only delicious but also nutritious. The dishes are made from fresh ingredients, and the cooking methods are healthy as well, so people of various age groups can still enjoy delicious, healthy food. Some dishes incorporate herbs that are greatly beneficial for the body. Cultural experience Exploring Indian restaurants can offer an opportunity to get a glimpse of Indian culture. Indian etiquette is welcoming and values community and family. The unique way in which they serve the food, the warm, delicious meals are all intentionally made based on their culture or their religion. As such, you can explore Indian restaurants and learn something about their food, their culture and history. Conclusion You can explore various Indian restaurants with loved ones or colleagues to try out scrumptious dishes or Indian beverages as well. The best Indian restaurants ensure that people get a taste of what Indian food truly tastes like by using original ingredients and authentic spices with their unique way of cooking. Crown Indian Cuisine is one of the top restaurants that offers authentic Indian food. You should be ready to enjoy a comprehensive menu from Mr Sandeep and his team at the restaurant and learn something about Indian culture. FAQ’s Can I customize the spice level? Yes, the waiters will always ask the level of spice you can tolerate so that they can make something customised to your preference. What can I order in an Indian restaurant as a beginner? If you’re a vegetarian, you can try out the vegetable biryani rice, paneer kebabs, dal makhani or chana masala and enjoy it with some rice or flat breads and if you are non-veg, then you can try out the non-veg biryani rice, the butter chicken or the chicken korma. What types of flat breads can I try with butter chicken? There are different types of breads to enjoy with butter chicken, such as butter naan, Tandoori roti, Kulcha or Lachha paratha."
+  },
+  "mediaUsed": [
+    {
+      "url": "https://crownindianwindang.com.au/wp-content/uploads/2025/09/crom.png",
+      "kind": "img-lazy",
+      "alt": "alt=\"logo1\"",
+      "width": "280",
+      "height": "160"
+    },
+    {
+      "url": "https://crownindianwindang.com.au/wp-content/uploads/2025/12/Why-are-Butter-Chicken-and-Kadhai-Chicken-the-Top-Orders-Read-to-Explore-the-Amazing-Flavours-of-Both-Dishes.png",
+      "kind": "img-lazy",
+      "alt": "This image describe Why are butter chicken and kadhai chicken are the top orders.",
+      "width": "1280",
+      "height": "720"
+    },
+    {
+      "url": "https://crownindianwindang.com.au/wp-content/uploads/2025/12/Why-are-Butter-Chicken-and-Kadhai-Chicken-the-Top-Orders-Read-to-Explore-the-Amazing-Flavours-of-Both-Dishes-300x169.png",
+      "kind": "srcset",
+      "alt": "This image describe Why are butter chicken and kadhai chicken are the top orders."
+    },
+    {
+      "url": "https://crownindianwindang.com.au/wp-content/uploads/2025/12/Why-are-Butter-Chicken-and-Kadhai-Chicken-the-Top-Orders-Read-to-Explore-the-Amazing-Flavours-of-Both-Dishes-1024x576.png",
+      "kind": "srcset",
+      "alt": "This image describe Why are butter chicken and kadhai chicken are the top orders."
+    },
+    {
+      "url": "https://crownindianwindang.com.au/wp-content/uploads/2025/12/Why-are-Butter-Chicken-and-Kadhai-Chicken-the-Top-Orders-Read-to-Explore-the-Amazing-Flavours-of-Both-Dishes-768x432.png",
+      "kind": "srcset",
+      "alt": "This image describe Why are butter chicken and kadhai chicken are the top orders."
+    },
+    {
+      "url": "https://crownindianwindang.com.au/wp-content/uploads/2025/09/whislod.png",
+      "kind": "img-lazy",
+      "alt": "alt=\"logo2\"",
+      "width": "280",
+      "height": "160"
+    },
+    {
+      "url": "https://crownindianwindang.com.au/wp-content/uploads/2026/10/WhatsApp-Image-2026-10-23-at-4.52.25-PM-2-819x1024.jpeg",
+      "kind": "img-lazy",
+      "alt": "Crown Indian Cuisine Windang closed sign due to rush.",
+      "width": "819",
+      "height": "1024"
+    },
+    {
+      "url": "https://crownindianwindang.com.au/wp-content/uploads/2026/10/WhatsApp-Image-2026-10-23-at-4.52.25-PM-2-240x300.jpeg",
+      "kind": "srcset",
+      "alt": "Crown Indian Cuisine Windang closed sign due to rush."
+    },
+    {
+      "url": "https://crownindianwindang.com.au/wp-content/uploads/2026/10/WhatsApp-Image-2026-10-23-at-4.52.25-PM-2-768x960.jpeg",
+      "kind": "srcset",
+      "alt": "Crown Indian Cuisine Windang closed sign due to rush."
+    },
+    {
+      "url": "https://crownindianwindang.com.au/wp-content/uploads/2026/10/WhatsApp-Image-2026-10-23-at-4.52.25-PM-2-1229x1536.jpeg",
+      "kind": "srcset",
+      "alt": "Crown Indian Cuisine Windang closed sign due to rush."
+    },
+    {
+      "url": "https://crownindianwindang.com.au/wp-content/uploads/2026/10/WhatsApp-Image-2026-10-23-at-4.52.25-PM-2.jpeg",
+      "kind": "srcset",
+      "alt": "Crown Indian Cuisine Windang closed sign due to rush."
+    },
+    {
+      "url": "https://crownindianwindang.com.au/wp-content/uploads/2025/09/favnew.png",
+      "kind": "meta-image"
+    }
+  ]
+}

@@ -1,0 +1,313 @@
+{
+  "id": 24,
+  "slug": "about-us",
+  "route": "/about-us/",
+  "url": "https://crownindianwindang.com.au/about-us/",
+  "isHomepage": false,
+  "date": "2025-09-11T10:15:38",
+  "modified": "2025-10-27T05:01:49",
+  "wpTitle": "About Us",
+  "template": null,
+  "featuredImage": null,
+  "seo": {
+    "title": "Best Indian Restaurant in Sydney | Indian Food NSW- Crown Indian Cuisine Windang",
+    "canonical": "https://crownindianwindang.com.au/about-us/",
+    "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+    "description": "Find the best Indian restaurant in Sydney, where Crown Indian Cuisine provides the traditional Indian food. Call now to book your table.",
+    "meta": {
+      "viewport": "width=device-width, initial-scale=1",
+      "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+      "description": "Find the best Indian restaurant in Sydney, where Crown Indian Cuisine provides the traditional Indian food. Call now to book your table.",
+      "generator": "Elementor 3.31.5; features: e_font_icon_svg, additional_custom_breakpoints, e_element_cache; settings: css_print_method-external, google_font-enabled, font_display-swap",
+      "msapplication-TileImage": "https://crownindianwindang.com.au/wp-content/uploads/2025/09/favnew.png"
+    },
+    "openGraph": {
+      "og:locale": "en_US",
+      "og:type": "article",
+      "og:title": "Best Indian Restaurant in Sydney | Indian Food NSW- Crown Indian Cuisine Windang",
+      "og:description": "Find the best Indian restaurant in Sydney, where Crown Indian Cuisine provides the traditional Indian food. Call now to book your table.",
+      "og:url": "https://crownindianwindang.com.au/about-us/",
+      "og:site_name": "Crown Indian Cuisine Windang",
+      "article:publisher": "https://www.facebook.com/crownindianwindang",
+      "article:modified_time": "2025-10-27T05:01:49+00:00"
+    },
+    "twitter": {
+      "twitter:card": "summary_large_image",
+      "twitter:label1": "Est. reading time",
+      "twitter:data1": "2 minutes"
+    },
+    "links": {
+      "canonical": "https://crownindianwindang.com.au/about-us/",
+      "icon": [
+        "https://crownindianwindang.com.au/wp-content/uploads/2025/09/favnew.png",
+        "https://crownindianwindang.com.au/wp-content/uploads/2025/09/favnew.png"
+      ],
+      "apple-touch-icon": "https://crownindianwindang.com.au/wp-content/uploads/2025/09/favnew.png"
+    },
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebPage",
+            "@id": "https://crownindianwindang.com.au/about-us/",
+            "url": "https://crownindianwindang.com.au/about-us/",
+            "name": "Best Indian Restaurant in Sydney | Indian Food NSW- Crown Indian Cuisine Windang",
+            "isPartOf": {
+              "@id": "https://crownindianwindang.com.au/#website"
+            },
+            "datePublished": "2025-09-11T10:15:38+00:00",
+            "dateModified": "2025-10-27T05:01:49+00:00",
+            "description": "Find the best Indian restaurant in Sydney, where Crown Indian Cuisine provides the traditional Indian food. Call now to book your table.",
+            "breadcrumb": {
+              "@id": "https://crownindianwindang.com.au/about-us/#breadcrumb"
+            },
+            "inLanguage": "en-US",
+            "potentialAction": [
+              {
+                "@type": "ReadAction",
+                "target": [
+                  "https://crownindianwindang.com.au/about-us/"
+                ]
+              }
+            ]
+          },
+          {
+            "@type": "BreadcrumbList",
+            "@id": "https://crownindianwindang.com.au/about-us/#breadcrumb",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://crownindianwindang.com.au/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "About Us"
+              }
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://crownindianwindang.com.au/#website",
+            "url": "https://crownindianwindang.com.au/",
+            "name": "Crown Indian Cuisine Windang",
+            "description": "",
+            "publisher": {
+              "@id": "https://crownindianwindang.com.au/#organization"
+            },
+            "potentialAction": [
+              {
+                "@type": "SearchAction",
+                "target": {
+                  "@type": "EntryPoint",
+                  "urlTemplate": "https://crownindianwindang.com.au/?s={search_term_string}"
+                },
+                "query-input": {
+                  "@type": "PropertyValueSpecification",
+                  "valueRequired": true,
+                  "valueName": "search_term_string"
+                }
+              }
+            ],
+            "inLanguage": "en-US"
+          },
+          {
+            "@type": "Organization",
+            "@id": "https://crownindianwindang.com.au/#organization",
+            "name": "Crown Indian Cuisine Windang",
+            "url": "https://crownindianwindang.com.au/",
+            "logo": {
+              "@type": "ImageObject",
+              "inLanguage": "en-US",
+              "@id": "https://crownindianwindang.com.au/#/schema/logo/image/",
+              "url": "https://crownindianwindang.com.au/wp-content/uploads/2025/09/whislod.png",
+              "contentUrl": "https://crownindianwindang.com.au/wp-content/uploads/2025/09/whislod.png",
+              "width": 280,
+              "height": 160,
+              "caption": "Crown Indian Cuisine Windang"
+            },
+            "image": {
+              "@id": "https://crownindianwindang.com.au/#/schema/logo/image/"
+            },
+            "sameAs": [
+              "https://www.facebook.com/crownindianwindang",
+              "https://www.instagram.com/crownindianwindang/",
+              "https://www.youtube.com/@CrownIndianWindang"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "yoastHeadJson": {
+    "title": "Best Indian Restaurant in Sydney | Indian Food NSW- Crown Indian Cuisine Windang",
+    "description": "Find the best Indian restaurant in Sydney, where Crown Indian Cuisine provides the traditional Indian food. Call now to book your table.",
+    "robots": {
+      "index": "index",
+      "follow": "follow",
+      "max-snippet": "max-snippet:-1",
+      "max-image-preview": "max-image-preview:large",
+      "max-video-preview": "max-video-preview:-1"
+    },
+    "canonical": "https://crownindianwindang.com.au/about-us/",
+    "og_locale": "en_US",
+    "og_type": "article",
+    "og_title": "Best Indian Restaurant in Sydney | Indian Food NSW- Crown Indian Cuisine Windang",
+    "og_description": "Find the best Indian restaurant in Sydney, where Crown Indian Cuisine provides the traditional Indian food. Call now to book your table.",
+    "og_url": "https://crownindianwindang.com.au/about-us/",
+    "og_site_name": "Crown Indian Cuisine Windang",
+    "article_publisher": "https://www.facebook.com/crownindianwindang",
+    "article_modified_time": "2025-10-27T05:01:49+00:00",
+    "twitter_card": "summary_large_image",
+    "twitter_misc": {
+      "Est. reading time": "2 minutes"
+    },
+    "schema": {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebPage",
+          "@id": "https://crownindianwindang.com.au/about-us/",
+          "url": "https://crownindianwindang.com.au/about-us/",
+          "name": "Best Indian Restaurant in Sydney | Indian Food NSW- Crown Indian Cuisine Windang",
+          "isPartOf": {
+            "@id": "https://crownindianwindang.com.au/#website"
+          },
+          "datePublished": "2025-09-11T10:15:38+00:00",
+          "dateModified": "2025-10-27T05:01:49+00:00",
+          "description": "Find the best Indian restaurant in Sydney, where Crown Indian Cuisine provides the traditional Indian food. Call now to book your table.",
+          "breadcrumb": {
+            "@id": "https://crownindianwindang.com.au/about-us/#breadcrumb"
+          },
+          "inLanguage": "en-US",
+          "potentialAction": [
+            {
+              "@type": "ReadAction",
+              "target": [
+                "https://crownindianwindang.com.au/about-us/"
+              ]
+            }
+          ]
+        },
+        {
+          "@type": "BreadcrumbList",
+          "@id": "https://crownindianwindang.com.au/about-us/#breadcrumb",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://crownindianwindang.com.au/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "About Us"
+            }
+          ]
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://crownindianwindang.com.au/#website",
+          "url": "https://crownindianwindang.com.au/",
+          "name": "Crown Indian Cuisine Windang",
+          "description": "",
+          "publisher": {
+            "@id": "https://crownindianwindang.com.au/#organization"
+          },
+          "potentialAction": [
+            {
+              "@type": "SearchAction",
+              "target": {
+                "@type": "EntryPoint",
+                "urlTemplate": "https://crownindianwindang.com.au/?s={search_term_string}"
+              },
+              "query-input": {
+                "@type": "PropertyValueSpecification",
+                "valueRequired": true,
+                "valueName": "search_term_string"
+              }
+            }
+          ],
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "Organization",
+          "@id": "https://crownindianwindang.com.au/#organization",
+          "name": "Crown Indian Cuisine Windang",
+          "url": "https://crownindianwindang.com.au/",
+          "logo": {
+            "@type": "ImageObject",
+            "inLanguage": "en-US",
+            "@id": "https://crownindianwindang.com.au/#/schema/logo/image/",
+            "url": "https://crownindianwindang.com.au/wp-content/uploads/2025/09/whislod.png",
+            "contentUrl": "https://crownindianwindang.com.au/wp-content/uploads/2025/09/whislod.png",
+            "width": 280,
+            "height": 160,
+            "caption": "Crown Indian Cuisine Windang"
+          },
+          "image": {
+            "@id": "https://crownindianwindang.com.au/#/schema/logo/image/"
+          },
+          "sameAs": [
+            "https://www.facebook.com/crownindianwindang",
+            "https://www.instagram.com/crownindianwindang/",
+            "https://www.youtube.com/@CrownIndianWindang"
+          ]
+        }
+      ]
+    }
+  },
+  "structure": {
+    "headings": [
+      {
+        "level": "h2",
+        "text": "About Us"
+      },
+      {
+        "level": "h2",
+        "text": "Savoring the Flavours, Bringing Contentment"
+      },
+      {
+        "level": "h2",
+        "text": "About Us"
+      },
+      {
+        "level": "h2",
+        "text": "Hand-pick the best ethnic Indian dishes"
+      }
+    ],
+    "links": [],
+    "forms": [],
+    "iframes": []
+  },
+  "content": {
+    "html": "<div class=\"elementor-element elementor-element-a189384 e-flex e-con-boxed e-con e-parent\" data-id=\"a189384\" data-element_type=\"container\" data-settings=\"{&quot;background_background&quot;:&quot;classic&quot;}\"><div class=\"e-con-inner\"><div class=\"elementor-element elementor-element-7a1738e e-con-full e-flex e-con e-child\" data-id=\"7a1738e\" data-element_type=\"container\"><div class=\"elementor-element elementor-element-598f49f elementor-widget elementor-widget-heading\" data-id=\"598f49f\" data-element_type=\"widget\" data-widget_type=\"heading.default\"><h2 class=\"elementor-heading-title elementor-size-default\">About Us</h2></div></div></div></div><div class=\"elementor-element elementor-element-5c6b23a e-flex e-con-boxed e-con e-parent\" data-id=\"5c6b23a\" data-element_type=\"container\" data-settings=\"{&quot;background_background&quot;:&quot;classic&quot;}\"><div class=\"e-con-inner\"><div class=\"elementor-element elementor-element-5876498 elementor-widget elementor-widget-heading\" data-id=\"5876498\" data-element_type=\"widget\" data-widget_type=\"heading.default\"><h2 class=\"elementor-heading-title elementor-size-default\">Savoring the Flavours, Bringing Contentment</h2></div><div class=\"elementor-element elementor-element-5c3422b elementor-widget__width-initial elementor-widget-mobile__width-inherit elementor-widget elementor-widget-text-editor\" data-id=\"5c3422b\" data-element_type=\"widget\" data-widget_type=\"text-editor.default\">\nAt Crown Indian Cuisine, we ensure that you experience the true flavours of authentic spices that satiate your taste buds. We make sure that each dish contains the delectable taste that not only satisfies your hunger but also meets your cravings. Our skilled chefs put in every little effort to make certain that all your cravings get fulfilled here by consuming palatable dishes that are prepared with the inclusion of fresh ingredients. Our goal is to meet your cravings in a satisfactory manner through our delicious and appetising dishes. With such a clear goal, we ensure that you leave our table with happiness and contentment on your face.</div><div class=\"elementor-element elementor-element-048f380 e-con-full e-flex e-con e-child\" data-id=\"048f380\" data-element_type=\"container\"><div class=\"elementor-element elementor-element-c69ff13 e-con-full e-flex e-con e-child\" data-id=\"c69ff13\" data-element_type=\"container\"><div class=\"elementor-element elementor-element-388cc1f elementor-widget elementor-widget-heading\" data-id=\"388cc1f\" data-element_type=\"widget\" data-widget_type=\"heading.default\"><h2 class=\"elementor-heading-title elementor-size-default\">About Us</h2></div><div class=\"elementor-element elementor-element-c89bca6 elementor-widget__width-initial elementor-widget-mobile__width-inherit elementor-widget elementor-widget-text-editor\" data-id=\"c89bca6\" data-element_type=\"widget\" data-widget_type=\"text-editor.default\"><p>At Crown Indian Cuisine, you are warmly welcome to taste the scrumptious food items, which can enhance your mood. The addition of traditional spices in Indian food in NSW makes you feel like you are on cloud nine. Each food item contains a heavenly taste that ultimately contributes to your great and unforgettable dining experience with your loved ones.</p><p>Indian food contains the true essence of cultural importance, which is reflected in each food item. Moreover, the tangy and spicy flavour of Indian spices is the real show stopper, which can satiate your taste buds in a thorough manner. We serve the true Indian flavours on your table based on your preferences. Samosa chat, aloo chat, and chicken seekh pao are all served with the inclusion of true Indian spices, adding to your special and memorable meal.</p><p>At Crown Indian Cuisine, we understand individual taste preferences, so we delve into creating each dish accordingly. Our chefs indulge in the practice of creating each food item creatively in order to meet the demands and tastes of customers. Along with this, we also follow the strict rules regarding the preparation of each food item, as customers’ hygiene is the first priority for us. Considering this, we ensure that each food item is being prepared under proper hygiene so that customers can relish having their favourite Indian food item.</p><p>We offer an array of options while serving Indian food on your table at a budget-friendly cost.</p></div></div><div class=\"elementor-element elementor-element-412e8ce e-con-full e-flex e-con e-child\" data-id=\"412e8ce\" data-element_type=\"container\" data-settings=\"{&quot;background_background&quot;:&quot;classic&quot;}\"></div></div></div></div><div class=\"elementor-element elementor-element-90097ea e-flex e-con-boxed e-con e-parent\" data-id=\"90097ea\" data-element_type=\"container\" data-settings=\"{&quot;background_background&quot;:&quot;classic&quot;}\"><div class=\"e-con-inner\"><div class=\"elementor-element elementor-element-fd87ded e-con-full e-flex e-con e-child\" data-id=\"fd87ded\" data-element_type=\"container\"><div class=\"elementor-element elementor-element-a7bc637 elementor-widget elementor-widget-heading\" data-id=\"a7bc637\" data-element_type=\"widget\" data-widget_type=\"heading.default\"><h2 class=\"elementor-heading-title elementor-size-default\">Hand-pick the best ethnic Indian dishes</h2></div><div class=\"elementor-element elementor-element-8a85711 elementor-widget__width-initial elementor-widget-mobile__width-inherit elementor-widget elementor-widget-text-editor\" data-id=\"8a85711\" data-element_type=\"widget\" data-widget_type=\"text-editor.default\">\nEach food item contains the real taste of Indian spices, which can make your culinary experience ten times better. Feel the taste of different Indian dishes at the best Indian restaurant in Sydney and please your tongue.</div></div></div></div>",
+    "wpRenderedHtml": "\t\t<div data-elementor-type=\"wp-page\" data-elementor-id=\"24\" class=\"elementor elementor-24\" data-elementor-post-type=\"page\">\n\t\t\t\t<div class=\"elementor-element elementor-element-a189384 e-flex e-con-boxed e-con e-parent\" data-id=\"a189384\" data-element_type=\"container\" data-settings=\"{&quot;background_background&quot;:&quot;classic&quot;}\">\n\t\t\t\t\t<div class=\"e-con-inner\">\n\t\t<div class=\"elementor-element elementor-element-7a1738e e-con-full e-flex e-con e-child\" data-id=\"7a1738e\" data-element_type=\"container\">\n\t\t\t\t</div>\n\t\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t<div class=\"elementor-element elementor-element-5c6b23a e-flex e-con-boxed e-con e-parent\" data-id=\"5c6b23a\" data-element_type=\"container\" data-settings=\"{&quot;background_background&quot;:&quot;classic&quot;}\">\n\t\t\t\t\t<div class=\"e-con-inner\">\n\t\t\t\t<div class=\"elementor-element elementor-element-5876498 elementor-widget elementor-widget-heading\" data-id=\"5876498\" data-element_type=\"widget\" data-widget_type=\"heading.default\">\n\t\t\t\t\t<h2 class=\"elementor-heading-title elementor-size-default\">Savoring the Flavours, Bringing Contentment</h2>\t\t\t\t</div>\n\t\t\t\t<div class=\"elementor-element elementor-element-5c3422b elementor-widget__width-initial elementor-widget-mobile__width-inherit elementor-widget elementor-widget-text-editor\" data-id=\"5c3422b\" data-element_type=\"widget\" data-widget_type=\"text-editor.default\">\n\t\t\t\t\t\t\t\t\tAt Crown Indian Cuisine, we ensure that you experience the true flavours of authentic spices that satiate your taste buds. We make sure that each dish contains the delectable taste that not only satisfies your hunger but also meets your cravings. Our skilled chefs put in every little effort to make certain that all your cravings get fulfilled here by consuming palatable dishes that are prepared with the inclusion of fresh ingredients. Our goal is to meet your cravings in a satisfactory manner through our delicious and appetising dishes. With such a clear goal, we ensure that you leave our table with happiness and contentment on your face. \n\t\t\t\t\t\t\t\t</div>\n\t\t<div class=\"elementor-element elementor-element-048f380 e-con-full e-flex e-con e-child\" data-id=\"048f380\" data-element_type=\"container\">\n\t\t<div class=\"elementor-element elementor-element-c69ff13 e-con-full e-flex e-con e-child\" data-id=\"c69ff13\" data-element_type=\"container\">\n\t\t\t\t<div class=\"elementor-element elementor-element-388cc1f elementor-widget elementor-widget-heading\" data-id=\"388cc1f\" data-element_type=\"widget\" data-widget_type=\"heading.default\">\n\t\t\t\t\t<h2 class=\"elementor-heading-title elementor-size-default\">About Us\n</h2>\t\t\t\t</div>\n\t\t\t\t<div class=\"elementor-element elementor-element-c89bca6 elementor-widget__width-initial elementor-widget-mobile__width-inherit elementor-widget elementor-widget-text-editor\" data-id=\"c89bca6\" data-element_type=\"widget\" data-widget_type=\"text-editor.default\">\n\t\t\t\t\t\t\t\t\t<p>At Crown Indian Cuisine, you are warmly welcome to taste the scrumptious food items, which can enhance your mood. The addition of traditional spices in Indian food in NSW makes you feel like you are on cloud nine. Each food item contains a heavenly taste that ultimately contributes to your great and unforgettable dining experience with your loved ones.</p><p>Indian food contains the true essence of cultural importance, which is reflected in each food item. Moreover, the tangy and spicy flavour of Indian spices is the real show stopper, which can satiate your taste buds in a thorough manner. We serve the true Indian flavours on your table based on your preferences. Samosa chat, aloo chat, and chicken seekh pao are all served with the inclusion of true Indian spices, adding to your special and memorable meal.</p><p>At Crown Indian Cuisine, we understand individual taste preferences, so we delve into creating each dish accordingly. Our chefs indulge in the practice of creating each food item creatively in order to meet the demands and tastes of customers. Along with this, we also follow the strict rules regarding the preparation of each food item, as customers’ hygiene is the first priority for us. Considering this, we ensure that each food item is being prepared under proper hygiene so that customers can relish having their favourite Indian food item.</p><p>We offer an array of options while serving Indian food on your table at a budget-friendly cost.</p>\t\t\t\t\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t<div class=\"elementor-element elementor-element-412e8ce e-con-full e-flex e-con e-child\" data-id=\"412e8ce\" data-element_type=\"container\" data-settings=\"{&quot;background_background&quot;:&quot;classic&quot;}\">\n\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t<div class=\"elementor-element elementor-element-90097ea e-flex e-con-boxed e-con e-parent\" data-id=\"90097ea\" data-element_type=\"container\" data-settings=\"{&quot;background_background&quot;:&quot;classic&quot;}\">\n\t\t\t\t\t<div class=\"e-con-inner\">\n\t\t<div class=\"elementor-element elementor-element-fd87ded e-con-full e-flex e-con e-child\" data-id=\"fd87ded\" data-element_type=\"container\">\n\t\t\t\t<div class=\"elementor-element elementor-element-a7bc637 elementor-widget elementor-widget-heading\" data-id=\"a7bc637\" data-element_type=\"widget\" data-widget_type=\"heading.default\">\n\t\t\t\t\t<h2 class=\"elementor-heading-title elementor-size-default\">Hand-pick the best ethnic Indian dishes\n</h2>\t\t\t\t</div>\n\t\t\t\t<div class=\"elementor-element elementor-element-8a85711 elementor-widget__width-initial elementor-widget-mobile__width-inherit elementor-widget elementor-widget-text-editor\" data-id=\"8a85711\" data-element_type=\"widget\" data-widget_type=\"text-editor.default\">\n\t\t\t\t\t\t\t\t\tEach food item contains the real taste of Indian spices, which can make your culinary experience ten times better. Feel the taste of different Indian dishes at the best Indian restaurant in Sydney and please your tongue. \n\t\t\t\t\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t",
+    "markdown": "## About Us\n\n## Savoring the Flavours, Bringing Contentment\n\nAt Crown Indian Cuisine, we ensure that you experience the true flavours of authentic spices that satiate your taste buds. We make sure that each dish contains the delectable taste that not only satisfies your hunger but also meets your cravings. Our skilled chefs put in every little effort to make certain that all your cravings get fulfilled here by consuming palatable dishes that are prepared with the inclusion of fresh ingredients. Our goal is to meet your cravings in a satisfactory manner through our delicious and appetising dishes. With such a clear goal, we ensure that you leave our table with happiness and contentment on your face.\n\n## About Us\n\nAt Crown Indian Cuisine, you are warmly welcome to taste the scrumptious food items, which can enhance your mood. The addition of traditional spices in Indian food in NSW makes you feel like you are on cloud nine. Each food item contains a heavenly taste that ultimately contributes to your great and unforgettable dining experience with your loved ones.\n\nIndian food contains the true essence of cultural importance, which is reflected in each food item. Moreover, the tangy and spicy flavour of Indian spices is the real show stopper, which can satiate your taste buds in a thorough manner. We serve the true Indian flavours on your table based on your preferences. Samosa chat, aloo chat, and chicken seekh pao are all served with the inclusion of true Indian spices, adding to your special and memorable meal.\n\nAt Crown Indian Cuisine, we understand individual taste preferences, so we delve into creating each dish accordingly. Our chefs indulge in the practice of creating each food item creatively in order to meet the demands and tastes of customers. Along with this, we also follow the strict rules regarding the preparation of each food item, as customers’ hygiene is the first priority for us. Considering this, we ensure that each food item is being prepared under proper hygiene so that customers can relish having their favourite Indian food item.\n\nWe offer an array of options while serving Indian food on your table at a budget-friendly cost.\n\n## Hand-pick the best ethnic Indian dishes\n\nEach food item contains the real taste of Indian spices, which can make your culinary experience ten times better. Feel the taste of different Indian dishes at the best Indian restaurant in Sydney and please your tongue.",
+    "plainText": "About UsSavoring the Flavours, Bringing Contentment At Crown Indian Cuisine, we ensure that you experience the true flavours of authentic spices that satiate your taste buds. We make sure that each dish contains the delectable taste that not only satisfies your hunger but also meets your cravings. Our skilled chefs put in every little effort to make certain that all your cravings get fulfilled here by consuming palatable dishes that are prepared with the inclusion of fresh ingredients. Our goal is to meet your cravings in a satisfactory manner through our delicious and appetising dishes. With such a clear goal, we ensure that you leave our table with happiness and contentment on your face.About UsAt Crown Indian Cuisine, you are warmly welcome to taste the scrumptious food items, which can enhance your mood. The addition of traditional spices in Indian food in NSW makes you feel like you are on cloud nine. Each food item contains a heavenly taste that ultimately contributes to your great and unforgettable dining experience with your loved ones.Indian food contains the true essence of cultural importance, which is reflected in each food item. Moreover, the tangy and spicy flavour of Indian spices is the real show stopper, which can satiate your taste buds in a thorough manner. We serve the true Indian flavours on your table based on your preferences. Samosa chat, aloo chat, and chicken seekh pao are all served with the inclusion of true Indian spices, adding to your special and memorable meal.At Crown Indian Cuisine, we understand individual taste preferences, so we delve into creating each dish accordingly. Our chefs indulge in the practice of creating each food item creatively in order to meet the demands and tastes of customers. Along with this, we also follow the strict rules regarding the preparation of each food item, as customers’ hygiene is the first priority for us. Considering this, we ensure that each food item is being prepared under proper hygiene so that customers can relish having their favourite Indian food item.We offer an array of options while serving Indian food on your table at a budget-friendly cost.Hand-pick the best ethnic Indian dishes Each food item contains the real taste of Indian spices, which can make your culinary experience ten times better. Feel the taste of different Indian dishes at the best Indian restaurant in Sydney and please your tongue."
+  },
+  "mediaUsed": [
+    {
+      "url": "https://crownindianwindang.com.au/wp-content/uploads/2025/09/crom.png",
+      "kind": "img-lazy",
+      "alt": "alt=\"logo1\"",
+      "width": "280",
+      "height": "160"
+    },
+    {
+      "url": "https://crownindianwindang.com.au/wp-content/uploads/2025/09/whislod.png",
+      "kind": "img-lazy",
+      "alt": "alt=\"logo2\"",
+      "width": "280",
+      "height": "160"
+    },
+    {
+      "url": "https://crownindianwindang.com.au/wp-content/uploads/2025/09/favnew.png",
+      "kind": "meta-image"
+    }
+  ]
+}

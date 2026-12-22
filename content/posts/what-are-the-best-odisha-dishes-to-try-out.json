@@ -1,0 +1,578 @@
+{
+  "id": 1759,
+  "slug": "what-are-the-best-odisha-dishes-to-try-out",
+  "route": "/what-are-the-best-odisha-dishes-to-try-out/",
+  "url": "https://crownindianwindang.com.au/what-are-the-best-odisha-dishes-to-try-out/",
+  "date": "2026-08-29T11:21:36",
+  "dateGmt": "2026-08-29T11:21:36",
+  "modified": "2026-08-29T11:21:37",
+  "modifiedGmt": "2026-08-29T11:21:37",
+  "wpTitle": "What Are The Best Odisha Dishes To Try Out? ",
+  "excerptHtml": "<p>India&#8217;s diversification of food never ceases to be amazing. Indian cuisine has a variety of dishes that are based on regional culture and traditions, and one of the most cherished Indian cuisine is the Odisha cuisine. The Odishan cuisine is enjoyed for its milk flavoring and use of indigenous ingredients, which makes it healthy and [&hellip;]</p>\n",
+  "excerptText": "India’s diversification of food never ceases to be amazing. Indian cuisine has a variety of dishes that are based on regional culture and traditions, and one of the most cherished Indian cuisine is the Odisha cuisine. The Odishan cuisine is enjoyed for its milk flavoring and use of indigenous ingredients, which makes it healthy and […]",
+  "author": {
+    "id": 1,
+    "name": "admin",
+    "slug": "admin_79tmk8fe"
+  },
+  "categories": [
+    {
+      "id": 9,
+      "name": "Indian Food",
+      "slug": "indian-food"
+    }
+  ],
+  "tags": [
+    {
+      "id": 13,
+      "name": "indian food",
+      "slug": "indian-food"
+    }
+  ],
+  "featuredImage": {
+    "id": 1760,
+    "url": "https://crownindianwindang.com.au/wp-content/uploads/2026/08/ChatGPT-Image-Aug-29-2026-04_50_18-PM.png",
+    "alt": "Assorted traditional Odisha dishes served in bowls with spices and herbs.",
+    "width": 1672,
+    "height": 941
+  },
+  "seo": {
+    "title": "Some top Odisha dishes to try out at Crown Indian Cuisine",
+    "canonical": "https://crownindianwindang.com.au/what-are-the-best-odisha-dishes-to-try-out/",
+    "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+    "description": "Discover a list of some famous and best Odisha dishes you can taste, like Khichdi, Chungdi Malai, Macha Ghanta.Dalma and much more.",
+    "meta": {
+      "viewport": "width=device-width, initial-scale=1",
+      "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+      "description": "Discover a list of some famous and best Odisha dishes you can taste, like Khichdi, Chungdi Malai, Macha Ghanta.Dalma and much more.",
+      "author": "admin",
+      "generator": "Elementor 3.31.5; features: e_font_icon_svg, additional_custom_breakpoints, e_element_cache; settings: css_print_method-external, google_font-enabled, font_display-swap",
+      "msapplication-TileImage": "https://crownindianwindang.com.au/wp-content/uploads/2025/09/favnew.png"
+    },
+    "openGraph": {
+      "og:locale": "en_US",
+      "og:type": "article",
+      "og:title": "Some top Odisha dishes to try out at Crown Indian Cuisine",
+      "og:description": "Discover a list of some famous and best Odisha dishes you can taste, like Khichdi, Chungdi Malai, Macha Ghanta.Dalma and much more.",
+      "og:url": "https://crownindianwindang.com.au/what-are-the-best-odisha-dishes-to-try-out/",
+      "og:site_name": "Crown Indian Cuisine Windang",
+      "article:publisher": "https://www.facebook.com/crownindianwindang",
+      "article:published_time": "2026-08-29T11:21:36+00:00",
+      "article:modified_time": "2026-08-29T11:21:37+00:00",
+      "og:image": "https://crownindianwindang.com.au/wp-content/uploads/2026/08/ChatGPT-Image-Aug-29-2026-04_50_18-PM-1024x576.png",
+      "og:image:width": "1024",
+      "og:image:height": "576",
+      "og:image:type": "image/png"
+    },
+    "twitter": {
+      "twitter:card": "summary_large_image",
+      "twitter:label1": "Written by",
+      "twitter:data1": "admin",
+      "twitter:label2": "Est. reading time",
+      "twitter:data2": "3 minutes"
+    },
+    "links": {
+      "canonical": "https://crownindianwindang.com.au/what-are-the-best-odisha-dishes-to-try-out/",
+      "icon": [
+        "https://crownindianwindang.com.au/wp-content/uploads/2025/09/favnew.png",
+        "https://crownindianwindang.com.au/wp-content/uploads/2025/09/favnew.png"
+      ],
+      "apple-touch-icon": "https://crownindianwindang.com.au/wp-content/uploads/2025/09/favnew.png"
+    },
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "Article",
+            "@id": "https://crownindianwindang.com.au/what-are-the-best-odisha-dishes-to-try-out/#article",
+            "isPartOf": {
+              "@id": "https://crownindianwindang.com.au/what-are-the-best-odisha-dishes-to-try-out/"
+            },
+            "author": {
+              "name": "admin",
+              "@id": "https://crownindianwindang.com.au/#/schema/person/58afb82a2d5e4fcf8664652c3e50338d"
+            },
+            "headline": "What Are The Best Odisha Dishes To Try Out? ",
+            "datePublished": "2026-08-29T11:21:36+00:00",
+            "dateModified": "2026-08-29T11:21:37+00:00",
+            "mainEntityOfPage": {
+              "@id": "https://crownindianwindang.com.au/what-are-the-best-odisha-dishes-to-try-out/"
+            },
+            "wordCount": 628,
+            "commentCount": 0,
+            "publisher": {
+              "@id": "https://crownindianwindang.com.au/#organization"
+            },
+            "image": {
+              "@id": "https://crownindianwindang.com.au/what-are-the-best-odisha-dishes-to-try-out/#primaryimage"
+            },
+            "thumbnailUrl": "https://crownindianwindang.com.au/wp-content/uploads/2026/08/ChatGPT-Image-Aug-29-2026-04_50_18-PM.png",
+            "keywords": [
+              "indian food"
+            ],
+            "articleSection": [
+              "Indian Food"
+            ],
+            "inLanguage": "en-US",
+            "potentialAction": [
+              {
+                "@type": "CommentAction",
+                "name": "Comment",
+                "target": [
+                  "https://crownindianwindang.com.au/what-are-the-best-odisha-dishes-to-try-out/#respond"
+                ]
+              }
+            ]
+          },
+          {
+            "@type": "WebPage",
+            "@id": "https://crownindianwindang.com.au/what-are-the-best-odisha-dishes-to-try-out/",
+            "url": "https://crownindianwindang.com.au/what-are-the-best-odisha-dishes-to-try-out/",
+            "name": "Some top Odisha dishes to try out at Crown Indian Cuisine",
+            "isPartOf": {
+              "@id": "https://crownindianwindang.com.au/#website"
+            },
+            "primaryImageOfPage": {
+              "@id": "https://crownindianwindang.com.au/what-are-the-best-odisha-dishes-to-try-out/#primaryimage"
+            },
+            "image": {
+              "@id": "https://crownindianwindang.com.au/what-are-the-best-odisha-dishes-to-try-out/#primaryimage"
+            },
+            "thumbnailUrl": "https://crownindianwindang.com.au/wp-content/uploads/2026/08/ChatGPT-Image-Aug-29-2026-04_50_18-PM.png",
+            "datePublished": "2026-08-29T11:21:36+00:00",
+            "dateModified": "2026-08-29T11:21:37+00:00",
+            "description": "Discover a list of some famous and best Odisha dishes you can taste, like Khichdi, Chungdi Malai, Macha Ghanta.Dalma and much more.",
+            "breadcrumb": {
+              "@id": "https://crownindianwindang.com.au/what-are-the-best-odisha-dishes-to-try-out/#breadcrumb"
+            },
+            "inLanguage": "en-US",
+            "potentialAction": [
+              {
+                "@type": "ReadAction",
+                "target": [
+                  "https://crownindianwindang.com.au/what-are-the-best-odisha-dishes-to-try-out/"
+                ]
+              }
+            ]
+          },
+          {
+            "@type": "ImageObject",
+            "inLanguage": "en-US",
+            "@id": "https://crownindianwindang.com.au/what-are-the-best-odisha-dishes-to-try-out/#primaryimage",
+            "url": "https://crownindianwindang.com.au/wp-content/uploads/2026/08/ChatGPT-Image-Aug-29-2026-04_50_18-PM.png",
+            "contentUrl": "https://crownindianwindang.com.au/wp-content/uploads/2026/08/ChatGPT-Image-Aug-29-2026-04_50_18-PM.png",
+            "width": 1672,
+            "height": 941,
+            "caption": "A selection of authentic Odisha dishes including rice pudding, curry, and seafood, showcasing rich flavors and vibrant colors."
+          },
+          {
+            "@type": "BreadcrumbList",
+            "@id": "https://crownindianwindang.com.au/what-are-the-best-odisha-dishes-to-try-out/#breadcrumb",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://crownindianwindang.com.au/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "What Are The Best Odisha Dishes To Try Out? "
+              }
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://crownindianwindang.com.au/#website",
+            "url": "https://crownindianwindang.com.au/",
+            "name": "Crown Indian Cuisine Windang",
+            "description": "",
+            "publisher": {
+              "@id": "https://crownindianwindang.com.au/#organization"
+            },
+            "potentialAction": [
+              {
+                "@type": "SearchAction",
+                "target": {
+                  "@type": "EntryPoint",
+                  "urlTemplate": "https://crownindianwindang.com.au/?s={search_term_string}"
+                },
+                "query-input": {
+                  "@type": "PropertyValueSpecification",
+                  "valueRequired": true,
+                  "valueName": "search_term_string"
+                }
+              }
+            ],
+            "inLanguage": "en-US"
+          },
+          {
+            "@type": "Organization",
+            "@id": "https://crownindianwindang.com.au/#organization",
+            "name": "Crown Indian Cuisine Windang",
+            "url": "https://crownindianwindang.com.au/",
+            "logo": {
+              "@type": "ImageObject",
+              "inLanguage": "en-US",
+              "@id": "https://crownindianwindang.com.au/#/schema/logo/image/",
+              "url": "https://crownindianwindang.com.au/wp-content/uploads/2025/09/whislod.png",
+              "contentUrl": "https://crownindianwindang.com.au/wp-content/uploads/2025/09/whislod.png",
+              "width": 280,
+              "height": 160,
+              "caption": "Crown Indian Cuisine Windang"
+            },
+            "image": {
+              "@id": "https://crownindianwindang.com.au/#/schema/logo/image/"
+            },
+            "sameAs": [
+              "https://www.facebook.com/crownindianwindang",
+              "https://www.instagram.com/crownindianwindang/",
+              "https://www.youtube.com/@CrownIndianWindang"
+            ]
+          },
+          {
+            "@type": "Person",
+            "@id": "https://crownindianwindang.com.au/#/schema/person/58afb82a2d5e4fcf8664652c3e50338d",
+            "name": "admin",
+            "image": {
+              "@type": "ImageObject",
+              "inLanguage": "en-US",
+              "@id": "https://crownindianwindang.com.au/wp-content/litespeed/avatar/36d01b5a7e6c9204a34bcf2fa1a4d3e2.jpg?ver=1797706579",
+              "url": "https://crownindianwindang.com.au/wp-content/litespeed/avatar/36d01b5a7e6c9204a34bcf2fa1a4d3e2.jpg?ver=1797706579",
+              "contentUrl": "https://crownindianwindang.com.au/wp-content/litespeed/avatar/36d01b5a7e6c9204a34bcf2fa1a4d3e2.jpg?ver=1797706579",
+              "caption": "admin"
+            },
+            "sameAs": [
+              "https://mittalforgings.in/crown02"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "yoastHeadJson": {
+    "title": "Some top Odisha dishes to try out at Crown Indian Cuisine",
+    "description": "Discover a list of some famous and best Odisha dishes you can taste, like Khichdi, Chungdi Malai, Macha Ghanta.Dalma and much more.",
+    "robots": {
+      "index": "index",
+      "follow": "follow",
+      "max-snippet": "max-snippet:-1",
+      "max-image-preview": "max-image-preview:large",
+      "max-video-preview": "max-video-preview:-1"
+    },
+    "canonical": "https://crownindianwindang.com.au/what-are-the-best-odisha-dishes-to-try-out/",
+    "og_locale": "en_US",
+    "og_type": "article",
+    "og_title": "Some top Odisha dishes to try out at Crown Indian Cuisine",
+    "og_description": "Discover a list of some famous and best Odisha dishes you can taste, like Khichdi, Chungdi Malai, Macha Ghanta.Dalma and much more.",
+    "og_url": "https://crownindianwindang.com.au/what-are-the-best-odisha-dishes-to-try-out/",
+    "og_site_name": "Crown Indian Cuisine Windang",
+    "article_publisher": "https://www.facebook.com/crownindianwindang",
+    "article_published_time": "2026-08-29T11:21:36+00:00",
+    "article_modified_time": "2026-08-29T11:21:37+00:00",
+    "og_image": [
+      {
+        "width": 1024,
+        "height": 576,
+        "url": "https://crownindianwindang.com.au/wp-content/uploads/2026/08/ChatGPT-Image-Aug-29-2026-04_50_18-PM-1024x576.png",
+        "type": "image/png"
+      }
+    ],
+    "author": "admin",
+    "twitter_card": "summary_large_image",
+    "twitter_misc": {
+      "Written by": "admin",
+      "Est. reading time": "3 minutes"
+    },
+    "schema": {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Article",
+          "@id": "https://crownindianwindang.com.au/what-are-the-best-odisha-dishes-to-try-out/#article",
+          "isPartOf": {
+            "@id": "https://crownindianwindang.com.au/what-are-the-best-odisha-dishes-to-try-out/"
+          },
+          "author": {
+            "name": "admin",
+            "@id": "https://crownindianwindang.com.au/#/schema/person/58afb82a2d5e4fcf8664652c3e50338d"
+          },
+          "headline": "What Are The Best Odisha Dishes To Try Out? ",
+          "datePublished": "2026-08-29T11:21:36+00:00",
+          "dateModified": "2026-08-29T11:21:37+00:00",
+          "mainEntityOfPage": {
+            "@id": "https://crownindianwindang.com.au/what-are-the-best-odisha-dishes-to-try-out/"
+          },
+          "wordCount": 628,
+          "commentCount": 0,
+          "publisher": {
+            "@id": "https://crownindianwindang.com.au/#organization"
+          },
+          "image": {
+            "@id": "https://crownindianwindang.com.au/what-are-the-best-odisha-dishes-to-try-out/#primaryimage"
+          },
+          "thumbnailUrl": "https://crownindianwindang.com.au/wp-content/uploads/2026/08/ChatGPT-Image-Aug-29-2026-04_50_18-PM.png",
+          "keywords": [
+            "indian food"
+          ],
+          "articleSection": [
+            "Indian Food"
+          ],
+          "inLanguage": "en-US",
+          "potentialAction": [
+            {
+              "@type": "CommentAction",
+              "name": "Comment",
+              "target": [
+                "https://crownindianwindang.com.au/what-are-the-best-odisha-dishes-to-try-out/#respond"
+              ]
+            }
+          ]
+        },
+        {
+          "@type": "WebPage",
+          "@id": "https://crownindianwindang.com.au/what-are-the-best-odisha-dishes-to-try-out/",
+          "url": "https://crownindianwindang.com.au/what-are-the-best-odisha-dishes-to-try-out/",
+          "name": "Some top Odisha dishes to try out at Crown Indian Cuisine",
+          "isPartOf": {
+            "@id": "https://crownindianwindang.com.au/#website"
+          },
+          "primaryImageOfPage": {
+            "@id": "https://crownindianwindang.com.au/what-are-the-best-odisha-dishes-to-try-out/#primaryimage"
+          },
+          "image": {
+            "@id": "https://crownindianwindang.com.au/what-are-the-best-odisha-dishes-to-try-out/#primaryimage"
+          },
+          "thumbnailUrl": "https://crownindianwindang.com.au/wp-content/uploads/2026/08/ChatGPT-Image-Aug-29-2026-04_50_18-PM.png",
+          "datePublished": "2026-08-29T11:21:36+00:00",
+          "dateModified": "2026-08-29T11:21:37+00:00",
+          "description": "Discover a list of some famous and best Odisha dishes you can taste, like Khichdi, Chungdi Malai, Macha Ghanta.Dalma and much more.",
+          "breadcrumb": {
+            "@id": "https://crownindianwindang.com.au/what-are-the-best-odisha-dishes-to-try-out/#breadcrumb"
+          },
+          "inLanguage": "en-US",
+          "potentialAction": [
+            {
+              "@type": "ReadAction",
+              "target": [
+                "https://crownindianwindang.com.au/what-are-the-best-odisha-dishes-to-try-out/"
+              ]
+            }
+          ]
+        },
+        {
+          "@type": "ImageObject",
+          "inLanguage": "en-US",
+          "@id": "https://crownindianwindang.com.au/what-are-the-best-odisha-dishes-to-try-out/#primaryimage",
+          "url": "https://crownindianwindang.com.au/wp-content/uploads/2026/08/ChatGPT-Image-Aug-29-2026-04_50_18-PM.png",
+          "contentUrl": "https://crownindianwindang.com.au/wp-content/uploads/2026/08/ChatGPT-Image-Aug-29-2026-04_50_18-PM.png",
+          "width": 1672,
+          "height": 941,
+          "caption": "A selection of authentic Odisha dishes including rice pudding, curry, and seafood, showcasing rich flavors and vibrant colors."
+        },
+        {
+          "@type": "BreadcrumbList",
+          "@id": "https://crownindianwindang.com.au/what-are-the-best-odisha-dishes-to-try-out/#breadcrumb",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://crownindianwindang.com.au/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "What Are The Best Odisha Dishes To Try Out? "
+            }
+          ]
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://crownindianwindang.com.au/#website",
+          "url": "https://crownindianwindang.com.au/",
+          "name": "Crown Indian Cuisine Windang",
+          "description": "",
+          "publisher": {
+            "@id": "https://crownindianwindang.com.au/#organization"
+          },
+          "potentialAction": [
+            {
+              "@type": "SearchAction",
+              "target": {
+                "@type": "EntryPoint",
+                "urlTemplate": "https://crownindianwindang.com.au/?s={search_term_string}"
+              },
+              "query-input": {
+                "@type": "PropertyValueSpecification",
+                "valueRequired": true,
+                "valueName": "search_term_string"
+              }
+            }
+          ],
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "Organization",
+          "@id": "https://crownindianwindang.com.au/#organization",
+          "name": "Crown Indian Cuisine Windang",
+          "url": "https://crownindianwindang.com.au/",
+          "logo": {
+            "@type": "ImageObject",
+            "inLanguage": "en-US",
+            "@id": "https://crownindianwindang.com.au/#/schema/logo/image/",
+            "url": "https://crownindianwindang.com.au/wp-content/uploads/2025/09/whislod.png",
+            "contentUrl": "https://crownindianwindang.com.au/wp-content/uploads/2025/09/whislod.png",
+            "width": 280,
+            "height": 160,
+            "caption": "Crown Indian Cuisine Windang"
+          },
+          "image": {
+            "@id": "https://crownindianwindang.com.au/#/schema/logo/image/"
+          },
+          "sameAs": [
+            "https://www.facebook.com/crownindianwindang",
+            "https://www.instagram.com/crownindianwindang/",
+            "https://www.youtube.com/@CrownIndianWindang"
+          ]
+        },
+        {
+          "@type": "Person",
+          "@id": "https://crownindianwindang.com.au/#/schema/person/58afb82a2d5e4fcf8664652c3e50338d",
+          "name": "admin",
+          "image": {
+            "@type": "ImageObject",
+            "inLanguage": "en-US",
+            "@id": "https://crownindianwindang.com.au/wp-content/litespeed/avatar/36d01b5a7e6c9204a34bcf2fa1a4d3e2.jpg?ver=1797706579",
+            "url": "https://crownindianwindang.com.au/wp-content/litespeed/avatar/36d01b5a7e6c9204a34bcf2fa1a4d3e2.jpg?ver=1797706579",
+            "contentUrl": "https://crownindianwindang.com.au/wp-content/litespeed/avatar/36d01b5a7e6c9204a34bcf2fa1a4d3e2.jpg?ver=1797706579",
+            "caption": "admin"
+          },
+          "sameAs": [
+            "https://mittalforgings.in/crown02"
+          ]
+        }
+      ]
+    }
+  },
+  "headings": [
+    {
+      "level": "h2",
+      "text": "Contact Us"
+    },
+    {
+      "level": "h1",
+      "text": "What Are The Best Odisha Dishes To Try Out?"
+    },
+    {
+      "level": "h2",
+      "text": "Khicede"
+    },
+    {
+      "level": "h2",
+      "text": "Chungdi Malai"
+    },
+    {
+      "level": "h2",
+      "text": "Macha Ghanta"
+    },
+    {
+      "level": "h2",
+      "text": "Dalma"
+    },
+    {
+      "level": "h2",
+      "text": "Pakhala Bhata"
+    },
+    {
+      "level": "h3",
+      "text": "Conclusion"
+    },
+    {
+      "level": "h3",
+      "text": "FAQ’s"
+    }
+  ],
+  "content": {
+    "wpRenderedHtml": "\n<p class=\"wp-block-paragraph\">India&#8217;s diversification of food never ceases to be amazing. Indian cuisine has a variety of dishes that are based on regional culture and traditions, and one of the most cherished Indian cuisine is the Odisha cuisine. The Odishan cuisine is enjoyed for its milk flavoring and use of indigenous ingredients, which makes it healthy and wholesome. They do not rely on heavy oils or processed ingredients, which makes them rich in nutrition. This blog provides a list of Odishan dishes that you can explore.&nbsp;</p>\n\n\n\n<h2 class=\"wp-block-heading\"><strong>Khicede&nbsp;</strong></h2>\n\n\n\n<p class=\"wp-block-paragraph\">The beauty of Odisha cuisine is in how some dishes have significance in religion and tradition, and Khicede is one of those dishes. This is a highly cherished dish that is mostly enjoyed during festival seasons and is valued as a food offering in the temple. This is a dish of rice cooked with lentils and is flavored with pure cow&#8217;s ghee, turmeric, ginger and cumin, just to mention a few.&nbsp;</p>\n\n\n\n<h2 class=\"wp-block-heading\"><strong>Chungdi Malai</strong></h2>\n\n\n\n<p class=\"wp-block-paragraph\">This is one of Odisha&#8217;s seafood specialties, known as Chungdi Malai, which is a creamy, mild prawn and coconut milk dish. It is mostly loved because of the perfect blend of the cream and prawns. The dish is slightly spiced to create a faintly sweet and savory flavour with the addition of ginger, turmeric, cumin and chilli. It is mostly served with steamed rice or flatbreads.&nbsp;</p>\n\n\n\n<h2 class=\"wp-block-heading\"><strong>Macha Ghanta</strong></h2>\n\n\n\n<p class=\"wp-block-paragraph\">This is a rich dish made from a range of ingredients. It is a dish that is made from fried fish with various vegetables. This hearty dish uses some specific fish that is cooked together with vegetables like raw banana, pumpkin, yam and potatoes as well as lentils and to add some flavoring, the dish has cumin, coriander, cumin, chilli, garlic and mustard oil. It is mostly enjoyed during festivals and is served with rice.&nbsp;</p>\n\n\n\n<h2 class=\"wp-block-heading\"><strong>Dalma&nbsp;</strong></h2>\n\n\n\n<p class=\"wp-block-paragraph\">If you enjoy a hearty stew, then Dalma is the one to try out. This is a traditional stew that has a combination of lentils and seasonal vegetables. It is both rich in nutrients and wholesome, making it ideal for daily home meals to enjoy. The dish is flavoured with mild aromatic spices, which offer a nutty and smoky flavour, and the gravy is thick. It is enjoyed with flatbreads or steamed rice.&nbsp;</p>\n\n\n\n<h2 class=\"wp-block-heading\"><strong>Pakhala Bhata</strong></h2>\n\n\n\n<p class=\"wp-block-paragraph\">It is a delightful traditional dish that is prepared from rice and fermented water. The preparation of this dish is simple, but the flavours are satisfying, and it is mostly enjoyed during summer seasons. You can enjoy different types of pakhala such as Basi Pakhala, Saji Pakhala and dahi Pakhala. It can be served alone or with some side dishes like Aloo Bharta, Badi Chura, Baja and Sagi Baja.&nbsp;</p>\n\n\n\n<h3 class=\"wp-block-heading\"><strong>Conclusion&nbsp;</strong></h3>\n\n\n\n<p class=\"wp-block-paragraph\">These are just a few of Odisha cuisines that one can try. You can enjoy both vegetarian and non-vegetarian dishes; the flavoring is mild and mostly cooked based on one&#8217;s preference. Having tasted a range of Odisha&#8217;s hearty and wholesome dishes at <a href=\"https://crownindianwindang.com.au/\">Crown Indian Cuisine</a>, Mr Sandeep and his chefs created a delightful <a href=\"https://crownindianwindang.com.au/our-menu/\">menu</a> of Odisha dishes so that you can explore a range of dishes and have a taste of something unique. </p>\n\n\n\n<h3 class=\"wp-block-heading\"><strong>FAQ&#8217;s</strong></h3>\n\n\n\n<p class=\"wp-block-paragraph\"><strong>What is Pakhala Bharta made of?</strong></p>\n\n\n\n<p class=\"wp-block-paragraph\">It is made of cooked rice soaked in water and left to ferment. It is also seasoned with spices such as cumin, ginger and curry leaves.&nbsp;</p>\n\n\n\n<p class=\"wp-block-paragraph\"><strong>What type of fish is used for the Macha Gahanta?</strong></p>\n\n\n\n<p class=\"wp-block-paragraph\">The main types of fish used in this dish are Rohu, Catla or Khainga.&nbsp;</p>\n\n\n\n<p class=\"wp-block-paragraph\"><strong>How is the Khicede dish served?&nbsp;</strong></p>\n\n\n\n<p class=\"wp-block-paragraph\">This dish is served hot with melted ghee on top of it, with some lentils, dahi, or Achar.</p>\n",
+    "liveMainHtml": "<div class=\"elementor-element elementor-element-2b4230e e-flex e-con-boxed e-con e-parent\" data-id=\"2b4230e\" data-element_type=\"container\" data-settings=\"{&quot;background_background&quot;:&quot;classic&quot;}\"><div class=\"e-con-inner\"></div></div><div class=\"elementor-element elementor-element-4c99c263 e-flex e-con-boxed e-con e-parent\" data-id=\"4c99c263\" data-element_type=\"container\"><div class=\"e-con-inner\"><div class=\"elementor-element elementor-element-33cb3df e-con-full e-flex e-con e-child\" data-id=\"33cb3df\" data-element_type=\"container\"><div class=\"elementor-element elementor-element-f9fb667 e-con-full e-flex e-con e-child\" data-id=\"f9fb667\" data-element_type=\"container\"><div class=\"elementor-element elementor-element-2cbc1b4d e-con-full e-flex e-con e-child\" data-id=\"2cbc1b4d\" data-element_type=\"container\" data-settings=\"{&quot;background_background&quot;:&quot;classic&quot;}\"><div class=\"elementor-element elementor-element-4da18246 elementor-widget elementor-widget-heading\" data-id=\"4da18246\" data-element_type=\"widget\" data-widget_type=\"heading.default\"><h2 class=\"elementor-heading-title elementor-size-default\">Contact Us</h2></div><div class=\"elementor-element elementor-element-7a55fac7 elementor-widget elementor-widget-shortcode\" data-id=\"7a55fac7\" data-element_type=\"widget\" data-widget_type=\"shortcode.default\"><div class=\"elementor-shortcode\"><div class=\"wpcf7 no-js\" id=\"wpcf7-f388-p1759-o1\" lang=\"en-US\" dir=\"ltr\" data-wpcf7-id=\"388\"><div class=\"screen-reader-response\"><p role=\"status\" aria-live=\"polite\" aria-atomic=\"true\"></p><ul></ul></div><form action=\"/what-are-the-best-odisha-dishes-to-try-out/#wpcf7-f388-p1759-o1\" method=\"post\" class=\"wpcf7-form init\" aria-label=\"Contact form\" novalidate=\"novalidate\" data-status=\"init\"><fieldset class=\"hidden-fields-container\"><input type=\"hidden\" name=\"_wpcf7\" value=\"388\"><input type=\"hidden\" name=\"_wpcf7_version\" value=\"6.1.5\"><input type=\"hidden\" name=\"_wpcf7_locale\" value=\"en_US\"><input type=\"hidden\" name=\"_wpcf7_unit_tag\" value=\"wpcf7-f388-p1759-o1\"><input type=\"hidden\" name=\"_wpcf7_container_post\" value=\"1759\"><input type=\"hidden\" name=\"_wpcf7_posted_data_hash\" value=\"\"><input type=\"hidden\" name=\"_wpcf7_recaptcha_response\" value=\"\"></fieldset><div class=\"bsm-1\"><div class=\"bsm-2\"><p><label> <span class=\"wpcf7-form-control-wrap\" data-name=\"text-822\"><input size=\"40\" maxlength=\"400\" class=\"wpcf7-form-control wpcf7-text wpcf7-validates-as-required\" aria-required=\"true\" aria-invalid=\"false\" placeholder=\"Enter your name\" value=\"\" type=\"text\" name=\"text-822\"></span> </label></p></div><div class=\"bsm-2\"><p><label><span class=\"wpcf7-form-control-wrap\" data-name=\"email-115\"><input size=\"40\" maxlength=\"400\" class=\"wpcf7-form-control wpcf7-email wpcf7-validates-as-required wpcf7-text wpcf7-validates-as-email\" aria-required=\"true\" aria-invalid=\"false\" placeholder=\"Enter your email\" value=\"\" type=\"email\" name=\"email-115\"></span></label></p></div></div><div class=\"bsm-3\"><p><label> <span class=\"wpcf7-form-control-wrap\" data-name=\"tel-318\"><input size=\"40\" maxlength=\"400\" class=\"wpcf7-form-control wpcf7-tel wpcf7-validates-as-required wpcf7-text wpcf7-validates-as-tel\" aria-required=\"true\" aria-invalid=\"false\" placeholder=\"Enter your phone number\" value=\"\" type=\"tel\" name=\"tel-318\"></span> </label></p></div><div class=\"bsm-3\"><p><label><span class=\"wpcf7-form-control-wrap\" data-name=\"textarea-157\"><textarea cols=\"40\" rows=\"10\" maxlength=\"2000\" class=\"wpcf7-form-control wpcf7-textarea wpcf7-validates-as-required\" aria-required=\"true\" aria-invalid=\"false\" placeholder=\"Type you message here...\" name=\"textarea-157\"></textarea></span></label></p></div><p><input class=\"wpcf7-form-control wpcf7-submit has-spinner\" type=\"submit\" value=\"Submit\"></p><input type=\"hidden\" class=\"wpcf7-pum\" value=\"{&quot;closepopup&quot;:false,&quot;closedelay&quot;:0,&quot;openpopup&quot;:false,&quot;openpopup_id&quot;:0}\"><div class=\"wpcf7-response-output\" aria-hidden=\"true\"></div></form></div></div></div></div></div><div class=\"elementor-element elementor-element-4e200391 e-con-full e-flex e-con e-child\" data-id=\"4e200391\" data-element_type=\"container\"><div class=\"elementor-element elementor-element-b89ebdf elementor-widget elementor-widget-theme-post-featured-image elementor-widget-image\" data-id=\"b89ebdf\" data-element_type=\"widget\" data-widget_type=\"theme-post-featured-image.default\">\n<img src=\"https://crownindianwindang.com.au/wp-content/uploads/2026/08/ChatGPT-Image-Aug-29-2026-04_50_18-PM.png\" loading=\"lazy\" alt=\"Assorted traditional Odisha dishes served in bowls with spices and herbs.\" class=\"attachment-full size-full wp-image-1760\" height=\"941\" data-sizes=\"(max-width: 1672px) 100vw, 1672px\" width=\"1672\" srcset=\"https://crownindianwindang.com.au/wp-content/uploads/2026/08/ChatGPT-Image-Aug-29-2026-04_50_18-PM.png, https://crownindianwindang.com.au/wp-content/uploads/2026/08/ChatGPT-Image-Aug-29-2026-04_50_18-PM-300x169.png, https://crownindianwindang.com.au/wp-content/uploads/2026/08/ChatGPT-Image-Aug-29-2026-04_50_18-PM-1024x576.png, https://crownindianwindang.com.au/wp-content/uploads/2026/08/ChatGPT-Image-Aug-29-2026-04_50_18-PM-768x432.png, https://crownindianwindang.com.au/wp-content/uploads/2026/08/ChatGPT-Image-Aug-29-2026-04_50_18-PM-1536x864.png\"></div><div class=\"elementor-element elementor-element-14c91e3 elementor-widget elementor-widget-theme-post-title elementor-page-title elementor-widget-heading\" data-id=\"14c91e3\" data-element_type=\"widget\" data-widget_type=\"theme-post-title.default\"><h1 class=\"elementor-heading-title elementor-size-default\">What Are The Best Odisha Dishes To Try Out?&nbsp;</h1></div><div class=\"elementor-element elementor-element-f0f5293 elementor-widget elementor-widget-theme-post-content\" data-id=\"f0f5293\" data-element_type=\"widget\" data-widget_type=\"theme-post-content.default\"><div class=\"post-views content-post post-1759 entry-meta pvc-container pvc-views load-static\" data-pvc-metric=\"views\" data-pvc-type=\"post\" data-pvc-id=\"1759\" data-pvc-period=\"total\" data-pvc-server-formatted=\"true\"><span class=\"pvc-icon\" aria-hidden=\"true\"></span> <span class=\"post-views-label pvc-label\">Views:</span> <span class=\"post-views-count pvc-count\">54</span></div><p class=\"wp-block-paragraph\">India’s diversification of food never ceases to be amazing. Indian cuisine has a variety of dishes that are based on regional culture and traditions, and one of the most cherished Indian cuisine is the Odisha cuisine. The Odishan cuisine is enjoyed for its milk flavoring and use of indigenous ingredients, which makes it healthy and wholesome. They do not rely on heavy oils or processed ingredients, which makes them rich in nutrition. This blog provides a list of Odishan dishes that you can explore.&nbsp;</p><h2 class=\"wp-block-heading\"><strong>Khicede&nbsp;</strong></h2><p class=\"wp-block-paragraph\">The beauty of Odisha cuisine is in how some dishes have significance in religion and tradition, and Khicede is one of those dishes. This is a highly cherished dish that is mostly enjoyed during festival seasons and is valued as a food offering in the temple. This is a dish of rice cooked with lentils and is flavored with pure cow’s ghee, turmeric, ginger and cumin, just to mention a few.&nbsp;</p><h2 class=\"wp-block-heading\"><strong>Chungdi Malai</strong></h2><p class=\"wp-block-paragraph\">This is one of Odisha’s seafood specialties, known as Chungdi Malai, which is a creamy, mild prawn and coconut milk dish. It is mostly loved because of the perfect blend of the cream and prawns. The dish is slightly spiced to create a faintly sweet and savory flavour with the addition of ginger, turmeric, cumin and chilli. It is mostly served with steamed rice or flatbreads.&nbsp;</p><h2 class=\"wp-block-heading\"><strong>Macha Ghanta</strong></h2><p class=\"wp-block-paragraph\">This is a rich dish made from a range of ingredients. It is a dish that is made from fried fish with various vegetables. This hearty dish uses some specific fish that is cooked together with vegetables like raw banana, pumpkin, yam and potatoes as well as lentils and to add some flavoring, the dish has cumin, coriander, cumin, chilli, garlic and mustard oil. It is mostly enjoyed during festivals and is served with rice.&nbsp;</p><h2 class=\"wp-block-heading\"><strong>Dalma&nbsp;</strong></h2><p class=\"wp-block-paragraph\">If you enjoy a hearty stew, then Dalma is the one to try out. This is a traditional stew that has a combination of lentils and seasonal vegetables. It is both rich in nutrients and wholesome, making it ideal for daily home meals to enjoy. The dish is flavoured with mild aromatic spices, which offer a nutty and smoky flavour, and the gravy is thick. It is enjoyed with flatbreads or steamed rice.&nbsp;</p><h2 class=\"wp-block-heading\"><strong>Pakhala Bhata</strong></h2><p class=\"wp-block-paragraph\">It is a delightful traditional dish that is prepared from rice and fermented water. The preparation of this dish is simple, but the flavours are satisfying, and it is mostly enjoyed during summer seasons. You can enjoy different types of pakhala such as Basi Pakhala, Saji Pakhala and dahi Pakhala. It can be served alone or with some side dishes like Aloo Bharta, Badi Chura, Baja and Sagi Baja.&nbsp;</p><h3 class=\"wp-block-heading\"><strong>Conclusion&nbsp;</strong></h3><p class=\"wp-block-paragraph\">These are just a few of Odisha cuisines that one can try. You can enjoy both vegetarian and non-vegetarian dishes; the flavoring is mild and mostly cooked based on one’s preference. Having tasted a range of Odisha’s hearty and wholesome dishes at <a href=\"https://crownindianwindang.com.au/\">Crown Indian Cuisine</a>, Mr Sandeep and his chefs created a delightful <a href=\"https://crownindianwindang.com.au/our-menu/\">menu</a> of Odisha dishes so that you can explore a range of dishes and have a taste of something unique.&nbsp;</p><h3 class=\"wp-block-heading\"><strong>FAQ’s</strong></h3><p class=\"wp-block-paragraph\"><strong>What is Pakhala Bharta made of?</strong></p><p class=\"wp-block-paragraph\">It is made of cooked rice soaked in water and left to ferment. It is also seasoned with spices such as cumin, ginger and curry leaves.&nbsp;</p><p class=\"wp-block-paragraph\"><strong>What type of fish is used for the Macha Gahanta?</strong></p><p class=\"wp-block-paragraph\">The main types of fish used in this dish are Rohu, Catla or Khainga.&nbsp;</p><p class=\"wp-block-paragraph\"><strong>How is the Khicede dish served?&nbsp;</strong></p><p class=\"wp-block-paragraph\">This dish is served hot with melted ghee on top of it, with some lentils, dahi, or Achar.</p></div></div></div></div></div>",
+    "markdown": "India’s diversification of food never ceases to be amazing. Indian cuisine has a variety of dishes that are based on regional culture and traditions, and one of the most cherished Indian cuisine is the Odisha cuisine. The Odishan cuisine is enjoyed for its milk flavoring and use of indigenous ingredients, which makes it healthy and wholesome. They do not rely on heavy oils or processed ingredients, which makes them rich in nutrition. This blog provides a list of Odishan dishes that you can explore. \n\n## **Khicede** \n\nThe beauty of Odisha cuisine is in how some dishes have significance in religion and tradition, and Khicede is one of those dishes. This is a highly cherished dish that is mostly enjoyed during festival seasons and is valued as a food offering in the temple. This is a dish of rice cooked with lentils and is flavored with pure cow’s ghee, turmeric, ginger and cumin, just to mention a few. \n\n## **Chungdi Malai**\n\nThis is one of Odisha’s seafood specialties, known as Chungdi Malai, which is a creamy, mild prawn and coconut milk dish. It is mostly loved because of the perfect blend of the cream and prawns. The dish is slightly spiced to create a faintly sweet and savory flavour with the addition of ginger, turmeric, cumin and chilli. It is mostly served with steamed rice or flatbreads. \n\n## **Macha Ghanta**\n\nThis is a rich dish made from a range of ingredients. It is a dish that is made from fried fish with various vegetables. This hearty dish uses some specific fish that is cooked together with vegetables like raw banana, pumpkin, yam and potatoes as well as lentils and to add some flavoring, the dish has cumin, coriander, cumin, chilli, garlic and mustard oil. It is mostly enjoyed during festivals and is served with rice. \n\n## **Dalma** \n\nIf you enjoy a hearty stew, then Dalma is the one to try out. This is a traditional stew that has a combination of lentils and seasonal vegetables. It is both rich in nutrients and wholesome, making it ideal for daily home meals to enjoy. The dish is flavoured with mild aromatic spices, which offer a nutty and smoky flavour, and the gravy is thick. It is enjoyed with flatbreads or steamed rice. \n\n## **Pakhala Bhata**\n\nIt is a delightful traditional dish that is prepared from rice and fermented water. The preparation of this dish is simple, but the flavours are satisfying, and it is mostly enjoyed during summer seasons. You can enjoy different types of pakhala such as Basi Pakhala, Saji Pakhala and dahi Pakhala. It can be served alone or with some side dishes like Aloo Bharta, Badi Chura, Baja and Sagi Baja. \n\n### **Conclusion** \n\nThese are just a few of Odisha cuisines that one can try. You can enjoy both vegetarian and non-vegetarian dishes; the flavoring is mild and mostly cooked based on one’s preference. Having tasted a range of Odisha’s hearty and wholesome dishes at [Crown Indian Cuisine](https://crownindianwindang.com.au/), Mr Sandeep and his chefs created a delightful [menu](https://crownindianwindang.com.au/our-menu/) of Odisha dishes so that you can explore a range of dishes and have a taste of something unique. \n\n### **FAQ’s**\n\n**What is Pakhala Bharta made of?**\n\nIt is made of cooked rice soaked in water and left to ferment. It is also seasoned with spices such as cumin, ginger and curry leaves. \n\n**What type of fish is used for the Macha Gahanta?**\n\nThe main types of fish used in this dish are Rohu, Catla or Khainga. \n\n**How is the Khicede dish served?** \n\nThis dish is served hot with melted ghee on top of it, with some lentils, dahi, or Achar.",
+    "plainText": "India’s diversification of food never ceases to be amazing. Indian cuisine has a variety of dishes that are based on regional culture and traditions, and one of the most cherished Indian cuisine is the Odisha cuisine. The Odishan cuisine is enjoyed for its milk flavoring and use of indigenous ingredients, which makes it healthy and wholesome. They do not rely on heavy oils or processed ingredients, which makes them rich in nutrition. This blog provides a list of Odishan dishes that you can explore. Khicede The beauty of Odisha cuisine is in how some dishes have significance in religion and tradition, and Khicede is one of those dishes. This is a highly cherished dish that is mostly enjoyed during festival seasons and is valued as a food offering in the temple. This is a dish of rice cooked with lentils and is flavored with pure cow’s ghee, turmeric, ginger and cumin, just to mention a few. Chungdi Malai This is one of Odisha’s seafood specialties, known as Chungdi Malai, which is a creamy, mild prawn and coconut milk dish. It is mostly loved because of the perfect blend of the cream and prawns. The dish is slightly spiced to create a faintly sweet and savory flavour with the addition of ginger, turmeric, cumin and chilli. It is mostly served with steamed rice or flatbreads. Macha Ghanta This is a rich dish made from a range of ingredients. It is a dish that is made from fried fish with various vegetables. This hearty dish uses some specific fish that is cooked together with vegetables like raw banana, pumpkin, yam and potatoes as well as lentils and to add some flavoring, the dish has cumin, coriander, cumin, chilli, garlic and mustard oil. It is mostly enjoyed during festivals and is served with rice. Dalma If you enjoy a hearty stew, then Dalma is the one to try out. This is a traditional stew that has a combination of lentils and seasonal vegetables. It is both rich in nutrients and wholesome, making it ideal for daily home meals to enjoy. The dish is flavoured with mild aromatic spices, which offer a nutty and smoky flavour, and the gravy is thick. It is enjoyed with flatbreads or steamed rice. Pakhala Bhata It is a delightful traditional dish that is prepared from rice and fermented water. The preparation of this dish is simple, but the flavours are satisfying, and it is mostly enjoyed during summer seasons. You can enjoy different types of pakhala such as Basi Pakhala, Saji Pakhala and dahi Pakhala. It can be served alone or with some side dishes like Aloo Bharta, Badi Chura, Baja and Sagi Baja. Conclusion These are just a few of Odisha cuisines that one can try. You can enjoy both vegetarian and non-vegetarian dishes; the flavoring is mild and mostly cooked based on one’s preference. Having tasted a range of Odisha’s hearty and wholesome dishes at Crown Indian Cuisine, Mr Sandeep and his chefs created a delightful menu of Odisha dishes so that you can explore a range of dishes and have a taste of something unique. FAQ’s What is Pakhala Bharta made of? It is made of cooked rice soaked in water and left to ferment. It is also seasoned with spices such as cumin, ginger and curry leaves. What type of fish is used for the Macha Gahanta? The main types of fish used in this dish are Rohu, Catla or Khainga. How is the Khicede dish served? This dish is served hot with melted ghee on top of it, with some lentils, dahi, or Achar."
+  },
+  "mediaUsed": [
+    {
+      "url": "https://crownindianwindang.com.au/wp-content/uploads/2025/09/crom.png",
+      "kind": "img-lazy",
+      "alt": "alt=\"logo1\"",
+      "width": "280",
+      "height": "160"
+    },
+    {
+      "url": "https://crownindianwindang.com.au/wp-content/uploads/2026/08/ChatGPT-Image-Aug-29-2026-04_50_18-PM.png",
+      "kind": "img-lazy",
+      "alt": "Assorted traditional Odisha dishes served in bowls with spices and herbs.",
+      "width": "1672",
+      "height": "941"
+    },
+    {
+      "url": "https://crownindianwindang.com.au/wp-content/uploads/2026/08/ChatGPT-Image-Aug-29-2026-04_50_18-PM-300x169.png",
+      "kind": "srcset",
+      "alt": "Assorted traditional Odisha dishes served in bowls with spices and herbs."
+    },
+    {
+      "url": "https://crownindianwindang.com.au/wp-content/uploads/2026/08/ChatGPT-Image-Aug-29-2026-04_50_18-PM-1024x576.png",
+      "kind": "srcset",
+      "alt": "Assorted traditional Odisha dishes served in bowls with spices and herbs."
+    },
+    {
+      "url": "https://crownindianwindang.com.au/wp-content/uploads/2026/08/ChatGPT-Image-Aug-29-2026-04_50_18-PM-768x432.png",
+      "kind": "srcset",
+      "alt": "Assorted traditional Odisha dishes served in bowls with spices and herbs."
+    },
+    {
+      "url": "https://crownindianwindang.com.au/wp-content/uploads/2026/08/ChatGPT-Image-Aug-29-2026-04_50_18-PM-1536x864.png",
+      "kind": "srcset",
+      "alt": "Assorted traditional Odisha dishes served in bowls with spices and herbs."
+    },
+    {
+      "url": "https://crownindianwindang.com.au/wp-content/uploads/2025/09/whislod.png",
+      "kind": "img-lazy",
+      "alt": "alt=\"logo2\"",
+      "width": "280",
+      "height": "160"
+    },
+    {
+      "url": "https://crownindianwindang.com.au/wp-content/uploads/2026/10/WhatsApp-Image-2026-10-23-at-4.52.25-PM-2-819x1024.jpeg",
+      "kind": "img-lazy",
+      "alt": "Crown Indian Cuisine Windang closed sign due to rush.",
+      "width": "819",
+      "height": "1024"
+    },
+    {
+      "url": "https://crownindianwindang.com.au/wp-content/uploads/2026/10/WhatsApp-Image-2026-10-23-at-4.52.25-PM-2-240x300.jpeg",
+      "kind": "srcset",
+      "alt": "Crown Indian Cuisine Windang closed sign due to rush."
+    },
+    {
+      "url": "https://crownindianwindang.com.au/wp-content/uploads/2026/10/WhatsApp-Image-2026-10-23-at-4.52.25-PM-2-768x960.jpeg",
+      "kind": "srcset",
+      "alt": "Crown Indian Cuisine Windang closed sign due to rush."
+    },
+    {
+      "url": "https://crownindianwindang.com.au/wp-content/uploads/2026/10/WhatsApp-Image-2026-10-23-at-4.52.25-PM-2-1229x1536.jpeg",
+      "kind": "srcset",
+      "alt": "Crown Indian Cuisine Windang closed sign due to rush."
+    },
+    {
+      "url": "https://crownindianwindang.com.au/wp-content/uploads/2026/10/WhatsApp-Image-2026-10-23-at-4.52.25-PM-2.jpeg",
+      "kind": "srcset",
+      "alt": "Crown Indian Cuisine Windang closed sign due to rush."
+    },
+    {
+      "url": "https://crownindianwindang.com.au/wp-content/uploads/2025/09/favnew.png",
+      "kind": "meta-image"
+    }
+  ]
+}

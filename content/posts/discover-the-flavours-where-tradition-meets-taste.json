@@ -1,0 +1,533 @@
+{
+  "id": 1452,
+  "slug": "discover-the-flavours-where-tradition-meets-taste",
+  "route": "/discover-the-flavours-where-tradition-meets-taste/",
+  "url": "https://crownindianwindang.com.au/discover-the-flavours-where-tradition-meets-taste/",
+  "date": "2025-11-14T05:15:18",
+  "dateGmt": "2025-11-14T05:15:18",
+  "modified": "2026-05-22T06:56:45",
+  "modifiedGmt": "2026-05-22T06:56:45",
+  "wpTitle": "Discover the Flavours Where Tradition Meets Taste",
+  "excerptHtml": "<p>The moment you step into Crown India or visit their website, you&#8217;ll notice something unique. It is not just another curry house, this is a celebration of Indian cooking with warm hospitality, bold and a lot of flavours to discover What makes Crown India different is its commitment to delivering elegant dishes using fresh varieties [&hellip;]</p>\n",
+  "excerptText": "The moment you step into Crown India or visit their website, you’ll notice something unique. It is not just another curry house, this is a celebration of Indian cooking with warm hospitality, bold and a lot of flavours to discover What makes Crown India different is its commitment to delivering elegant dishes using fresh varieties […]",
+  "author": {
+    "id": 1,
+    "name": "admin",
+    "slug": "admin_79tmk8fe"
+  },
+  "categories": [
+    {
+      "id": 9,
+      "name": "Indian Food",
+      "slug": "indian-food"
+    }
+  ],
+  "tags": [],
+  "featuredImage": {
+    "id": 1696,
+    "url": "https://crownindianwindang.com.au/wp-content/uploads/2025/11/Brown-Elegant-Food-Menu-Banner-12.png",
+    "alt": "Delicious Indian dishes including curries, naan, and rice at Crown Indian Windang.",
+    "width": 1280,
+    "height": 720
+  },
+  "seo": {
+    "title": "Discover the Flavours Where Tradition Meets Taste | Authentic Culinary Experience - Crown Indian Cuisine Windang",
+    "canonical": "https://crownindianwindang.com.au/discover-the-flavours-where-tradition-meets-taste/",
+    "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+    "description": "Explore a world of flavours where tradition meets taste. Discover authentic dishes, rich culinary heritage, and unique food experiences that celebrate culture and craftsmanship.",
+    "meta": {
+      "viewport": "width=device-width, initial-scale=1",
+      "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+      "description": "Explore a world of flavours where tradition meets taste. Discover authentic dishes, rich culinary heritage, and unique food experiences that celebrate culture and craftsmanship.",
+      "author": "admin",
+      "generator": "Elementor 3.31.5; features: e_font_icon_svg, additional_custom_breakpoints, e_element_cache; settings: css_print_method-external, google_font-enabled, font_display-swap",
+      "msapplication-TileImage": "https://crownindianwindang.com.au/wp-content/uploads/2025/09/favnew.png"
+    },
+    "openGraph": {
+      "og:locale": "en_US",
+      "og:type": "article",
+      "og:title": "Discover the Flavours Where Tradition Meets Taste | Authentic Culinary Experience - Crown Indian Cuisine Windang",
+      "og:description": "Explore a world of flavours where tradition meets taste. Discover authentic dishes, rich culinary heritage, and unique food experiences that celebrate culture and craftsmanship.",
+      "og:url": "https://crownindianwindang.com.au/discover-the-flavours-where-tradition-meets-taste/",
+      "og:site_name": "Crown Indian Cuisine Windang",
+      "article:publisher": "https://www.facebook.com/crownindianwindang",
+      "article:published_time": "2025-11-14T05:15:18+00:00",
+      "article:modified_time": "2026-05-22T06:56:45+00:00",
+      "og:image": "https://crownindianwindang.com.au/wp-content/uploads/2025/11/Brown-Elegant-Food-Menu-Banner-12.png",
+      "og:image:width": "1280",
+      "og:image:height": "720",
+      "og:image:type": "image/png"
+    },
+    "twitter": {
+      "twitter:card": "summary_large_image",
+      "twitter:label1": "Written by",
+      "twitter:data1": "admin",
+      "twitter:label2": "Est. reading time",
+      "twitter:data2": "3 minutes"
+    },
+    "links": {
+      "canonical": "https://crownindianwindang.com.au/discover-the-flavours-where-tradition-meets-taste/",
+      "icon": [
+        "https://crownindianwindang.com.au/wp-content/uploads/2025/09/favnew.png",
+        "https://crownindianwindang.com.au/wp-content/uploads/2025/09/favnew.png"
+      ],
+      "apple-touch-icon": "https://crownindianwindang.com.au/wp-content/uploads/2025/09/favnew.png"
+    },
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "Article",
+            "@id": "https://crownindianwindang.com.au/discover-the-flavours-where-tradition-meets-taste/#article",
+            "isPartOf": {
+              "@id": "https://crownindianwindang.com.au/discover-the-flavours-where-tradition-meets-taste/"
+            },
+            "author": {
+              "name": "admin",
+              "@id": "https://crownindianwindang.com.au/#/schema/person/58afb82a2d5e4fcf8664652c3e50338d"
+            },
+            "headline": "Discover the Flavours Where Tradition Meets Taste",
+            "datePublished": "2025-11-14T05:15:18+00:00",
+            "dateModified": "2026-05-22T06:56:45+00:00",
+            "mainEntityOfPage": {
+              "@id": "https://crownindianwindang.com.au/discover-the-flavours-where-tradition-meets-taste/"
+            },
+            "wordCount": 597,
+            "commentCount": 0,
+            "publisher": {
+              "@id": "https://crownindianwindang.com.au/#organization"
+            },
+            "image": {
+              "@id": "https://crownindianwindang.com.au/discover-the-flavours-where-tradition-meets-taste/#primaryimage"
+            },
+            "thumbnailUrl": "https://crownindianwindang.com.au/wp-content/uploads/2025/11/Brown-Elegant-Food-Menu-Banner-12.png",
+            "articleSection": [
+              "Indian Food"
+            ],
+            "inLanguage": "en-US",
+            "potentialAction": [
+              {
+                "@type": "CommentAction",
+                "name": "Comment",
+                "target": [
+                  "https://crownindianwindang.com.au/discover-the-flavours-where-tradition-meets-taste/#respond"
+                ]
+              }
+            ]
+          },
+          {
+            "@type": "WebPage",
+            "@id": "https://crownindianwindang.com.au/discover-the-flavours-where-tradition-meets-taste/",
+            "url": "https://crownindianwindang.com.au/discover-the-flavours-where-tradition-meets-taste/",
+            "name": "Discover the Flavours Where Tradition Meets Taste | Authentic Culinary Experience - Crown Indian Cuisine Windang",
+            "isPartOf": {
+              "@id": "https://crownindianwindang.com.au/#website"
+            },
+            "primaryImageOfPage": {
+              "@id": "https://crownindianwindang.com.au/discover-the-flavours-where-tradition-meets-taste/#primaryimage"
+            },
+            "image": {
+              "@id": "https://crownindianwindang.com.au/discover-the-flavours-where-tradition-meets-taste/#primaryimage"
+            },
+            "thumbnailUrl": "https://crownindianwindang.com.au/wp-content/uploads/2025/11/Brown-Elegant-Food-Menu-Banner-12.png",
+            "datePublished": "2025-11-14T05:15:18+00:00",
+            "dateModified": "2026-05-22T06:56:45+00:00",
+            "description": "Explore a world of flavours where tradition meets taste. Discover authentic dishes, rich culinary heritage, and unique food experiences that celebrate culture and craftsmanship.",
+            "breadcrumb": {
+              "@id": "https://crownindianwindang.com.au/discover-the-flavours-where-tradition-meets-taste/#breadcrumb"
+            },
+            "inLanguage": "en-US",
+            "potentialAction": [
+              {
+                "@type": "ReadAction",
+                "target": [
+                  "https://crownindianwindang.com.au/discover-the-flavours-where-tradition-meets-taste/"
+                ]
+              }
+            ]
+          },
+          {
+            "@type": "ImageObject",
+            "inLanguage": "en-US",
+            "@id": "https://crownindianwindang.com.au/discover-the-flavours-where-tradition-meets-taste/#primaryimage",
+            "url": "https://crownindianwindang.com.au/wp-content/uploads/2025/11/Brown-Elegant-Food-Menu-Banner-12.png",
+            "contentUrl": "https://crownindianwindang.com.au/wp-content/uploads/2025/11/Brown-Elegant-Food-Menu-Banner-12.png",
+            "width": 1280,
+            "height": 720,
+            "caption": "Experience traditional Indian flavors with a variety of authentic dishes at Crown Indian Windang."
+          },
+          {
+            "@type": "BreadcrumbList",
+            "@id": "https://crownindianwindang.com.au/discover-the-flavours-where-tradition-meets-taste/#breadcrumb",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://crownindianwindang.com.au/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Discover the Flavours Where Tradition Meets Taste"
+              }
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://crownindianwindang.com.au/#website",
+            "url": "https://crownindianwindang.com.au/",
+            "name": "Crown Indian Cuisine Windang",
+            "description": "",
+            "publisher": {
+              "@id": "https://crownindianwindang.com.au/#organization"
+            },
+            "potentialAction": [
+              {
+                "@type": "SearchAction",
+                "target": {
+                  "@type": "EntryPoint",
+                  "urlTemplate": "https://crownindianwindang.com.au/?s={search_term_string}"
+                },
+                "query-input": {
+                  "@type": "PropertyValueSpecification",
+                  "valueRequired": true,
+                  "valueName": "search_term_string"
+                }
+              }
+            ],
+            "inLanguage": "en-US"
+          },
+          {
+            "@type": "Organization",
+            "@id": "https://crownindianwindang.com.au/#organization",
+            "name": "Crown Indian Cuisine Windang",
+            "url": "https://crownindianwindang.com.au/",
+            "logo": {
+              "@type": "ImageObject",
+              "inLanguage": "en-US",
+              "@id": "https://crownindianwindang.com.au/#/schema/logo/image/",
+              "url": "https://crownindianwindang.com.au/wp-content/uploads/2025/09/whislod.png",
+              "contentUrl": "https://crownindianwindang.com.au/wp-content/uploads/2025/09/whislod.png",
+              "width": 280,
+              "height": 160,
+              "caption": "Crown Indian Cuisine Windang"
+            },
+            "image": {
+              "@id": "https://crownindianwindang.com.au/#/schema/logo/image/"
+            },
+            "sameAs": [
+              "https://www.facebook.com/crownindianwindang",
+              "https://www.instagram.com/crownindianwindang/",
+              "https://www.youtube.com/@CrownIndianWindang"
+            ]
+          },
+          {
+            "@type": "Person",
+            "@id": "https://crownindianwindang.com.au/#/schema/person/58afb82a2d5e4fcf8664652c3e50338d",
+            "name": "admin",
+            "image": {
+              "@type": "ImageObject",
+              "inLanguage": "en-US",
+              "@id": "https://crownindianwindang.com.au/wp-content/litespeed/avatar/36d01b5a7e6c9204a34bcf2fa1a4d3e2.jpg?ver=1797706579",
+              "url": "https://crownindianwindang.com.au/wp-content/litespeed/avatar/36d01b5a7e6c9204a34bcf2fa1a4d3e2.jpg?ver=1797706579",
+              "contentUrl": "https://crownindianwindang.com.au/wp-content/litespeed/avatar/36d01b5a7e6c9204a34bcf2fa1a4d3e2.jpg?ver=1797706579",
+              "caption": "admin"
+            },
+            "sameAs": [
+              "https://mittalforgings.in/crown02"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "yoastHeadJson": {
+    "title": "Discover the Flavours Where Tradition Meets Taste | Authentic Culinary Experience - Crown Indian Cuisine Windang",
+    "description": "Explore a world of flavours where tradition meets taste. Discover authentic dishes, rich culinary heritage, and unique food experiences that celebrate culture and craftsmanship.",
+    "robots": {
+      "index": "index",
+      "follow": "follow",
+      "max-snippet": "max-snippet:-1",
+      "max-image-preview": "max-image-preview:large",
+      "max-video-preview": "max-video-preview:-1"
+    },
+    "canonical": "https://crownindianwindang.com.au/discover-the-flavours-where-tradition-meets-taste/",
+    "og_locale": "en_US",
+    "og_type": "article",
+    "og_title": "Discover the Flavours Where Tradition Meets Taste | Authentic Culinary Experience - Crown Indian Cuisine Windang",
+    "og_description": "Explore a world of flavours where tradition meets taste. Discover authentic dishes, rich culinary heritage, and unique food experiences that celebrate culture and craftsmanship.",
+    "og_url": "https://crownindianwindang.com.au/discover-the-flavours-where-tradition-meets-taste/",
+    "og_site_name": "Crown Indian Cuisine Windang",
+    "article_publisher": "https://www.facebook.com/crownindianwindang",
+    "article_published_time": "2025-11-14T05:15:18+00:00",
+    "article_modified_time": "2026-05-22T06:56:45+00:00",
+    "og_image": [
+      {
+        "width": 1280,
+        "height": 720,
+        "url": "https://crownindianwindang.com.au/wp-content/uploads/2025/11/Brown-Elegant-Food-Menu-Banner-12.png",
+        "type": "image/png"
+      }
+    ],
+    "author": "admin",
+    "twitter_card": "summary_large_image",
+    "twitter_misc": {
+      "Written by": "admin",
+      "Est. reading time": "3 minutes"
+    },
+    "schema": {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Article",
+          "@id": "https://crownindianwindang.com.au/discover-the-flavours-where-tradition-meets-taste/#article",
+          "isPartOf": {
+            "@id": "https://crownindianwindang.com.au/discover-the-flavours-where-tradition-meets-taste/"
+          },
+          "author": {
+            "name": "admin",
+            "@id": "https://crownindianwindang.com.au/#/schema/person/58afb82a2d5e4fcf8664652c3e50338d"
+          },
+          "headline": "Discover the Flavours Where Tradition Meets Taste",
+          "datePublished": "2025-11-14T05:15:18+00:00",
+          "dateModified": "2026-05-22T06:56:45+00:00",
+          "mainEntityOfPage": {
+            "@id": "https://crownindianwindang.com.au/discover-the-flavours-where-tradition-meets-taste/"
+          },
+          "wordCount": 597,
+          "commentCount": 0,
+          "publisher": {
+            "@id": "https://crownindianwindang.com.au/#organization"
+          },
+          "image": {
+            "@id": "https://crownindianwindang.com.au/discover-the-flavours-where-tradition-meets-taste/#primaryimage"
+          },
+          "thumbnailUrl": "https://crownindianwindang.com.au/wp-content/uploads/2025/11/Brown-Elegant-Food-Menu-Banner-12.png",
+          "articleSection": [
+            "Indian Food"
+          ],
+          "inLanguage": "en-US",
+          "potentialAction": [
+            {
+              "@type": "CommentAction",
+              "name": "Comment",
+              "target": [
+                "https://crownindianwindang.com.au/discover-the-flavours-where-tradition-meets-taste/#respond"
+              ]
+            }
+          ]
+        },
+        {
+          "@type": "WebPage",
+          "@id": "https://crownindianwindang.com.au/discover-the-flavours-where-tradition-meets-taste/",
+          "url": "https://crownindianwindang.com.au/discover-the-flavours-where-tradition-meets-taste/",
+          "name": "Discover the Flavours Where Tradition Meets Taste | Authentic Culinary Experience - Crown Indian Cuisine Windang",
+          "isPartOf": {
+            "@id": "https://crownindianwindang.com.au/#website"
+          },
+          "primaryImageOfPage": {
+            "@id": "https://crownindianwindang.com.au/discover-the-flavours-where-tradition-meets-taste/#primaryimage"
+          },
+          "image": {
+            "@id": "https://crownindianwindang.com.au/discover-the-flavours-where-tradition-meets-taste/#primaryimage"
+          },
+          "thumbnailUrl": "https://crownindianwindang.com.au/wp-content/uploads/2025/11/Brown-Elegant-Food-Menu-Banner-12.png",
+          "datePublished": "2025-11-14T05:15:18+00:00",
+          "dateModified": "2026-05-22T06:56:45+00:00",
+          "description": "Explore a world of flavours where tradition meets taste. Discover authentic dishes, rich culinary heritage, and unique food experiences that celebrate culture and craftsmanship.",
+          "breadcrumb": {
+            "@id": "https://crownindianwindang.com.au/discover-the-flavours-where-tradition-meets-taste/#breadcrumb"
+          },
+          "inLanguage": "en-US",
+          "potentialAction": [
+            {
+              "@type": "ReadAction",
+              "target": [
+                "https://crownindianwindang.com.au/discover-the-flavours-where-tradition-meets-taste/"
+              ]
+            }
+          ]
+        },
+        {
+          "@type": "ImageObject",
+          "inLanguage": "en-US",
+          "@id": "https://crownindianwindang.com.au/discover-the-flavours-where-tradition-meets-taste/#primaryimage",
+          "url": "https://crownindianwindang.com.au/wp-content/uploads/2025/11/Brown-Elegant-Food-Menu-Banner-12.png",
+          "contentUrl": "https://crownindianwindang.com.au/wp-content/uploads/2025/11/Brown-Elegant-Food-Menu-Banner-12.png",
+          "width": 1280,
+          "height": 720,
+          "caption": "Experience traditional Indian flavors with a variety of authentic dishes at Crown Indian Windang."
+        },
+        {
+          "@type": "BreadcrumbList",
+          "@id": "https://crownindianwindang.com.au/discover-the-flavours-where-tradition-meets-taste/#breadcrumb",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://crownindianwindang.com.au/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Discover the Flavours Where Tradition Meets Taste"
+            }
+          ]
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://crownindianwindang.com.au/#website",
+          "url": "https://crownindianwindang.com.au/",
+          "name": "Crown Indian Cuisine Windang",
+          "description": "",
+          "publisher": {
+            "@id": "https://crownindianwindang.com.au/#organization"
+          },
+          "potentialAction": [
+            {
+              "@type": "SearchAction",
+              "target": {
+                "@type": "EntryPoint",
+                "urlTemplate": "https://crownindianwindang.com.au/?s={search_term_string}"
+              },
+              "query-input": {
+                "@type": "PropertyValueSpecification",
+                "valueRequired": true,
+                "valueName": "search_term_string"
+              }
+            }
+          ],
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "Organization",
+          "@id": "https://crownindianwindang.com.au/#organization",
+          "name": "Crown Indian Cuisine Windang",
+          "url": "https://crownindianwindang.com.au/",
+          "logo": {
+            "@type": "ImageObject",
+            "inLanguage": "en-US",
+            "@id": "https://crownindianwindang.com.au/#/schema/logo/image/",
+            "url": "https://crownindianwindang.com.au/wp-content/uploads/2025/09/whislod.png",
+            "contentUrl": "https://crownindianwindang.com.au/wp-content/uploads/2025/09/whislod.png",
+            "width": 280,
+            "height": 160,
+            "caption": "Crown Indian Cuisine Windang"
+          },
+          "image": {
+            "@id": "https://crownindianwindang.com.au/#/schema/logo/image/"
+          },
+          "sameAs": [
+            "https://www.facebook.com/crownindianwindang",
+            "https://www.instagram.com/crownindianwindang/",
+            "https://www.youtube.com/@CrownIndianWindang"
+          ]
+        },
+        {
+          "@type": "Person",
+          "@id": "https://crownindianwindang.com.au/#/schema/person/58afb82a2d5e4fcf8664652c3e50338d",
+          "name": "admin",
+          "image": {
+            "@type": "ImageObject",
+            "inLanguage": "en-US",
+            "@id": "https://crownindianwindang.com.au/wp-content/litespeed/avatar/36d01b5a7e6c9204a34bcf2fa1a4d3e2.jpg?ver=1797706579",
+            "url": "https://crownindianwindang.com.au/wp-content/litespeed/avatar/36d01b5a7e6c9204a34bcf2fa1a4d3e2.jpg?ver=1797706579",
+            "contentUrl": "https://crownindianwindang.com.au/wp-content/litespeed/avatar/36d01b5a7e6c9204a34bcf2fa1a4d3e2.jpg?ver=1797706579",
+            "caption": "admin"
+          },
+          "sameAs": [
+            "https://mittalforgings.in/crown02"
+          ]
+        }
+      ]
+    }
+  },
+  "headings": [
+    {
+      "level": "h2",
+      "text": "Contact Us"
+    },
+    {
+      "level": "h1",
+      "text": "Discover the Flavours Where Tradition Meets Taste"
+    }
+  ],
+  "content": {
+    "wpRenderedHtml": "\n<p class=\"wp-block-paragraph\">The moment you step into Crown India or visit their website, you&#8217;ll notice something unique. It is not just another curry house, this is a celebration of Indian cooking with warm hospitality, bold and a lot of flavours to discover</p>\n\n\n\n<p class=\"wp-block-paragraph\">What makes Crown India different is its commitment to delivering elegant dishes using fresh varieties and providing both vegetarian and non-vegetarian choices. Their menu carefully balances the familiar ( think butter chicken naan bread with a surprising variety of less-familiar treasures you&#8217;ll want to try.</p>\n\n\n\n<p class=\"wp-block-paragraph\"><strong>From Comfort Classics to Hidden Gems</strong></p>\n\n\n\n<p class=\"wp-block-paragraph\">At Crown, you&#8217;ll get everything from the comforting favourites to adventurous regional plates. Here are some highlights:</p>\n\n\n\n<ul class=\"wp-block-list\">\n<li>Creamy, tomato-rich gravies with tender chicken or paneer.</li>\n\n\n\n<li>Fluffy naans, steamed basmati rice, and sides like papadums or mint chutney.</li>\n\n\n\n<li>Tandoori-oven specials, grilled kebabs, aromatic biryanis</li>\n</ul>\n\n\n\n<p class=\"wp-block-paragraph\"><strong>Unique dishes worth discovering</strong></p>\n\n\n\n<p class=\"wp-block-paragraph\">Drawing inspiration from the vast landscape of Indian cuisine, dishes beyond the usual take centre stage, for example, conventional spices and regional tools give rise to delights you may not have tried before. These provide rich, textured flavours that upgrade the meal. (Food features such as &#8220;lesser-known dishes from India you must try&#8221; highlight how Indian cuisine has so much more to provide than the usual staples.)</p>\n\n\n\n<p class=\"wp-block-paragraph\"><strong>Why is it important&nbsp;</strong></p>\n\n\n\n<p class=\"wp-block-paragraph\">By discovering dishes outside the familiar curry box, you&#8217;ll deliver a deeper experience, taste the regional diversity, you&#8217;ll be involved with various spice profiles, and you&#8217;ll explore new favourites you&#8217;ll remember.</p>\n\n\n\n<p class=\"wp-block-paragraph\"><strong>Experience &amp; atmosphere</strong></p>\n\n\n\n<ul class=\"wp-block-list\">\n<li>Dining at Crown Indian (whether onsite or via takeaway/delivery) is crafted to be more than just eating; it&#8217;s about enjoyment.</li>\n\n\n\n<li>The interior shows warmth and welcoming hospitality: inviting lighting, comfortable seating, and an atmosphere where you can relax with family or friends.</li>\n\n\n\n<li>Their takeaway and delivery service is smooth: online ordering, clear menus, and timely service help when you&#8217;re dining at home.</li>\n\n\n\n<li>Whether you like mild or hot spice, the team accommodates your preference—so you&#8217;ll feel confident ordering things you&#8217;ve never tried.</li>\n</ul>\n\n\n\n<p class=\"wp-block-paragraph\"><strong>Try Delights from the Menu</strong></p>\n\n\n\n<p class=\"wp-block-paragraph\">Here are three recommended picks to explore. You’ll get a mix of comfort and discovery.</p>\n\n\n\n<ul class=\"wp-block-list\">\n<li>Warranty Curry : Start with something comfortable: a creamy chicken or paneer dish with just enough spice to awaken your palate.</li>\n\n\n\n<li>Regional Special : Choose a dish that leans into Indian regional flavour, maybe something less common on restaurant menus. This is your chance to explore.</li>\n\n\n\n<li>Street-Style/Chaat-Style Starter :These light, flavour-packed starters bring in tang, crunch, and freshness; perfect to share and begin the meal.</li>\n</ul>\n\n\n\n<p class=\"wp-block-paragraph\"><strong>Reason Why Crown Indian on top</strong></p>\n\n\n\n<ul class=\"wp-block-list\">\n<li>Genuineness &amp; Arrangement : Many places offer the usual Indian staples, but Crown Indian steps beyond that. The menu spans vegetarian &amp; non-vegetarian, familiar &amp; adventurous.</li>\n\n\n\n<li>Client-oriented: even when you like mild, medium or hot spice; whether you’re vegetarian or love rich meaty dishes: they’ve got you.</li>\n\n\n\n<li>Solace, + managing: The surroundings, the service, the menu—all suggest thoughtfulness. You’re not just eating: you’re dining with purpose.</li>\n</ul>\n\n\n\n<p class=\"wp-block-paragraph\"><strong>Conclusion</strong></p>\n\n\n\n<p class=\"wp-block-paragraph\">This is when even if you&#8217;re a loyal fan of Indian cooking or new to its deeper layers, Crown Indian offers something compelling. It’s not just about the famous dishes that everyone knows; it’s also about discovery. After enjoying the safe comfort of a classic dish, treat yourself to something new and let your taste buds travel. So next time you’re looking for an unforgettable Indian meal, be it dine-in or delivery, consider Crown Indian. Let your senses discover, your palate expand, and your dining experience delight.</p>\n",
+    "liveMainHtml": "<div class=\"elementor-element elementor-element-2b4230e e-flex e-con-boxed e-con e-parent\" data-id=\"2b4230e\" data-element_type=\"container\" data-settings=\"{&quot;background_background&quot;:&quot;classic&quot;}\"><div class=\"e-con-inner\"></div></div><div class=\"elementor-element elementor-element-4c99c263 e-flex e-con-boxed e-con e-parent\" data-id=\"4c99c263\" data-element_type=\"container\"><div class=\"e-con-inner\"><div class=\"elementor-element elementor-element-33cb3df e-con-full e-flex e-con e-child\" data-id=\"33cb3df\" data-element_type=\"container\"><div class=\"elementor-element elementor-element-f9fb667 e-con-full e-flex e-con e-child\" data-id=\"f9fb667\" data-element_type=\"container\"><div class=\"elementor-element elementor-element-2cbc1b4d e-con-full e-flex e-con e-child\" data-id=\"2cbc1b4d\" data-element_type=\"container\" data-settings=\"{&quot;background_background&quot;:&quot;classic&quot;}\"><div class=\"elementor-element elementor-element-4da18246 elementor-widget elementor-widget-heading\" data-id=\"4da18246\" data-element_type=\"widget\" data-widget_type=\"heading.default\"><h2 class=\"elementor-heading-title elementor-size-default\">Contact Us</h2></div><div class=\"elementor-element elementor-element-7a55fac7 elementor-widget elementor-widget-shortcode\" data-id=\"7a55fac7\" data-element_type=\"widget\" data-widget_type=\"shortcode.default\"><div class=\"elementor-shortcode\"><div class=\"wpcf7 no-js\" id=\"wpcf7-f388-p1452-o1\" lang=\"en-US\" dir=\"ltr\" data-wpcf7-id=\"388\"><div class=\"screen-reader-response\"><p role=\"status\" aria-live=\"polite\" aria-atomic=\"true\"></p><ul></ul></div><form action=\"/discover-the-flavours-where-tradition-meets-taste/#wpcf7-f388-p1452-o1\" method=\"post\" class=\"wpcf7-form init\" aria-label=\"Contact form\" novalidate=\"novalidate\" data-status=\"init\"><fieldset class=\"hidden-fields-container\"><input type=\"hidden\" name=\"_wpcf7\" value=\"388\"><input type=\"hidden\" name=\"_wpcf7_version\" value=\"6.1.5\"><input type=\"hidden\" name=\"_wpcf7_locale\" value=\"en_US\"><input type=\"hidden\" name=\"_wpcf7_unit_tag\" value=\"wpcf7-f388-p1452-o1\"><input type=\"hidden\" name=\"_wpcf7_container_post\" value=\"1452\"><input type=\"hidden\" name=\"_wpcf7_posted_data_hash\" value=\"\"><input type=\"hidden\" name=\"_wpcf7_recaptcha_response\" value=\"\"></fieldset><div class=\"bsm-1\"><div class=\"bsm-2\"><p><label> <span class=\"wpcf7-form-control-wrap\" data-name=\"text-822\"><input size=\"40\" maxlength=\"400\" class=\"wpcf7-form-control wpcf7-text wpcf7-validates-as-required\" aria-required=\"true\" aria-invalid=\"false\" placeholder=\"Enter your name\" value=\"\" type=\"text\" name=\"text-822\"></span> </label></p></div><div class=\"bsm-2\"><p><label><span class=\"wpcf7-form-control-wrap\" data-name=\"email-115\"><input size=\"40\" maxlength=\"400\" class=\"wpcf7-form-control wpcf7-email wpcf7-validates-as-required wpcf7-text wpcf7-validates-as-email\" aria-required=\"true\" aria-invalid=\"false\" placeholder=\"Enter your email\" value=\"\" type=\"email\" name=\"email-115\"></span></label></p></div></div><div class=\"bsm-3\"><p><label> <span class=\"wpcf7-form-control-wrap\" data-name=\"tel-318\"><input size=\"40\" maxlength=\"400\" class=\"wpcf7-form-control wpcf7-tel wpcf7-validates-as-required wpcf7-text wpcf7-validates-as-tel\" aria-required=\"true\" aria-invalid=\"false\" placeholder=\"Enter your phone number\" value=\"\" type=\"tel\" name=\"tel-318\"></span> </label></p></div><div class=\"bsm-3\"><p><label><span class=\"wpcf7-form-control-wrap\" data-name=\"textarea-157\"><textarea cols=\"40\" rows=\"10\" maxlength=\"2000\" class=\"wpcf7-form-control wpcf7-textarea wpcf7-validates-as-required\" aria-required=\"true\" aria-invalid=\"false\" placeholder=\"Type you message here...\" name=\"textarea-157\"></textarea></span></label></p></div><p><input class=\"wpcf7-form-control wpcf7-submit has-spinner\" type=\"submit\" value=\"Submit\"></p><input type=\"hidden\" class=\"wpcf7-pum\" value=\"{&quot;closepopup&quot;:false,&quot;closedelay&quot;:0,&quot;openpopup&quot;:false,&quot;openpopup_id&quot;:0}\"><div class=\"wpcf7-response-output\" aria-hidden=\"true\"></div></form></div></div></div></div></div><div class=\"elementor-element elementor-element-4e200391 e-con-full e-flex e-con e-child\" data-id=\"4e200391\" data-element_type=\"container\"><div class=\"elementor-element elementor-element-b89ebdf elementor-widget elementor-widget-theme-post-featured-image elementor-widget-image\" data-id=\"b89ebdf\" data-element_type=\"widget\" data-widget_type=\"theme-post-featured-image.default\">\n<img src=\"https://crownindianwindang.com.au/wp-content/uploads/2025/11/Brown-Elegant-Food-Menu-Banner-12.png\" loading=\"lazy\" alt=\"Delicious Indian dishes including curries, naan, and rice at Crown Indian Windang.\" class=\"attachment-full size-full wp-image-1696\" height=\"720\" data-sizes=\"(max-width: 1280px) 100vw, 1280px\" width=\"1280\" srcset=\"https://crownindianwindang.com.au/wp-content/uploads/2025/11/Brown-Elegant-Food-Menu-Banner-12.png, https://crownindianwindang.com.au/wp-content/uploads/2025/11/Brown-Elegant-Food-Menu-Banner-12-300x169.png, https://crownindianwindang.com.au/wp-content/uploads/2025/11/Brown-Elegant-Food-Menu-Banner-12-1024x576.png, https://crownindianwindang.com.au/wp-content/uploads/2025/11/Brown-Elegant-Food-Menu-Banner-12-768x432.png\"></div><div class=\"elementor-element elementor-element-14c91e3 elementor-widget elementor-widget-theme-post-title elementor-page-title elementor-widget-heading\" data-id=\"14c91e3\" data-element_type=\"widget\" data-widget_type=\"theme-post-title.default\"><h1 class=\"elementor-heading-title elementor-size-default\">Discover the Flavours Where Tradition Meets Taste</h1></div><div class=\"elementor-element elementor-element-f0f5293 elementor-widget elementor-widget-theme-post-content\" data-id=\"f0f5293\" data-element_type=\"widget\" data-widget_type=\"theme-post-content.default\"><div class=\"post-views content-post post-1452 entry-meta pvc-container pvc-views load-static\" data-pvc-metric=\"views\" data-pvc-type=\"post\" data-pvc-id=\"1452\" data-pvc-period=\"total\" data-pvc-server-formatted=\"true\"><span class=\"pvc-icon\" aria-hidden=\"true\"></span> <span class=\"post-views-label pvc-label\">Views:</span> <span class=\"post-views-count pvc-count\">27</span></div><p class=\"wp-block-paragraph\">The moment you step into Crown India or visit their website, you’ll notice something unique. It is not just another curry house, this is a celebration of Indian cooking with warm hospitality, bold and a lot of flavours to discover</p><p class=\"wp-block-paragraph\">What makes Crown India different is its commitment to delivering elegant dishes using fresh varieties and providing both vegetarian and non-vegetarian choices. Their menu carefully balances the familiar ( think butter chicken naan bread with a surprising variety of less-familiar treasures you’ll want to try.</p><p class=\"wp-block-paragraph\"><strong>From Comfort Classics to Hidden Gems</strong></p><p class=\"wp-block-paragraph\">At Crown, you’ll get everything from the comforting favourites to adventurous regional plates. Here are some highlights:</p><ul class=\"wp-block-list\"><li>Creamy, tomato-rich gravies with tender chicken or paneer.</li><li>Fluffy naans, steamed basmati rice, and sides like papadums or mint chutney.</li><li>Tandoori-oven specials, grilled kebabs, aromatic biryanis</li></ul><p class=\"wp-block-paragraph\"><strong>Unique dishes worth discovering</strong></p><p class=\"wp-block-paragraph\">Drawing inspiration from the vast landscape of Indian cuisine, dishes beyond the usual take centre stage, for example, conventional spices and regional tools give rise to delights you may not have tried before. These provide rich, textured flavours that upgrade the meal. (Food features such as “lesser-known dishes from India you must try” highlight how Indian cuisine has so much more to provide than the usual staples.)</p><p class=\"wp-block-paragraph\"><strong>Why is it important&nbsp;</strong></p><p class=\"wp-block-paragraph\">By discovering dishes outside the familiar curry box, you’ll deliver a deeper experience, taste the regional diversity, you’ll be involved with various spice profiles, and you’ll explore new favourites you’ll remember.</p><p class=\"wp-block-paragraph\"><strong>Experience &amp; atmosphere</strong></p><ul class=\"wp-block-list\"><li>Dining at Crown Indian (whether onsite or via takeaway/delivery) is crafted to be more than just eating; it’s about enjoyment.</li><li>The interior shows warmth and welcoming hospitality: inviting lighting, comfortable seating, and an atmosphere where you can relax with family or friends.</li><li>Their takeaway and delivery service is smooth: online ordering, clear menus, and timely service help when you’re dining at home.</li><li>Whether you like mild or hot spice, the team accommodates your preference—so you’ll feel confident ordering things you’ve never tried.</li></ul><p class=\"wp-block-paragraph\"><strong>Try Delights from the Menu</strong></p><p class=\"wp-block-paragraph\">Here are three recommended picks to explore. You’ll get a mix of comfort and discovery.</p><ul class=\"wp-block-list\"><li>Warranty Curry : Start with something comfortable: a creamy chicken or paneer dish with just enough spice to awaken your palate.</li><li>Regional Special : Choose a dish that leans into Indian regional flavour, maybe something less common on restaurant menus. This is your chance to explore.</li><li>Street-Style/Chaat-Style Starter :These light, flavour-packed starters bring in tang, crunch, and freshness; perfect to share and begin the meal.</li></ul><p class=\"wp-block-paragraph\"><strong>Reason Why Crown Indian on top</strong></p><ul class=\"wp-block-list\"><li>Genuineness &amp; Arrangement : Many places offer the usual Indian staples, but Crown Indian steps beyond that. The menu spans vegetarian &amp; non-vegetarian, familiar &amp; adventurous.</li><li>Client-oriented: even when you like mild, medium or hot spice; whether you’re vegetarian or love rich meaty dishes: they’ve got you.</li><li>Solace, + managing: The surroundings, the service, the menu—all suggest thoughtfulness. You’re not just eating: you’re dining with purpose.</li></ul><p class=\"wp-block-paragraph\"><strong>Conclusion</strong></p><p class=\"wp-block-paragraph\">This is when even if you’re a loyal fan of Indian cooking or new to its deeper layers, Crown Indian offers something compelling. It’s not just about the famous dishes that everyone knows; it’s also about discovery. After enjoying the safe comfort of a classic dish, treat yourself to something new and let your taste buds travel. So next time you’re looking for an unforgettable Indian meal, be it dine-in or delivery, consider Crown Indian. Let your senses discover, your palate expand, and your dining experience delight.</p></div></div></div></div></div>",
+    "markdown": "The moment you step into Crown India or visit their website, you’ll notice something unique. It is not just another curry house, this is a celebration of Indian cooking with warm hospitality, bold and a lot of flavours to discover\n\nWhat makes Crown India different is its commitment to delivering elegant dishes using fresh varieties and providing both vegetarian and non-vegetarian choices. Their menu carefully balances the familiar ( think butter chicken naan bread with a surprising variety of less-familiar treasures you’ll want to try.\n\n**From Comfort Classics to Hidden Gems**\n\nAt Crown, you’ll get everything from the comforting favourites to adventurous regional plates. Here are some highlights:\n\n-   Creamy, tomato-rich gravies with tender chicken or paneer.\n-   Fluffy naans, steamed basmati rice, and sides like papadums or mint chutney.\n-   Tandoori-oven specials, grilled kebabs, aromatic biryanis\n\n**Unique dishes worth discovering**\n\nDrawing inspiration from the vast landscape of Indian cuisine, dishes beyond the usual take centre stage, for example, conventional spices and regional tools give rise to delights you may not have tried before. These provide rich, textured flavours that upgrade the meal. (Food features such as “lesser-known dishes from India you must try” highlight how Indian cuisine has so much more to provide than the usual staples.)\n\n**Why is it important** \n\nBy discovering dishes outside the familiar curry box, you’ll deliver a deeper experience, taste the regional diversity, you’ll be involved with various spice profiles, and you’ll explore new favourites you’ll remember.\n\n**Experience & atmosphere**\n\n-   Dining at Crown Indian (whether onsite or via takeaway/delivery) is crafted to be more than just eating; it’s about enjoyment.\n-   The interior shows warmth and welcoming hospitality: inviting lighting, comfortable seating, and an atmosphere where you can relax with family or friends.\n-   Their takeaway and delivery service is smooth: online ordering, clear menus, and timely service help when you’re dining at home.\n-   Whether you like mild or hot spice, the team accommodates your preference—so you’ll feel confident ordering things you’ve never tried.\n\n**Try Delights from the Menu**\n\nHere are three recommended picks to explore. You’ll get a mix of comfort and discovery.\n\n-   Warranty Curry : Start with something comfortable: a creamy chicken or paneer dish with just enough spice to awaken your palate.\n-   Regional Special : Choose a dish that leans into Indian regional flavour, maybe something less common on restaurant menus. This is your chance to explore.\n-   Street-Style/Chaat-Style Starter :These light, flavour-packed starters bring in tang, crunch, and freshness; perfect to share and begin the meal.\n\n**Reason Why Crown Indian on top**\n\n-   Genuineness & Arrangement : Many places offer the usual Indian staples, but Crown Indian steps beyond that. The menu spans vegetarian & non-vegetarian, familiar & adventurous.\n-   Client-oriented: even when you like mild, medium or hot spice; whether you’re vegetarian or love rich meaty dishes: they’ve got you.\n-   Solace, + managing: The surroundings, the service, the menu—all suggest thoughtfulness. You’re not just eating: you’re dining with purpose.\n\n**Conclusion**\n\nThis is when even if you’re a loyal fan of Indian cooking or new to its deeper layers, Crown Indian offers something compelling. It’s not just about the famous dishes that everyone knows; it’s also about discovery. After enjoying the safe comfort of a classic dish, treat yourself to something new and let your taste buds travel. So next time you’re looking for an unforgettable Indian meal, be it dine-in or delivery, consider Crown Indian. Let your senses discover, your palate expand, and your dining experience delight.",
+    "plainText": "The moment you step into Crown India or visit their website, you’ll notice something unique. It is not just another curry house, this is a celebration of Indian cooking with warm hospitality, bold and a lot of flavours to discover What makes Crown India different is its commitment to delivering elegant dishes using fresh varieties and providing both vegetarian and non-vegetarian choices. Their menu carefully balances the familiar ( think butter chicken naan bread with a surprising variety of less-familiar treasures you’ll want to try. From Comfort Classics to Hidden Gems At Crown, you’ll get everything from the comforting favourites to adventurous regional plates. Here are some highlights: Creamy, tomato-rich gravies with tender chicken or paneer. Fluffy naans, steamed basmati rice, and sides like papadums or mint chutney. Tandoori-oven specials, grilled kebabs, aromatic biryanis Unique dishes worth discovering Drawing inspiration from the vast landscape of Indian cuisine, dishes beyond the usual take centre stage, for example, conventional spices and regional tools give rise to delights you may not have tried before. These provide rich, textured flavours that upgrade the meal. (Food features such as “lesser-known dishes from India you must try” highlight how Indian cuisine has so much more to provide than the usual staples.) Why is it important By discovering dishes outside the familiar curry box, you’ll deliver a deeper experience, taste the regional diversity, you’ll be involved with various spice profiles, and you’ll explore new favourites you’ll remember. Experience & atmosphere Dining at Crown Indian (whether onsite or via takeaway/delivery) is crafted to be more than just eating; it’s about enjoyment. The interior shows warmth and welcoming hospitality: inviting lighting, comfortable seating, and an atmosphere where you can relax with family or friends. Their takeaway and delivery service is smooth: online ordering, clear menus, and timely service help when you’re dining at home. Whether you like mild or hot spice, the team accommodates your preference—so you’ll feel confident ordering things you’ve never tried. Try Delights from the Menu Here are three recommended picks to explore. You’ll get a mix of comfort and discovery. Warranty Curry : Start with something comfortable: a creamy chicken or paneer dish with just enough spice to awaken your palate. Regional Special : Choose a dish that leans into Indian regional flavour, maybe something less common on restaurant menus. This is your chance to explore. Street-Style/Chaat-Style Starter :These light, flavour-packed starters bring in tang, crunch, and freshness; perfect to share and begin the meal. Reason Why Crown Indian on top Genuineness & Arrangement : Many places offer the usual Indian staples, but Crown Indian steps beyond that. The menu spans vegetarian & non-vegetarian, familiar & adventurous. Client-oriented: even when you like mild, medium or hot spice; whether you’re vegetarian or love rich meaty dishes: they’ve got you. Solace, + managing: The surroundings, the service, the menu—all suggest thoughtfulness. You’re not just eating: you’re dining with purpose. Conclusion This is when even if you’re a loyal fan of Indian cooking or new to its deeper layers, Crown Indian offers something compelling. It’s not just about the famous dishes that everyone knows; it’s also about discovery. After enjoying the safe comfort of a classic dish, treat yourself to something new and let your taste buds travel. So next time you’re looking for an unforgettable Indian meal, be it dine-in or delivery, consider Crown Indian. Let your senses discover, your palate expand, and your dining experience delight."
+  },
+  "mediaUsed": [
+    {
+      "url": "https://crownindianwindang.com.au/wp-content/uploads/2025/09/crom.png",
+      "kind": "img-lazy",
+      "alt": "alt=\"logo1\"",
+      "width": "280",
+      "height": "160"
+    },
+    {
+      "url": "https://crownindianwindang.com.au/wp-content/uploads/2025/11/Brown-Elegant-Food-Menu-Banner-12.png",
+      "kind": "img-lazy",
+      "alt": "Delicious Indian dishes including curries, naan, and rice at Crown Indian Windang.",
+      "width": "1280",
+      "height": "720"
+    },
+    {
+      "url": "https://crownindianwindang.com.au/wp-content/uploads/2025/11/Brown-Elegant-Food-Menu-Banner-12-300x169.png",
+      "kind": "srcset",
+      "alt": "Delicious Indian dishes including curries, naan, and rice at Crown Indian Windang."
+    },
+    {
+      "url": "https://crownindianwindang.com.au/wp-content/uploads/2025/11/Brown-Elegant-Food-Menu-Banner-12-1024x576.png",
+      "kind": "srcset",
+      "alt": "Delicious Indian dishes including curries, naan, and rice at Crown Indian Windang."
+    },
+    {
+      "url": "https://crownindianwindang.com.au/wp-content/uploads/2025/11/Brown-Elegant-Food-Menu-Banner-12-768x432.png",
+      "kind": "srcset",
+      "alt": "Delicious Indian dishes including curries, naan, and rice at Crown Indian Windang."
+    },
+    {
+      "url": "https://crownindianwindang.com.au/wp-content/uploads/2025/09/whislod.png",
+      "kind": "img-lazy",
+      "alt": "alt=\"logo2\"",
+      "width": "280",
+      "height": "160"
+    },
+    {
+      "url": "https://crownindianwindang.com.au/wp-content/uploads/2026/10/WhatsApp-Image-2026-10-23-at-4.52.25-PM-2-819x1024.jpeg",
+      "kind": "img-lazy",
+      "alt": "Crown Indian Cuisine Windang closed sign due to rush.",
+      "width": "819",
+      "height": "1024"
+    },
+    {
+      "url": "https://crownindianwindang.com.au/wp-content/uploads/2026/10/WhatsApp-Image-2026-10-23-at-4.52.25-PM-2-240x300.jpeg",
+      "kind": "srcset",
+      "alt": "Crown Indian Cuisine Windang closed sign due to rush."
+    },
+    {
+      "url": "https://crownindianwindang.com.au/wp-content/uploads/2026/10/WhatsApp-Image-2026-10-23-at-4.52.25-PM-2-768x960.jpeg",
+      "kind": "srcset",
+      "alt": "Crown Indian Cuisine Windang closed sign due to rush."
+    },
+    {
+      "url": "https://crownindianwindang.com.au/wp-content/uploads/2026/10/WhatsApp-Image-2026-10-23-at-4.52.25-PM-2-1229x1536.jpeg",
+      "kind": "srcset",
+      "alt": "Crown Indian Cuisine Windang closed sign due to rush."
+    },
+    {
+      "url": "https://crownindianwindang.com.au/wp-content/uploads/2026/10/WhatsApp-Image-2026-10-23-at-4.52.25-PM-2.jpeg",
+      "kind": "srcset",
+      "alt": "Crown Indian Cuisine Windang closed sign due to rush."
+    },
+    {
+      "url": "https://crownindianwindang.com.au/wp-content/uploads/2025/09/favnew.png",
+      "kind": "meta-image"
+    }
+  ]
+}

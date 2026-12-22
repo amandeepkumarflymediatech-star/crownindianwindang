@@ -1,0 +1,174 @@
+{
+  "offers": [
+    {
+      "id": "offer-1",
+      "title": "Special Offer 1",
+      "image": "/wp-content/uploads/2026/07/WhatsApp-Image-2026-07-22-at-7.56.13-AM.jpeg",
+      "alt": "Crown Indian Cuisine Windang Special Offer 1",
+      "active": true
+    },
+    {
+      "id": "offer-2",
+      "title": "Special Offer 2",
+      "image": "/wp-content/uploads/2026/04/WhatsApp-Image-2026-04-10-at-5.46.47-PM-1.jpeg",
+      "alt": "Crown Indian Cuisine Windang Special Offer 2",
+      "active": true
+    },
+    {
+      "id": "offer-3",
+      "title": "Special Offer 3",
+      "image": "/wp-content/uploads/2026/03/WhatsApp-Image-2026-03-19-at-3.31.30-PM-1.jpeg",
+      "alt": "Crown Indian Cuisine Windang Special Offer 3",
+      "active": true
+    },
+    {
+      "id": "offer-4",
+      "title": "Special Offer 4",
+      "image": "/wp-content/uploads/2026/03/WhatsApp-Image-2026-03-19-at-3.31.30-PM.jpeg",
+      "alt": "Crown Indian Cuisine Windang Special Offer 4",
+      "active": true
+    },
+    {
+      "id": "offer-5",
+      "title": "Special Offer 5",
+      "image": "/wp-content/uploads/2026/03/WhatsApp-Image-2026-03-19-at-3.31.31-PM-1.jpeg",
+      "alt": "Crown Indian Cuisine Windang Special Offer 5",
+      "active": true
+    },
+    {
+      "id": "offer-6",
+      "title": "Special Offer 6",
+      "image": "/wp-content/uploads/2026/03/WhatsApp-Image-2026-03-19-at-3.31.31-PM.jpeg",
+      "alt": "Crown Indian Cuisine Windang Special Offer 6",
+      "active": true
+    }
+  ],
+  "gallery": [
+    {
+      "id": "gallery-1",
+      "title": "Crown Dining Photo 1",
+      "image": "/wp-content/uploads/2025/10/WhatsApp-Image-2025-10-27-at-9.44.09-AM-1.jpeg",
+      "alt": "Crown Indian Cuisine Windang Gallery Photo 1"
+    },
+    {
+      "id": "gallery-2",
+      "title": "Crown Dining Photo 2",
+      "image": "/wp-content/uploads/2025/10/WhatsApp-Image-2025-10-27-at-9.44.09-AM-2.jpeg",
+      "alt": "Crown Indian Cuisine Windang Gallery Photo 2"
+    },
+    {
+      "id": "gallery-3",
+      "title": "Crown Dining Photo 3",
+      "image": "/wp-content/uploads/2025/10/WhatsApp-Image-2025-10-27-at-9.44.10-AM-1.jpeg",
+      "alt": "Crown Indian Cuisine Windang Gallery Photo 3"
+    },
+    {
+      "id": "gallery-4",
+      "title": "Crown Dining Photo 4",
+      "image": "/wp-content/uploads/2025/10/WhatsApp-Image-2025-10-27-at-9.44.10-AM-2.jpeg",
+      "alt": "Crown Indian Cuisine Windang Gallery Photo 4"
+    },
+    {
+      "id": "gallery-5",
+      "title": "Crown Dining Photo 5",
+      "image": "/wp-content/uploads/2025/10/WhatsApp-Image-2025-10-27-at-9.44.10-AM-3.jpeg",
+      "alt": "Crown Indian Cuisine Windang Gallery Photo 5"
+    },
+    {
+      "id": "gallery-6",
+      "title": "Crown Dining Photo 6",
+      "image": "/wp-content/uploads/2025/10/WhatsApp-Image-2025-10-27-at-9.44.11-AM-1-1.jpeg",
+      "alt": "Crown Indian Cuisine Windang Gallery Photo 6"
+    },
+    {
+      "id": "gallery-7",
+      "title": "Crown Dining Photo 7",
+      "image": "/wp-content/uploads/2025/10/WhatsApp-Image-2025-10-27-at-9.44.11-AM-2-1.jpeg",
+      "alt": "Crown Indian Cuisine Windang Gallery Photo 7"
+    },
+    {
+      "id": "gallery-8",
+      "title": "Crown Dining Photo 8",
+      "image": "/wp-content/uploads/2025/10/WhatsApp-Image-2025-10-27-at-9.44.11-AM-3.jpeg",
+      "alt": "Crown Indian Cuisine Windang Gallery Photo 8"
+    },
+    {
+      "id": "gallery-9",
+      "title": "Crown Dining Photo 9",
+      "image": "/wp-content/uploads/2025/10/WhatsApp-Image-2025-10-27-at-9.44.12-AM-1-1.jpeg",
+      "alt": "Crown Indian Cuisine Windang Gallery Photo 9"
+    },
+    {
+      "id": "gallery-10",
+      "title": "Crown Dining Photo 10",
+      "image": "/wp-content/uploads/2025/10/WhatsApp-Image-2025-10-27-at-9.44.12-AM-2-2.jpeg",
+      "alt": "Crown Indian Cuisine Windang Gallery Photo 10"
+    },
+    {
+      "id": "gallery-11",
+      "title": "Crown Dining Photo 11",
+      "image": "/wp-content/uploads/2025/10/WhatsApp-Image-2025-10-27-at-9.44.12-AM-3.jpeg",
+      "alt": "Crown Indian Cuisine Windang Gallery Photo 11"
+    },
+    {
+      "id": "gallery-12",
+      "title": "Crown Dining Photo 12",
+      "image": "/wp-content/uploads/2025/10/WhatsApp-Image-2025-10-27-at-9.44.13-AM-1-1.jpeg",
+      "alt": "Crown Indian Cuisine Windang Gallery Photo 12"
+    },
+    {
+      "id": "gallery-13",
+      "title": "Crown Dining Photo 13",
+      "image": "/wp-content/uploads/2025/10/WhatsApp-Image-2025-10-27-at-9.44.13-AM-2-1.jpeg",
+      "alt": "Crown Indian Cuisine Windang Gallery Photo 13"
+    },
+    {
+      "id": "gallery-14",
+      "title": "Crown Dining Photo 14",
+      "image": "/wp-content/uploads/2025/10/WhatsApp-Image-2025-10-27-at-9.44.13-AM-3.jpeg",
+      "alt": "Crown Indian Cuisine Windang Gallery Photo 14"
+    },
+    {
+      "id": "gallery-15",
+      "title": "Crown Dining Photo 15",
+      "image": "/wp-content/uploads/2025/10/WhatsApp-Image-2025-10-27-at-9.44.14-AM-1-1.jpeg",
+      "alt": "Crown Indian Cuisine Windang Gallery Photo 15"
+    },
+    {
+      "id": "gallery-16",
+      "title": "Crown Dining Photo 16",
+      "image": "/wp-content/uploads/2025/10/WhatsApp-Image-2025-10-27-at-9.44.14-AM-2.jpeg",
+      "alt": "Crown Indian Cuisine Windang Gallery Photo 16"
+    },
+    {
+      "id": "gallery-17",
+      "title": "Crown Dining Photo 17",
+      "image": "/wp-content/uploads/2025/10/WhatsApp-Image-2025-10-27-at-9.44.15-AM-1.jpeg",
+      "alt": "Crown Indian Cuisine Windang Gallery Photo 17"
+    },
+    {
+      "id": "gallery-18",
+      "title": "Crown Dining Photo 18",
+      "image": "/wp-content/uploads/2025/10/WhatsApp-Image-2025-10-27-at-9.44.15-AM-2.jpeg",
+      "alt": "Crown Indian Cuisine Windang Gallery Photo 18"
+    },
+    {
+      "id": "gallery-19",
+      "title": "Crown Dining Photo 19",
+      "image": "/wp-content/uploads/2025/10/WhatsApp-Image-2025-10-27-at-9.44.15-AM.jpeg",
+      "alt": "Crown Indian Cuisine Windang Gallery Photo 19"
+    },
+    {
+      "id": "gallery-20",
+      "title": "Crown Dining Photo 20",
+      "image": "/wp-content/uploads/2025/10/WhatsApp-Image-2025-10-27-at-9.44.16-AM-1.jpeg",
+      "alt": "Crown Indian Cuisine Windang Gallery Photo 20"
+    },
+    {
+      "id": "gallery-21",
+      "title": "Crown Dining Photo 21",
+      "image": "/wp-content/uploads/2025/10/WhatsApp-Image-2025-10-27-at-9.44.16-AM.jpeg",
+      "alt": "Crown Indian Cuisine Windang Gallery Photo 21"
+    }
+  ]
+}

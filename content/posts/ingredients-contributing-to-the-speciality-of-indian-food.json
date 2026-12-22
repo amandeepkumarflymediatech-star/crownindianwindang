@@ -1,0 +1,573 @@
+{
+  "id": 1226,
+  "slug": "ingredients-contributing-to-the-speciality-of-indian-food",
+  "route": "/ingredients-contributing-to-the-speciality-of-indian-food/",
+  "url": "https://crownindianwindang.com.au/ingredients-contributing-to-the-speciality-of-indian-food/",
+  "date": "2025-10-20T07:25:56",
+  "dateGmt": "2025-10-20T07:25:56",
+  "modified": "2025-11-13T07:45:37",
+  "modifiedGmt": "2025-11-13T07:45:37",
+  "wpTitle": "Ingredients Contributing to the Speciality of Indian Food",
+  "excerptHtml": "<p>Indian cuisine is the perfect blend of spices and aromatic flavours. Due to the addition of rich flavours, most of the individuals feel drawn towards its delectable taste. Such rich flavours come from the inclusion of different ingredients in each Indian dish. Those ingredients are responsible for making the whole Indian cuisine palatable and scrumptious [&hellip;]</p>\n",
+  "excerptText": "Indian cuisine is the perfect blend of spices and aromatic flavours. Due to the addition of rich flavours, most of the individuals feel drawn towards its delectable taste. Such rich flavours come from the inclusion of different ingredients in each Indian dish. Those ingredients are responsible for making the whole Indian cuisine palatable and scrumptious […]",
+  "author": {
+    "id": 1,
+    "name": "admin",
+    "slug": "admin_79tmk8fe"
+  },
+  "categories": [
+    {
+      "id": 9,
+      "name": "Indian Food",
+      "slug": "indian-food"
+    },
+    {
+      "id": 10,
+      "name": "Indian Restaurant",
+      "slug": "indian-restaurant"
+    }
+  ],
+  "tags": [
+    {
+      "id": 11,
+      "name": "best indian restaurant",
+      "slug": "best-indian-restaurant"
+    },
+    {
+      "id": 14,
+      "name": "best indian restaurant in Windang",
+      "slug": "best-indian-restaurant-in-windang"
+    },
+    {
+      "id": 13,
+      "name": "indian food",
+      "slug": "indian-food"
+    },
+    {
+      "id": 12,
+      "name": "indian restaurants",
+      "slug": "indian-restaurants"
+    }
+  ],
+  "featuredImage": {
+    "id": 1449,
+    "url": "https://crownindianwindang.com.au/wp-content/uploads/2025/10/Ingredients-Contributing-to-the-Speciality-of-Indian-Food.jpg",
+    "alt": "Ingredients Contributing to the Speciality of Indian Food",
+    "width": 1280,
+    "height": 720
+  },
+  "seo": {
+    "title": "How Spices and Herbs Define the Speciality of Indian Food",
+    "canonical": "https://crownindianwindang.com.au/ingredients-contributing-to-the-speciality-of-indian-food/",
+    "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+    "description": "Learn how traditional Indian ingredients like turmeric, cumin, and cardamom create the unforgettable flavors of Indian cuisine.",
+    "meta": {
+      "viewport": "width=device-width, initial-scale=1",
+      "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+      "description": "Learn how traditional Indian ingredients like turmeric, cumin, and cardamom create the unforgettable flavors of Indian cuisine.",
+      "author": "admin",
+      "generator": "Elementor 3.31.5; features: e_font_icon_svg, additional_custom_breakpoints, e_element_cache; settings: css_print_method-external, google_font-enabled, font_display-swap",
+      "msapplication-TileImage": "https://crownindianwindang.com.au/wp-content/uploads/2025/09/favnew.png"
+    },
+    "openGraph": {
+      "og:locale": "en_US",
+      "og:type": "article",
+      "og:title": "How Spices and Herbs Define the Speciality of Indian Food",
+      "og:description": "Learn how traditional Indian ingredients like turmeric, cumin, and cardamom create the unforgettable flavors of Indian cuisine.",
+      "og:url": "https://crownindianwindang.com.au/ingredients-contributing-to-the-speciality-of-indian-food/",
+      "og:site_name": "Crown Indian Cuisine Windang",
+      "article:publisher": "https://www.facebook.com/crownindianwindang",
+      "article:published_time": "2025-10-20T07:25:56+00:00",
+      "article:modified_time": "2025-11-13T07:45:37+00:00",
+      "og:image": "https://crownindianwindang.com.au/wp-content/uploads/2025/10/Ingredients-Contributing-to-the-Speciality-of-Indian-Food.jpg",
+      "og:image:width": "1280",
+      "og:image:height": "720",
+      "og:image:type": "image/jpeg"
+    },
+    "twitter": {
+      "twitter:card": "summary_large_image",
+      "twitter:label1": "Written by",
+      "twitter:data1": "admin",
+      "twitter:label2": "Est. reading time",
+      "twitter:data2": "3 minutes"
+    },
+    "links": {
+      "canonical": "https://crownindianwindang.com.au/ingredients-contributing-to-the-speciality-of-indian-food/",
+      "icon": [
+        "https://crownindianwindang.com.au/wp-content/uploads/2025/09/favnew.png",
+        "https://crownindianwindang.com.au/wp-content/uploads/2025/09/favnew.png"
+      ],
+      "apple-touch-icon": "https://crownindianwindang.com.au/wp-content/uploads/2025/09/favnew.png"
+    },
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "Article",
+            "@id": "https://crownindianwindang.com.au/ingredients-contributing-to-the-speciality-of-indian-food/#article",
+            "isPartOf": {
+              "@id": "https://crownindianwindang.com.au/ingredients-contributing-to-the-speciality-of-indian-food/"
+            },
+            "author": {
+              "name": "admin",
+              "@id": "https://crownindianwindang.com.au/#/schema/person/58afb82a2d5e4fcf8664652c3e50338d"
+            },
+            "headline": "Ingredients Contributing to the Speciality of Indian Food",
+            "datePublished": "2025-10-20T07:25:56+00:00",
+            "dateModified": "2025-11-13T07:45:37+00:00",
+            "mainEntityOfPage": {
+              "@id": "https://crownindianwindang.com.au/ingredients-contributing-to-the-speciality-of-indian-food/"
+            },
+            "wordCount": 642,
+            "commentCount": 0,
+            "publisher": {
+              "@id": "https://crownindianwindang.com.au/#organization"
+            },
+            "image": {
+              "@id": "https://crownindianwindang.com.au/ingredients-contributing-to-the-speciality-of-indian-food/#primaryimage"
+            },
+            "thumbnailUrl": "https://crownindianwindang.com.au/wp-content/uploads/2025/10/Ingredients-Contributing-to-the-Speciality-of-Indian-Food.jpg",
+            "keywords": [
+              "best indian restaurant",
+              "best indian restaurant in Windang",
+              "indian food",
+              "indian restaurants"
+            ],
+            "articleSection": [
+              "Indian Food",
+              "Indian Restaurant"
+            ],
+            "inLanguage": "en-US",
+            "potentialAction": [
+              {
+                "@type": "CommentAction",
+                "name": "Comment",
+                "target": [
+                  "https://crownindianwindang.com.au/ingredients-contributing-to-the-speciality-of-indian-food/#respond"
+                ]
+              }
+            ]
+          },
+          {
+            "@type": "WebPage",
+            "@id": "https://crownindianwindang.com.au/ingredients-contributing-to-the-speciality-of-indian-food/",
+            "url": "https://crownindianwindang.com.au/ingredients-contributing-to-the-speciality-of-indian-food/",
+            "name": "How Spices and Herbs Define the Speciality of Indian Food",
+            "isPartOf": {
+              "@id": "https://crownindianwindang.com.au/#website"
+            },
+            "primaryImageOfPage": {
+              "@id": "https://crownindianwindang.com.au/ingredients-contributing-to-the-speciality-of-indian-food/#primaryimage"
+            },
+            "image": {
+              "@id": "https://crownindianwindang.com.au/ingredients-contributing-to-the-speciality-of-indian-food/#primaryimage"
+            },
+            "thumbnailUrl": "https://crownindianwindang.com.au/wp-content/uploads/2025/10/Ingredients-Contributing-to-the-Speciality-of-Indian-Food.jpg",
+            "datePublished": "2025-10-20T07:25:56+00:00",
+            "dateModified": "2025-11-13T07:45:37+00:00",
+            "description": "Learn how traditional Indian ingredients like turmeric, cumin, and cardamom create the unforgettable flavors of Indian cuisine.",
+            "breadcrumb": {
+              "@id": "https://crownindianwindang.com.au/ingredients-contributing-to-the-speciality-of-indian-food/#breadcrumb"
+            },
+            "inLanguage": "en-US",
+            "potentialAction": [
+              {
+                "@type": "ReadAction",
+                "target": [
+                  "https://crownindianwindang.com.au/ingredients-contributing-to-the-speciality-of-indian-food/"
+                ]
+              }
+            ]
+          },
+          {
+            "@type": "ImageObject",
+            "inLanguage": "en-US",
+            "@id": "https://crownindianwindang.com.au/ingredients-contributing-to-the-speciality-of-indian-food/#primaryimage",
+            "url": "https://crownindianwindang.com.au/wp-content/uploads/2025/10/Ingredients-Contributing-to-the-Speciality-of-Indian-Food.jpg",
+            "contentUrl": "https://crownindianwindang.com.au/wp-content/uploads/2025/10/Ingredients-Contributing-to-the-Speciality-of-Indian-Food.jpg",
+            "width": 1280,
+            "height": 720,
+            "caption": "Fresh Indian spices and ingredients for authentic Indian cuisine at Crown Indian Windang, a top Indian restaurant in Windang."
+          },
+          {
+            "@type": "BreadcrumbList",
+            "@id": "https://crownindianwindang.com.au/ingredients-contributing-to-the-speciality-of-indian-food/#breadcrumb",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://crownindianwindang.com.au/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Ingredients Contributing to the Speciality of Indian Food"
+              }
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://crownindianwindang.com.au/#website",
+            "url": "https://crownindianwindang.com.au/",
+            "name": "Crown Indian Cuisine Windang",
+            "description": "",
+            "publisher": {
+              "@id": "https://crownindianwindang.com.au/#organization"
+            },
+            "potentialAction": [
+              {
+                "@type": "SearchAction",
+                "target": {
+                  "@type": "EntryPoint",
+                  "urlTemplate": "https://crownindianwindang.com.au/?s={search_term_string}"
+                },
+                "query-input": {
+                  "@type": "PropertyValueSpecification",
+                  "valueRequired": true,
+                  "valueName": "search_term_string"
+                }
+              }
+            ],
+            "inLanguage": "en-US"
+          },
+          {
+            "@type": "Organization",
+            "@id": "https://crownindianwindang.com.au/#organization",
+            "name": "Crown Indian Cuisine Windang",
+            "url": "https://crownindianwindang.com.au/",
+            "logo": {
+              "@type": "ImageObject",
+              "inLanguage": "en-US",
+              "@id": "https://crownindianwindang.com.au/#/schema/logo/image/",
+              "url": "https://crownindianwindang.com.au/wp-content/uploads/2025/09/whislod.png",
+              "contentUrl": "https://crownindianwindang.com.au/wp-content/uploads/2025/09/whislod.png",
+              "width": 280,
+              "height": 160,
+              "caption": "Crown Indian Cuisine Windang"
+            },
+            "image": {
+              "@id": "https://crownindianwindang.com.au/#/schema/logo/image/"
+            },
+            "sameAs": [
+              "https://www.facebook.com/crownindianwindang",
+              "https://www.instagram.com/crownindianwindang/",
+              "https://www.youtube.com/@CrownIndianWindang"
+            ]
+          },
+          {
+            "@type": "Person",
+            "@id": "https://crownindianwindang.com.au/#/schema/person/58afb82a2d5e4fcf8664652c3e50338d",
+            "name": "admin",
+            "image": {
+              "@type": "ImageObject",
+              "inLanguage": "en-US",
+              "@id": "https://crownindianwindang.com.au/wp-content/litespeed/avatar/36d01b5a7e6c9204a34bcf2fa1a4d3e2.jpg?ver=1797706579",
+              "url": "https://crownindianwindang.com.au/wp-content/litespeed/avatar/36d01b5a7e6c9204a34bcf2fa1a4d3e2.jpg?ver=1797706579",
+              "contentUrl": "https://crownindianwindang.com.au/wp-content/litespeed/avatar/36d01b5a7e6c9204a34bcf2fa1a4d3e2.jpg?ver=1797706579",
+              "caption": "admin"
+            },
+            "sameAs": [
+              "https://mittalforgings.in/crown02"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "yoastHeadJson": {
+    "title": "How Spices and Herbs Define the Speciality of Indian Food",
+    "description": "Learn how traditional Indian ingredients like turmeric, cumin, and cardamom create the unforgettable flavors of Indian cuisine.",
+    "robots": {
+      "index": "index",
+      "follow": "follow",
+      "max-snippet": "max-snippet:-1",
+      "max-image-preview": "max-image-preview:large",
+      "max-video-preview": "max-video-preview:-1"
+    },
+    "canonical": "https://crownindianwindang.com.au/ingredients-contributing-to-the-speciality-of-indian-food/",
+    "og_locale": "en_US",
+    "og_type": "article",
+    "og_title": "How Spices and Herbs Define the Speciality of Indian Food",
+    "og_description": "Learn how traditional Indian ingredients like turmeric, cumin, and cardamom create the unforgettable flavors of Indian cuisine.",
+    "og_url": "https://crownindianwindang.com.au/ingredients-contributing-to-the-speciality-of-indian-food/",
+    "og_site_name": "Crown Indian Cuisine Windang",
+    "article_publisher": "https://www.facebook.com/crownindianwindang",
+    "article_published_time": "2025-10-20T07:25:56+00:00",
+    "article_modified_time": "2025-11-13T07:45:37+00:00",
+    "og_image": [
+      {
+        "width": 1280,
+        "height": 720,
+        "url": "https://crownindianwindang.com.au/wp-content/uploads/2025/10/Ingredients-Contributing-to-the-Speciality-of-Indian-Food.jpg",
+        "type": "image/jpeg"
+      }
+    ],
+    "author": "admin",
+    "twitter_card": "summary_large_image",
+    "twitter_misc": {
+      "Written by": "admin",
+      "Est. reading time": "3 minutes"
+    },
+    "schema": {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Article",
+          "@id": "https://crownindianwindang.com.au/ingredients-contributing-to-the-speciality-of-indian-food/#article",
+          "isPartOf": {
+            "@id": "https://crownindianwindang.com.au/ingredients-contributing-to-the-speciality-of-indian-food/"
+          },
+          "author": {
+            "name": "admin",
+            "@id": "https://crownindianwindang.com.au/#/schema/person/58afb82a2d5e4fcf8664652c3e50338d"
+          },
+          "headline": "Ingredients Contributing to the Speciality of Indian Food",
+          "datePublished": "2025-10-20T07:25:56+00:00",
+          "dateModified": "2025-11-13T07:45:37+00:00",
+          "mainEntityOfPage": {
+            "@id": "https://crownindianwindang.com.au/ingredients-contributing-to-the-speciality-of-indian-food/"
+          },
+          "wordCount": 642,
+          "commentCount": 0,
+          "publisher": {
+            "@id": "https://crownindianwindang.com.au/#organization"
+          },
+          "image": {
+            "@id": "https://crownindianwindang.com.au/ingredients-contributing-to-the-speciality-of-indian-food/#primaryimage"
+          },
+          "thumbnailUrl": "https://crownindianwindang.com.au/wp-content/uploads/2025/10/Ingredients-Contributing-to-the-Speciality-of-Indian-Food.jpg",
+          "keywords": [
+            "best indian restaurant",
+            "best indian restaurant in Windang",
+            "indian food",
+            "indian restaurants"
+          ],
+          "articleSection": [
+            "Indian Food",
+            "Indian Restaurant"
+          ],
+          "inLanguage": "en-US",
+          "potentialAction": [
+            {
+              "@type": "CommentAction",
+              "name": "Comment",
+              "target": [
+                "https://crownindianwindang.com.au/ingredients-contributing-to-the-speciality-of-indian-food/#respond"
+              ]
+            }
+          ]
+        },
+        {
+          "@type": "WebPage",
+          "@id": "https://crownindianwindang.com.au/ingredients-contributing-to-the-speciality-of-indian-food/",
+          "url": "https://crownindianwindang.com.au/ingredients-contributing-to-the-speciality-of-indian-food/",
+          "name": "How Spices and Herbs Define the Speciality of Indian Food",
+          "isPartOf": {
+            "@id": "https://crownindianwindang.com.au/#website"
+          },
+          "primaryImageOfPage": {
+            "@id": "https://crownindianwindang.com.au/ingredients-contributing-to-the-speciality-of-indian-food/#primaryimage"
+          },
+          "image": {
+            "@id": "https://crownindianwindang.com.au/ingredients-contributing-to-the-speciality-of-indian-food/#primaryimage"
+          },
+          "thumbnailUrl": "https://crownindianwindang.com.au/wp-content/uploads/2025/10/Ingredients-Contributing-to-the-Speciality-of-Indian-Food.jpg",
+          "datePublished": "2025-10-20T07:25:56+00:00",
+          "dateModified": "2025-11-13T07:45:37+00:00",
+          "description": "Learn how traditional Indian ingredients like turmeric, cumin, and cardamom create the unforgettable flavors of Indian cuisine.",
+          "breadcrumb": {
+            "@id": "https://crownindianwindang.com.au/ingredients-contributing-to-the-speciality-of-indian-food/#breadcrumb"
+          },
+          "inLanguage": "en-US",
+          "potentialAction": [
+            {
+              "@type": "ReadAction",
+              "target": [
+                "https://crownindianwindang.com.au/ingredients-contributing-to-the-speciality-of-indian-food/"
+              ]
+            }
+          ]
+        },
+        {
+          "@type": "ImageObject",
+          "inLanguage": "en-US",
+          "@id": "https://crownindianwindang.com.au/ingredients-contributing-to-the-speciality-of-indian-food/#primaryimage",
+          "url": "https://crownindianwindang.com.au/wp-content/uploads/2025/10/Ingredients-Contributing-to-the-Speciality-of-Indian-Food.jpg",
+          "contentUrl": "https://crownindianwindang.com.au/wp-content/uploads/2025/10/Ingredients-Contributing-to-the-Speciality-of-Indian-Food.jpg",
+          "width": 1280,
+          "height": 720,
+          "caption": "Fresh Indian spices and ingredients for authentic Indian cuisine at Crown Indian Windang, a top Indian restaurant in Windang."
+        },
+        {
+          "@type": "BreadcrumbList",
+          "@id": "https://crownindianwindang.com.au/ingredients-contributing-to-the-speciality-of-indian-food/#breadcrumb",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://crownindianwindang.com.au/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Ingredients Contributing to the Speciality of Indian Food"
+            }
+          ]
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://crownindianwindang.com.au/#website",
+          "url": "https://crownindianwindang.com.au/",
+          "name": "Crown Indian Cuisine Windang",
+          "description": "",
+          "publisher": {
+            "@id": "https://crownindianwindang.com.au/#organization"
+          },
+          "potentialAction": [
+            {
+              "@type": "SearchAction",
+              "target": {
+                "@type": "EntryPoint",
+                "urlTemplate": "https://crownindianwindang.com.au/?s={search_term_string}"
+              },
+              "query-input": {
+                "@type": "PropertyValueSpecification",
+                "valueRequired": true,
+                "valueName": "search_term_string"
+              }
+            }
+          ],
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "Organization",
+          "@id": "https://crownindianwindang.com.au/#organization",
+          "name": "Crown Indian Cuisine Windang",
+          "url": "https://crownindianwindang.com.au/",
+          "logo": {
+            "@type": "ImageObject",
+            "inLanguage": "en-US",
+            "@id": "https://crownindianwindang.com.au/#/schema/logo/image/",
+            "url": "https://crownindianwindang.com.au/wp-content/uploads/2025/09/whislod.png",
+            "contentUrl": "https://crownindianwindang.com.au/wp-content/uploads/2025/09/whislod.png",
+            "width": 280,
+            "height": 160,
+            "caption": "Crown Indian Cuisine Windang"
+          },
+          "image": {
+            "@id": "https://crownindianwindang.com.au/#/schema/logo/image/"
+          },
+          "sameAs": [
+            "https://www.facebook.com/crownindianwindang",
+            "https://www.instagram.com/crownindianwindang/",
+            "https://www.youtube.com/@CrownIndianWindang"
+          ]
+        },
+        {
+          "@type": "Person",
+          "@id": "https://crownindianwindang.com.au/#/schema/person/58afb82a2d5e4fcf8664652c3e50338d",
+          "name": "admin",
+          "image": {
+            "@type": "ImageObject",
+            "inLanguage": "en-US",
+            "@id": "https://crownindianwindang.com.au/wp-content/litespeed/avatar/36d01b5a7e6c9204a34bcf2fa1a4d3e2.jpg?ver=1797706579",
+            "url": "https://crownindianwindang.com.au/wp-content/litespeed/avatar/36d01b5a7e6c9204a34bcf2fa1a4d3e2.jpg?ver=1797706579",
+            "contentUrl": "https://crownindianwindang.com.au/wp-content/litespeed/avatar/36d01b5a7e6c9204a34bcf2fa1a4d3e2.jpg?ver=1797706579",
+            "caption": "admin"
+          },
+          "sameAs": [
+            "https://mittalforgings.in/crown02"
+          ]
+        }
+      ]
+    }
+  },
+  "headings": [
+    {
+      "level": "h2",
+      "text": "Contact Us"
+    },
+    {
+      "level": "h1",
+      "text": "Ingredients Contributing to the Speciality of Indian Food"
+    }
+  ],
+  "content": {
+    "wpRenderedHtml": "\n<p class=\"wp-block-paragraph\">Indian cuisine is the perfect blend of spices and aromatic flavours. Due to the addition of rich flavours, most of the individuals feel drawn towards its delectable taste. Such rich flavours come from the inclusion of different ingredients in each Indian dish. Those ingredients are responsible for making the whole Indian cuisine palatable and scrumptious that one might not feel tired after having it several times in their whole life. There are many Indian restaurants in Windang serving the true flavours of each Indian dish and making them the most lovable one among the people. Each Indian dish carries the special ingredient which makes the whole dish mouthwatering that contributes to one’s memorable feast. In order to know about these special ingredients, read this blog in an attentive and thorough manner.&nbsp;</p>\n\n\n\n<p class=\"wp-block-paragraph\"><strong>What are the ingredients which make Indian food special?</strong></p>\n\n\n\n<p class=\"wp-block-paragraph\">There are several ingredients which contribute to the speciality and flavourful taste of Indian cuisine. The addition of each ingredient is responsible for enhancing the flavour of any particular Indian dish. To understandr this, go through the points mentioned below highlighting the specific ingredients which are the real showstopper in Indian cuisine.&nbsp;</p>\n\n\n\n<ul class=\"wp-block-list\">\n<li><strong>Cumin</strong></li>\n</ul>\n\n\n\n<p class=\"wp-block-paragraph\">This is the main ingredient which is used as the base of the whole Indian dish. This plays a pivotal role in blending all other spices and ingredients of the Indian dish, hence making the taste ten times better. Cumin is used for the process of “tadka” which is the first step of preparing any Indian dish. In this process, it is ensured that all the spices and the ingredients are mixed well in order to give the smoky and earthy flavour to the Indian food. Along with this, inclusion of cumin has health benefits as well which include the strong immune system.</p>\n\n\n\n<ul class=\"wp-block-list\">\n<li><strong>Turmeric</strong></li>\n</ul>\n\n\n\n<p class=\"wp-block-paragraph\">The addition of turmeric in Indian food gives a strong flavour to each Indian dish. Most of the Indian dishes are incomplete without the use of turmeric in it as it is responsible for providing the aromatic flavours and yellow colour to the whole Indian cuisine. Along with this, it also has amazing health benefits, including a strong digestive and gut health. Turmeric is the main ingredient in Indian curries which contributes to their delectable and flavourful taste.&nbsp;</p>\n\n\n\n<ul class=\"wp-block-list\">\n<li><strong>Garam masala</strong></li>\n</ul>\n\n\n\n<p class=\"wp-block-paragraph\">When the specific Indian dish is prepared, then garam masala is added in order to balance each spice and flavours in an effective manner. Each spice such as cardamom, cloves and cinnamon is mixed with each other to make garam masala. As a result of this, each Indian dish ends up with a scrumptious and delicious taste. The cooking method plays a great role in blending the spices with garam masala as overheating can result in loss of flavours.&nbsp;</p>\n\n\n\n<ul class=\"wp-block-list\">\n<li><strong>Coriander</strong></li>\n</ul>\n\n\n\n<p class=\"wp-block-paragraph\">The use of coriander provides the earthy and citrusy flavour to the whole Indian meals. Along with this, coriander blends well with other spices such as garam masala which make the whole Indian dish mouthwatering and refreshing. Coriander holds slightly sweet flavours as well, which plays a crucial role in making Indian food well-balanced in terms of spices and flavours. In many Indian restaurants, coriander leaves are also used for garnishing purposes along with balancing the flavours of the Indian dish.&nbsp;</p>\n\n\n\n<p class=\"wp-block-paragraph\"><strong>Conclusion</strong></p>\n\n\n\n<p class=\"wp-block-paragraph\">Each ingredient plays a significant role in enhancing the taste of Indian food. Hence, contributing to the delectable and palatable Indian cuisine. The above-mentioned ingredients are commonly used in all Indian dishes which make them flavourful, hence satisfying everyone’s taste buds. If you are looking for the best <a href=\"https://crownindianwindang.com.au/\">Indian restaurant in Windang</a> to experience the true flavours of Indian food, then you can visit Crown Indian Cuisine. Our experts and talented chefs help in adding each ingredient while following specific cooking methods to make your culinary experience better.</p>\n",
+    "liveMainHtml": "<div class=\"elementor-element elementor-element-2b4230e e-flex e-con-boxed e-con e-parent\" data-id=\"2b4230e\" data-element_type=\"container\" data-settings=\"{&quot;background_background&quot;:&quot;classic&quot;}\"><div class=\"e-con-inner\"></div></div><div class=\"elementor-element elementor-element-4c99c263 e-flex e-con-boxed e-con e-parent\" data-id=\"4c99c263\" data-element_type=\"container\"><div class=\"e-con-inner\"><div class=\"elementor-element elementor-element-33cb3df e-con-full e-flex e-con e-child\" data-id=\"33cb3df\" data-element_type=\"container\"><div class=\"elementor-element elementor-element-f9fb667 e-con-full e-flex e-con e-child\" data-id=\"f9fb667\" data-element_type=\"container\"><div class=\"elementor-element elementor-element-2cbc1b4d e-con-full e-flex e-con e-child\" data-id=\"2cbc1b4d\" data-element_type=\"container\" data-settings=\"{&quot;background_background&quot;:&quot;classic&quot;}\"><div class=\"elementor-element elementor-element-4da18246 elementor-widget elementor-widget-heading\" data-id=\"4da18246\" data-element_type=\"widget\" data-widget_type=\"heading.default\"><h2 class=\"elementor-heading-title elementor-size-default\">Contact Us</h2></div><div class=\"elementor-element elementor-element-7a55fac7 elementor-widget elementor-widget-shortcode\" data-id=\"7a55fac7\" data-element_type=\"widget\" data-widget_type=\"shortcode.default\"><div class=\"elementor-shortcode\"><div class=\"wpcf7 no-js\" id=\"wpcf7-f388-p1226-o1\" lang=\"en-US\" dir=\"ltr\" data-wpcf7-id=\"388\"><div class=\"screen-reader-response\"><p role=\"status\" aria-live=\"polite\" aria-atomic=\"true\"></p><ul></ul></div><form action=\"/ingredients-contributing-to-the-speciality-of-indian-food/#wpcf7-f388-p1226-o1\" method=\"post\" class=\"wpcf7-form init\" aria-label=\"Contact form\" novalidate=\"novalidate\" data-status=\"init\"><fieldset class=\"hidden-fields-container\"><input type=\"hidden\" name=\"_wpcf7\" value=\"388\"><input type=\"hidden\" name=\"_wpcf7_version\" value=\"6.1.5\"><input type=\"hidden\" name=\"_wpcf7_locale\" value=\"en_US\"><input type=\"hidden\" name=\"_wpcf7_unit_tag\" value=\"wpcf7-f388-p1226-o1\"><input type=\"hidden\" name=\"_wpcf7_container_post\" value=\"1226\"><input type=\"hidden\" name=\"_wpcf7_posted_data_hash\" value=\"\"><input type=\"hidden\" name=\"_wpcf7_recaptcha_response\" value=\"\"></fieldset><div class=\"bsm-1\"><div class=\"bsm-2\"><p><label> <span class=\"wpcf7-form-control-wrap\" data-name=\"text-822\"><input size=\"40\" maxlength=\"400\" class=\"wpcf7-form-control wpcf7-text wpcf7-validates-as-required\" aria-required=\"true\" aria-invalid=\"false\" placeholder=\"Enter your name\" value=\"\" type=\"text\" name=\"text-822\"></span> </label></p></div><div class=\"bsm-2\"><p><label><span class=\"wpcf7-form-control-wrap\" data-name=\"email-115\"><input size=\"40\" maxlength=\"400\" class=\"wpcf7-form-control wpcf7-email wpcf7-validates-as-required wpcf7-text wpcf7-validates-as-email\" aria-required=\"true\" aria-invalid=\"false\" placeholder=\"Enter your email\" value=\"\" type=\"email\" name=\"email-115\"></span></label></p></div></div><div class=\"bsm-3\"><p><label> <span class=\"wpcf7-form-control-wrap\" data-name=\"tel-318\"><input size=\"40\" maxlength=\"400\" class=\"wpcf7-form-control wpcf7-tel wpcf7-validates-as-required wpcf7-text wpcf7-validates-as-tel\" aria-required=\"true\" aria-invalid=\"false\" placeholder=\"Enter your phone number\" value=\"\" type=\"tel\" name=\"tel-318\"></span> </label></p></div><div class=\"bsm-3\"><p><label><span class=\"wpcf7-form-control-wrap\" data-name=\"textarea-157\"><textarea cols=\"40\" rows=\"10\" maxlength=\"2000\" class=\"wpcf7-form-control wpcf7-textarea wpcf7-validates-as-required\" aria-required=\"true\" aria-invalid=\"false\" placeholder=\"Type you message here...\" name=\"textarea-157\"></textarea></span></label></p></div><p><input class=\"wpcf7-form-control wpcf7-submit has-spinner\" type=\"submit\" value=\"Submit\"></p><input type=\"hidden\" class=\"wpcf7-pum\" value=\"{&quot;closepopup&quot;:false,&quot;closedelay&quot;:0,&quot;openpopup&quot;:false,&quot;openpopup_id&quot;:0}\"><div class=\"wpcf7-response-output\" aria-hidden=\"true\"></div></form></div></div></div></div></div><div class=\"elementor-element elementor-element-4e200391 e-con-full e-flex e-con e-child\" data-id=\"4e200391\" data-element_type=\"container\"><div class=\"elementor-element elementor-element-b89ebdf elementor-widget elementor-widget-theme-post-featured-image elementor-widget-image\" data-id=\"b89ebdf\" data-element_type=\"widget\" data-widget_type=\"theme-post-featured-image.default\">\n<img src=\"https://crownindianwindang.com.au/wp-content/uploads/2025/10/Ingredients-Contributing-to-the-Speciality-of-Indian-Food.jpg\" loading=\"lazy\" alt=\"Ingredients Contributing to the Speciality of Indian Food\" class=\"attachment-full size-full wp-image-1449\" height=\"720\" data-sizes=\"(max-width: 1280px) 100vw, 1280px\" width=\"1280\" srcset=\"https://crownindianwindang.com.au/wp-content/uploads/2025/10/Ingredients-Contributing-to-the-Speciality-of-Indian-Food.jpg, https://crownindianwindang.com.au/wp-content/uploads/2025/10/Ingredients-Contributing-to-the-Speciality-of-Indian-Food-300x169.jpg, https://crownindianwindang.com.au/wp-content/uploads/2025/10/Ingredients-Contributing-to-the-Speciality-of-Indian-Food-1024x576.jpg, https://crownindianwindang.com.au/wp-content/uploads/2025/10/Ingredients-Contributing-to-the-Speciality-of-Indian-Food-768x432.jpg\"></div><div class=\"elementor-element elementor-element-14c91e3 elementor-widget elementor-widget-theme-post-title elementor-page-title elementor-widget-heading\" data-id=\"14c91e3\" data-element_type=\"widget\" data-widget_type=\"theme-post-title.default\"><h1 class=\"elementor-heading-title elementor-size-default\">Ingredients Contributing to the Speciality of Indian Food</h1></div><div class=\"elementor-element elementor-element-f0f5293 elementor-widget elementor-widget-theme-post-content\" data-id=\"f0f5293\" data-element_type=\"widget\" data-widget_type=\"theme-post-content.default\"><div class=\"post-views content-post post-1226 entry-meta pvc-container pvc-views load-static\" data-pvc-metric=\"views\" data-pvc-type=\"post\" data-pvc-id=\"1226\" data-pvc-period=\"total\" data-pvc-server-formatted=\"true\"><span class=\"pvc-icon\" aria-hidden=\"true\"></span> <span class=\"post-views-label pvc-label\">Views:</span> <span class=\"post-views-count pvc-count\">29</span></div><p class=\"wp-block-paragraph\">Indian cuisine is the perfect blend of spices and aromatic flavours. Due to the addition of rich flavours, most of the individuals feel drawn towards its delectable taste. Such rich flavours come from the inclusion of different ingredients in each Indian dish. Those ingredients are responsible for making the whole Indian cuisine palatable and scrumptious that one might not feel tired after having it several times in their whole life. There are many Indian restaurants in Windang serving the true flavours of each Indian dish and making them the most lovable one among the people. Each Indian dish carries the special ingredient which makes the whole dish mouthwatering that contributes to one’s memorable feast. In order to know about these special ingredients, read this blog in an attentive and thorough manner.&nbsp;</p><p class=\"wp-block-paragraph\"><strong>What are the ingredients which make Indian food special?</strong></p><p class=\"wp-block-paragraph\">There are several ingredients which contribute to the speciality and flavourful taste of Indian cuisine. The addition of each ingredient is responsible for enhancing the flavour of any particular Indian dish. To understandr this, go through the points mentioned below highlighting the specific ingredients which are the real showstopper in Indian cuisine.&nbsp;</p><ul class=\"wp-block-list\"><li><strong>Cumin</strong></li></ul><p class=\"wp-block-paragraph\">This is the main ingredient which is used as the base of the whole Indian dish. This plays a pivotal role in blending all other spices and ingredients of the Indian dish, hence making the taste ten times better. Cumin is used for the process of “tadka” which is the first step of preparing any Indian dish. In this process, it is ensured that all the spices and the ingredients are mixed well in order to give the smoky and earthy flavour to the Indian food. Along with this, inclusion of cumin has health benefits as well which include the strong immune system.</p><ul class=\"wp-block-list\"><li><strong>Turmeric</strong></li></ul><p class=\"wp-block-paragraph\">The addition of turmeric in Indian food gives a strong flavour to each Indian dish. Most of the Indian dishes are incomplete without the use of turmeric in it as it is responsible for providing the aromatic flavours and yellow colour to the whole Indian cuisine. Along with this, it also has amazing health benefits, including a strong digestive and gut health. Turmeric is the main ingredient in Indian curries which contributes to their delectable and flavourful taste.&nbsp;</p><ul class=\"wp-block-list\"><li><strong>Garam masala</strong></li></ul><p class=\"wp-block-paragraph\">When the specific Indian dish is prepared, then garam masala is added in order to balance each spice and flavours in an effective manner. Each spice such as cardamom, cloves and cinnamon is mixed with each other to make garam masala. As a result of this, each Indian dish ends up with a scrumptious and delicious taste. The cooking method plays a great role in blending the spices with garam masala as overheating can result in loss of flavours.&nbsp;</p><ul class=\"wp-block-list\"><li><strong>Coriander</strong></li></ul><p class=\"wp-block-paragraph\">The use of coriander provides the earthy and citrusy flavour to the whole Indian meals. Along with this, coriander blends well with other spices such as garam masala which make the whole Indian dish mouthwatering and refreshing. Coriander holds slightly sweet flavours as well, which plays a crucial role in making Indian food well-balanced in terms of spices and flavours. In many Indian restaurants, coriander leaves are also used for garnishing purposes along with balancing the flavours of the Indian dish.&nbsp;</p><p class=\"wp-block-paragraph\"><strong>Conclusion</strong></p><p class=\"wp-block-paragraph\">Each ingredient plays a significant role in enhancing the taste of Indian food. Hence, contributing to the delectable and palatable Indian cuisine. The above-mentioned ingredients are commonly used in all Indian dishes which make them flavourful, hence satisfying everyone’s taste buds. If you are looking for the best <a href=\"https://crownindianwindang.com.au/\">Indian restaurant in Windang</a> to experience the true flavours of Indian food, then you can visit Crown Indian Cuisine. Our experts and talented chefs help in adding each ingredient while following specific cooking methods to make your culinary experience better.</p></div></div></div></div></div>",
+    "markdown": "Indian cuisine is the perfect blend of spices and aromatic flavours. Due to the addition of rich flavours, most of the individuals feel drawn towards its delectable taste. Such rich flavours come from the inclusion of different ingredients in each Indian dish. Those ingredients are responsible for making the whole Indian cuisine palatable and scrumptious that one might not feel tired after having it several times in their whole life. There are many Indian restaurants in Windang serving the true flavours of each Indian dish and making them the most lovable one among the people. Each Indian dish carries the special ingredient which makes the whole dish mouthwatering that contributes to one’s memorable feast. In order to know about these special ingredients, read this blog in an attentive and thorough manner. \n\n**What are the ingredients which make Indian food special?**\n\nThere are several ingredients which contribute to the speciality and flavourful taste of Indian cuisine. The addition of each ingredient is responsible for enhancing the flavour of any particular Indian dish. To understandr this, go through the points mentioned below highlighting the specific ingredients which are the real showstopper in Indian cuisine. \n\n-   **Cumin**\n\nThis is the main ingredient which is used as the base of the whole Indian dish. This plays a pivotal role in blending all other spices and ingredients of the Indian dish, hence making the taste ten times better. Cumin is used for the process of “tadka” which is the first step of preparing any Indian dish. In this process, it is ensured that all the spices and the ingredients are mixed well in order to give the smoky and earthy flavour to the Indian food. Along with this, inclusion of cumin has health benefits as well which include the strong immune system.\n\n-   **Turmeric**\n\nThe addition of turmeric in Indian food gives a strong flavour to each Indian dish. Most of the Indian dishes are incomplete without the use of turmeric in it as it is responsible for providing the aromatic flavours and yellow colour to the whole Indian cuisine. Along with this, it also has amazing health benefits, including a strong digestive and gut health. Turmeric is the main ingredient in Indian curries which contributes to their delectable and flavourful taste. \n\n-   **Garam masala**\n\nWhen the specific Indian dish is prepared, then garam masala is added in order to balance each spice and flavours in an effective manner. Each spice such as cardamom, cloves and cinnamon is mixed with each other to make garam masala. As a result of this, each Indian dish ends up with a scrumptious and delicious taste. The cooking method plays a great role in blending the spices with garam masala as overheating can result in loss of flavours. \n\n-   **Coriander**\n\nThe use of coriander provides the earthy and citrusy flavour to the whole Indian meals. Along with this, coriander blends well with other spices such as garam masala which make the whole Indian dish mouthwatering and refreshing. Coriander holds slightly sweet flavours as well, which plays a crucial role in making Indian food well-balanced in terms of spices and flavours. In many Indian restaurants, coriander leaves are also used for garnishing purposes along with balancing the flavours of the Indian dish. \n\n**Conclusion**\n\nEach ingredient plays a significant role in enhancing the taste of Indian food. Hence, contributing to the delectable and palatable Indian cuisine. The above-mentioned ingredients are commonly used in all Indian dishes which make them flavourful, hence satisfying everyone’s taste buds. If you are looking for the best [Indian restaurant in Windang](https://crownindianwindang.com.au/) to experience the true flavours of Indian food, then you can visit Crown Indian Cuisine. Our experts and talented chefs help in adding each ingredient while following specific cooking methods to make your culinary experience better.",
+    "plainText": "Indian cuisine is the perfect blend of spices and aromatic flavours. Due to the addition of rich flavours, most of the individuals feel drawn towards its delectable taste. Such rich flavours come from the inclusion of different ingredients in each Indian dish. Those ingredients are responsible for making the whole Indian cuisine palatable and scrumptious that one might not feel tired after having it several times in their whole life. There are many Indian restaurants in Windang serving the true flavours of each Indian dish and making them the most lovable one among the people. Each Indian dish carries the special ingredient which makes the whole dish mouthwatering that contributes to one’s memorable feast. In order to know about these special ingredients, read this blog in an attentive and thorough manner. What are the ingredients which make Indian food special? There are several ingredients which contribute to the speciality and flavourful taste of Indian cuisine. The addition of each ingredient is responsible for enhancing the flavour of any particular Indian dish. To understandr this, go through the points mentioned below highlighting the specific ingredients which are the real showstopper in Indian cuisine. Cumin This is the main ingredient which is used as the base of the whole Indian dish. This plays a pivotal role in blending all other spices and ingredients of the Indian dish, hence making the taste ten times better. Cumin is used for the process of “tadka” which is the first step of preparing any Indian dish. In this process, it is ensured that all the spices and the ingredients are mixed well in order to give the smoky and earthy flavour to the Indian food. Along with this, inclusion of cumin has health benefits as well which include the strong immune system. Turmeric The addition of turmeric in Indian food gives a strong flavour to each Indian dish. Most of the Indian dishes are incomplete without the use of turmeric in it as it is responsible for providing the aromatic flavours and yellow colour to the whole Indian cuisine. Along with this, it also has amazing health benefits, including a strong digestive and gut health. Turmeric is the main ingredient in Indian curries which contributes to their delectable and flavourful taste. Garam masala When the specific Indian dish is prepared, then garam masala is added in order to balance each spice and flavours in an effective manner. Each spice such as cardamom, cloves and cinnamon is mixed with each other to make garam masala. As a result of this, each Indian dish ends up with a scrumptious and delicious taste. The cooking method plays a great role in blending the spices with garam masala as overheating can result in loss of flavours. Coriander The use of coriander provides the earthy and citrusy flavour to the whole Indian meals. Along with this, coriander blends well with other spices such as garam masala which make the whole Indian dish mouthwatering and refreshing. Coriander holds slightly sweet flavours as well, which plays a crucial role in making Indian food well-balanced in terms of spices and flavours. In many Indian restaurants, coriander leaves are also used for garnishing purposes along with balancing the flavours of the Indian dish. Conclusion Each ingredient plays a significant role in enhancing the taste of Indian food. Hence, contributing to the delectable and palatable Indian cuisine. The above-mentioned ingredients are commonly used in all Indian dishes which make them flavourful, hence satisfying everyone’s taste buds. If you are looking for the best Indian restaurant in Windang to experience the true flavours of Indian food, then you can visit Crown Indian Cuisine. Our experts and talented chefs help in adding each ingredient while following specific cooking methods to make your culinary experience better."
+  },
+  "mediaUsed": [
+    {
+      "url": "https://crownindianwindang.com.au/wp-content/uploads/2025/09/crom.png",
+      "kind": "img-lazy",
+      "alt": "alt=\"logo1\"",
+      "width": "280",
+      "height": "160"
+    },
+    {
+      "url": "https://crownindianwindang.com.au/wp-content/uploads/2025/10/Ingredients-Contributing-to-the-Speciality-of-Indian-Food.jpg",
+      "kind": "img-lazy",
+      "alt": "Ingredients Contributing to the Speciality of Indian Food",
+      "width": "1280",
+      "height": "720"
+    },
+    {
+      "url": "https://crownindianwindang.com.au/wp-content/uploads/2025/10/Ingredients-Contributing-to-the-Speciality-of-Indian-Food-300x169.jpg",
+      "kind": "srcset",
+      "alt": "Ingredients Contributing to the Speciality of Indian Food"
+    },
+    {
+      "url": "https://crownindianwindang.com.au/wp-content/uploads/2025/10/Ingredients-Contributing-to-the-Speciality-of-Indian-Food-1024x576.jpg",
+      "kind": "srcset",
+      "alt": "Ingredients Contributing to the Speciality of Indian Food"
+    },
+    {
+      "url": "https://crownindianwindang.com.au/wp-content/uploads/2025/10/Ingredients-Contributing-to-the-Speciality-of-Indian-Food-768x432.jpg",
+      "kind": "srcset",
+      "alt": "Ingredients Contributing to the Speciality of Indian Food"
+    },
+    {
+      "url": "https://crownindianwindang.com.au/wp-content/uploads/2025/09/whislod.png",
+      "kind": "img-lazy",
+      "alt": "alt=\"logo2\"",
+      "width": "280",
+      "height": "160"
+    },
+    {
+      "url": "https://crownindianwindang.com.au/wp-content/uploads/2026/10/WhatsApp-Image-2026-10-23-at-4.52.25-PM-2-819x1024.jpeg",
+      "kind": "img-lazy",
+      "alt": "Crown Indian Cuisine Windang closed sign due to rush.",
+      "width": "819",
+      "height": "1024"
+    },
+    {
+      "url": "https://crownindianwindang.com.au/wp-content/uploads/2026/10/WhatsApp-Image-2026-10-23-at-4.52.25-PM-2-240x300.jpeg",
+      "kind": "srcset",
+      "alt": "Crown Indian Cuisine Windang closed sign due to rush."
+    },
+    {
+      "url": "https://crownindianwindang.com.au/wp-content/uploads/2026/10/WhatsApp-Image-2026-10-23-at-4.52.25-PM-2-768x960.jpeg",
+      "kind": "srcset",
+      "alt": "Crown Indian Cuisine Windang closed sign due to rush."
+    },
+    {
+      "url": "https://crownindianwindang.com.au/wp-content/uploads/2026/10/WhatsApp-Image-2026-10-23-at-4.52.25-PM-2-1229x1536.jpeg",
+      "kind": "srcset",
+      "alt": "Crown Indian Cuisine Windang closed sign due to rush."
+    },
+    {
+      "url": "https://crownindianwindang.com.au/wp-content/uploads/2026/10/WhatsApp-Image-2026-10-23-at-4.52.25-PM-2.jpeg",
+      "kind": "srcset",
+      "alt": "Crown Indian Cuisine Windang closed sign due to rush."
+    },
+    {
+      "url": "https://crownindianwindang.com.au/wp-content/uploads/2025/09/favnew.png",
+      "kind": "meta-image"
+    }
+  ]
+}

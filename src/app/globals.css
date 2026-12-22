@@ -1,0 +1,138 @@
+@import "tailwindcss";
+
+:root {
+  --crown-green: #0f1f14;
+  --crown-green-mid: #1a2d1f;
+  --crown-gold: #ff9c00;
+  --crown-gold-hover: #e08900;
+  --crown-cream: #faf7f0;
+  --crown-sand: #f2ece0;
+  --crown-ink: #1a211c;
+  --crown-muted: #525c55;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--crown-cream);
+  color: var(--crown-ink);
+  font-family: var(--font-poppins), sans-serif;
+  overflow-x: hidden;
+}
+
+.font-display {
+  font-family: var(--font-cinzel), serif;
+}
+
+.font-serif-heading {
+  font-family: var(--font-gilda), serif;
+}
+
+.font-nav {
+  font-family: var(--font-jost), sans-serif;
+}
+
+/* Custom subtle scrollbars for sidebar */
+.sidebar-scroll::-webkit-scrollbar {
+  width: 5px;
+}
+.sidebar-scroll::-webkit-scrollbar-thumb {
+  background: rgba(255, 156, 0, 0.25);
+  border-radius: 9999px;
+}
+
+/* WordPress / Blog HTML rendering styles */
+.wp-prose h1,
+.wp-prose h2,
+.wp-prose h3,
+.wp-prose h4 {
+  font-family: var(--font-gilda), serif;
+  color: var(--crown-green-mid);
+  font-weight: 600;
+  margin-top: 1.75em;
+  margin-bottom: 0.65em;
+  line-height: 1.3;
+  word-break: break-word;
+}
+
+.wp-prose h2 {
+  font-size: clamp(1.35rem, 2.5vw, 1.75rem);
+}
+
+.wp-prose h3 {
+  font-size: clamp(1.15rem, 2vw, 1.35rem);
+}
+
+.wp-prose p {
+  margin-bottom: 1.15em;
+  line-height: 1.8;
+  color: #363d39;
+}
+
+.wp-prose ul,
+.wp-prose ol {
+  margin-bottom: 1.25em;
+  padding-left: 1.5em;
+}
+
+.wp-prose ul {
+  list-style-type: disc;
+}
+
+.wp-prose ol {
+  list-style-type: decimal;
+}
+
+.wp-prose li {
+  margin-bottom: 0.45em;
+  line-height: 1.75;
+  color: #363d39;
+}
+
+.wp-prose a {
+  color: #b86e00;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.wp-prose a:hover {
+  color: var(--crown-green);
+}
+
+.wp-prose img {
+  border-radius: 0.875rem;
+  margin: 1.5rem auto;
+  max-width: 100%;
+  height: auto;
+}
+
+.wp-prose blockquote {
+  border-left: 4px solid var(--crown-gold);
+  padding: 0.85rem 1.25rem;
+  margin: 1.5rem 0;
+  background: var(--crown-sand);
+  border-radius: 0 0.75rem 0.75rem 0;
+  font-style: italic;
+}
+
+.wp-prose table {
+  display: block;
+  overflow-x: auto;
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1.5rem 0;
+}
+
+.wp-prose th,
+.wp-prose td {
+  border: 1px solid #d7d2c7;
+  padding: 0.65rem 0.85rem;
+  text-align: left;
+}
+
+.wp-prose th {
+  background-color: var(--crown-green-mid);
+  color: #fff;
+}

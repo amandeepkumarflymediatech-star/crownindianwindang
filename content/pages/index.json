@@ -1,0 +1,121 @@
+[
+  {
+    "id": 1247,
+    "slug": "book-a-table",
+    "fileSlug": "book-a-table",
+    "route": "/book-a-table/",
+    "url": "https://crownindianwindang.com.au/book-a-table/",
+    "title": "Book A Table - Crown Indian Cuisine Windang",
+    "description": null,
+    "modified": "2025-10-27T05:11:25",
+    "h1": [],
+    "mediaCount": 3,
+    "formCount": 1
+  },
+  {
+    "id": 30,
+    "slug": "gallery",
+    "fileSlug": "gallery",
+    "route": "/gallery/",
+    "url": "https://crownindianwindang.com.au/gallery/",
+    "title": "Gallery - Crown Indian Cuisine Windang",
+    "description": null,
+    "modified": "2025-10-27T05:38:22",
+    "h1": [],
+    "mediaCount": 24,
+    "formCount": 0
+  },
+  {
+    "id": 28,
+    "slug": "offer",
+    "fileSlug": "offer",
+    "route": "/offer/",
+    "url": "https://crownindianwindang.com.au/offer/",
+    "title": "Offer - Crown Indian Cuisine Windang",
+    "description": null,
+    "modified": "2026-07-22T12:16:26",
+    "h1": [],
+    "mediaCount": 9,
+    "formCount": 0
+  },
+  {
+    "id": 1093,
+    "slug": "catering",
+    "fileSlug": "catering",
+    "route": "/catering/",
+    "url": "https://crownindianwindang.com.au/catering/",
+    "title": "Best Indian Carerting in Windang | Indian Caterers Sydney - Crown Indian Cuisine Windang",
+    "description": "Explore Indian catering in Windang with Crown Indian Cuisine. Delight your guests with authentic and delicious Indian dishes.",
+    "modified": "2026-03-27T07:11:45",
+    "h1": [],
+    "mediaCount": 3,
+    "formCount": 1
+  },
+  {
+    "id": 34,
+    "slug": "contact-us",
+    "fileSlug": "contact-us",
+    "route": "/contact-us/",
+    "url": "https://crownindianwindang.com.au/contact-us/",
+    "title": "Contact Us - Crown Indian Cuisine Windang",
+    "description": null,
+    "modified": "2026-12-04T04:31:43",
+    "h1": [],
+    "mediaCount": 3,
+    "formCount": 1
+  },
+  {
+    "id": 32,
+    "slug": "blog",
+    "fileSlug": "blog",
+    "route": "/blog/",
+    "url": "https://crownindianwindang.com.au/blog/",
+    "title": "Blog - Crown Indian Cuisine Windang",
+    "description": null,
+    "modified": "2025-10-27T05:09:44",
+    "h1": [],
+    "mediaCount": 33,
+    "formCount": 1
+  },
+  {
+    "id": 24,
+    "slug": "about-us",
+    "fileSlug": "about-us",
+    "route": "/about-us/",
+    "url": "https://crownindianwindang.com.au/about-us/",
+    "title": "Best Indian Restaurant in Sydney | Indian Food NSW- Crown Indian Cuisine Windang",
+    "description": "Find the best Indian restaurant in Sydney, where Crown Indian Cuisine provides the traditional Indian food. Call now to book your table.",
+    "modified": "2025-10-27T05:01:49",
+    "h1": [],
+    "mediaCount": 3,
+    "formCount": 0
+  },
+  {
+    "id": 26,
+    "slug": "our-menu",
+    "fileSlug": "our-menu",
+    "route": "/our-menu/",
+    "url": "https://crownindianwindang.com.au/our-menu/",
+    "title": "Our Menu - Crown Indian Cuisine Windang",
+    "description": null,
+    "modified": "2025-10-27T05:04:14",
+    "h1": [],
+    "mediaCount": 343,
+    "formCount": 0
+  },
+  {
+    "id": 21,
+    "slug": "home",
+    "fileSlug": "home",
+    "route": "/",
+    "url": "https://crownindianwindang.com.au/",
+    "title": "Best Indian Restaurant in Windang | Indian Food Sydney - Crown Indian Cuisine Windang",
+    "description": "Book your table at Crown Indian Cuisine, if you're looking for the best Indian restaurant in Windang. Call now!",
+    "modified": "2026-12-11T11:21:30",
+    "h1": [
+      "Best Indian Restaurant in Windang, Wollongong"
+    ],
+    "mediaCount": 120,
+    "formCount": 0
+  }
+]

@@ -1,0 +1,350 @@
+{
+  "id": 28,
+  "slug": "offer",
+  "route": "/offer/",
+  "url": "https://crownindianwindang.com.au/offer/",
+  "isHomepage": false,
+  "date": "2025-09-11T10:15:58",
+  "modified": "2026-07-22T12:16:26",
+  "wpTitle": "Offer",
+  "template": null,
+  "featuredImage": null,
+  "seo": {
+    "title": "Offer - Crown Indian Cuisine Windang",
+    "canonical": "https://crownindianwindang.com.au/offer/",
+    "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+    "description": null,
+    "meta": {
+      "viewport": "width=device-width, initial-scale=1",
+      "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+      "generator": "Elementor 3.31.5; features: e_font_icon_svg, additional_custom_breakpoints, e_element_cache; settings: css_print_method-external, google_font-enabled, font_display-swap",
+      "msapplication-TileImage": "https://crownindianwindang.com.au/wp-content/uploads/2025/09/favnew.png"
+    },
+    "openGraph": {
+      "og:locale": "en_US",
+      "og:type": "article",
+      "og:title": "Offer - Crown Indian Cuisine Windang",
+      "og:url": "https://crownindianwindang.com.au/offer/",
+      "og:site_name": "Crown Indian Cuisine Windang",
+      "article:publisher": "https://www.facebook.com/crownindianwindang",
+      "article:modified_time": "2026-07-22T12:16:26+00:00"
+    },
+    "twitter": {
+      "twitter:card": "summary_large_image",
+      "twitter:label1": "Est. reading time",
+      "twitter:data1": "1 minute"
+    },
+    "links": {
+      "canonical": "https://crownindianwindang.com.au/offer/",
+      "icon": [
+        "https://crownindianwindang.com.au/wp-content/uploads/2025/09/favnew.png",
+        "https://crownindianwindang.com.au/wp-content/uploads/2025/09/favnew.png"
+      ],
+      "apple-touch-icon": "https://crownindianwindang.com.au/wp-content/uploads/2025/09/favnew.png"
+    },
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebPage",
+            "@id": "https://crownindianwindang.com.au/offer/",
+            "url": "https://crownindianwindang.com.au/offer/",
+            "name": "Offer - Crown Indian Cuisine Windang",
+            "isPartOf": {
+              "@id": "https://crownindianwindang.com.au/#website"
+            },
+            "datePublished": "2025-09-11T10:15:58+00:00",
+            "dateModified": "2026-07-22T12:16:26+00:00",
+            "breadcrumb": {
+              "@id": "https://crownindianwindang.com.au/offer/#breadcrumb"
+            },
+            "inLanguage": "en-US",
+            "potentialAction": [
+              {
+                "@type": "ReadAction",
+                "target": [
+                  "https://crownindianwindang.com.au/offer/"
+                ]
+              }
+            ]
+          },
+          {
+            "@type": "BreadcrumbList",
+            "@id": "https://crownindianwindang.com.au/offer/#breadcrumb",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://crownindianwindang.com.au/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Offer"
+              }
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://crownindianwindang.com.au/#website",
+            "url": "https://crownindianwindang.com.au/",
+            "name": "Crown Indian Cuisine Windang",
+            "description": "",
+            "publisher": {
+              "@id": "https://crownindianwindang.com.au/#organization"
+            },
+            "potentialAction": [
+              {
+                "@type": "SearchAction",
+                "target": {
+                  "@type": "EntryPoint",
+                  "urlTemplate": "https://crownindianwindang.com.au/?s={search_term_string}"
+                },
+                "query-input": {
+                  "@type": "PropertyValueSpecification",
+                  "valueRequired": true,
+                  "valueName": "search_term_string"
+                }
+              }
+            ],
+            "inLanguage": "en-US"
+          },
+          {
+            "@type": "Organization",
+            "@id": "https://crownindianwindang.com.au/#organization",
+            "name": "Crown Indian Cuisine Windang",
+            "url": "https://crownindianwindang.com.au/",
+            "logo": {
+              "@type": "ImageObject",
+              "inLanguage": "en-US",
+              "@id": "https://crownindianwindang.com.au/#/schema/logo/image/",
+              "url": "https://crownindianwindang.com.au/wp-content/uploads/2025/09/whislod.png",
+              "contentUrl": "https://crownindianwindang.com.au/wp-content/uploads/2025/09/whislod.png",
+              "width": 280,
+              "height": 160,
+              "caption": "Crown Indian Cuisine Windang"
+            },
+            "image": {
+              "@id": "https://crownindianwindang.com.au/#/schema/logo/image/"
+            },
+            "sameAs": [
+              "https://www.facebook.com/crownindianwindang",
+              "https://www.instagram.com/crownindianwindang/",
+              "https://www.youtube.com/@CrownIndianWindang"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "yoastHeadJson": {
+    "title": "Offer - Crown Indian Cuisine Windang",
+    "robots": {
+      "index": "index",
+      "follow": "follow",
+      "max-snippet": "max-snippet:-1",
+      "max-image-preview": "max-image-preview:large",
+      "max-video-preview": "max-video-preview:-1"
+    },
+    "canonical": "https://crownindianwindang.com.au/offer/",
+    "og_locale": "en_US",
+    "og_type": "article",
+    "og_title": "Offer - Crown Indian Cuisine Windang",
+    "og_url": "https://crownindianwindang.com.au/offer/",
+    "og_site_name": "Crown Indian Cuisine Windang",
+    "article_publisher": "https://www.facebook.com/crownindianwindang",
+    "article_modified_time": "2026-07-22T12:16:26+00:00",
+    "twitter_card": "summary_large_image",
+    "twitter_misc": {
+      "Est. reading time": "1 minute"
+    },
+    "schema": {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebPage",
+          "@id": "https://crownindianwindang.com.au/offer/",
+          "url": "https://crownindianwindang.com.au/offer/",
+          "name": "Offer - Crown Indian Cuisine Windang",
+          "isPartOf": {
+            "@id": "https://crownindianwindang.com.au/#website"
+          },
+          "datePublished": "2025-09-11T10:15:58+00:00",
+          "dateModified": "2026-07-22T12:16:26+00:00",
+          "breadcrumb": {
+            "@id": "https://crownindianwindang.com.au/offer/#breadcrumb"
+          },
+          "inLanguage": "en-US",
+          "potentialAction": [
+            {
+              "@type": "ReadAction",
+              "target": [
+                "https://crownindianwindang.com.au/offer/"
+              ]
+            }
+          ]
+        },
+        {
+          "@type": "BreadcrumbList",
+          "@id": "https://crownindianwindang.com.au/offer/#breadcrumb",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://crownindianwindang.com.au/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Offer"
+            }
+          ]
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://crownindianwindang.com.au/#website",
+          "url": "https://crownindianwindang.com.au/",
+          "name": "Crown Indian Cuisine Windang",
+          "description": "",
+          "publisher": {
+            "@id": "https://crownindianwindang.com.au/#organization"
+          },
+          "potentialAction": [
+            {
+              "@type": "SearchAction",
+              "target": {
+                "@type": "EntryPoint",
+                "urlTemplate": "https://crownindianwindang.com.au/?s={search_term_string}"
+              },
+              "query-input": {
+                "@type": "PropertyValueSpecification",
+                "valueRequired": true,
+                "valueName": "search_term_string"
+              }
+            }
+          ],
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "Organization",
+          "@id": "https://crownindianwindang.com.au/#organization",
+          "name": "Crown Indian Cuisine Windang",
+          "url": "https://crownindianwindang.com.au/",
+          "logo": {
+            "@type": "ImageObject",
+            "inLanguage": "en-US",
+            "@id": "https://crownindianwindang.com.au/#/schema/logo/image/",
+            "url": "https://crownindianwindang.com.au/wp-content/uploads/2025/09/whislod.png",
+            "contentUrl": "https://crownindianwindang.com.au/wp-content/uploads/2025/09/whislod.png",
+            "width": 280,
+            "height": 160,
+            "caption": "Crown Indian Cuisine Windang"
+          },
+          "image": {
+            "@id": "https://crownindianwindang.com.au/#/schema/logo/image/"
+          },
+          "sameAs": [
+            "https://www.facebook.com/crownindianwindang",
+            "https://www.instagram.com/crownindianwindang/",
+            "https://www.youtube.com/@CrownIndianWindang"
+          ]
+        }
+      ]
+    }
+  },
+  "structure": {
+    "headings": [
+      {
+        "level": "h2",
+        "text": "Offer"
+      }
+    ],
+    "links": [
+      {
+        "href": "https://crownindianwindang.com.au/wp-content/uploads/2026/07/WhatsApp-Image-2026-07-22-at-7.56.13-AM.jpeg",
+        "text": ""
+      },
+      {
+        "href": "https://crownindianwindang.com.au/wp-content/uploads/2026/04/WhatsApp-Image-2026-04-10-at-5.46.47-PM-1.jpeg",
+        "text": ""
+      },
+      {
+        "href": "https://crownindianwindang.com.au/wp-content/uploads/2026/03/WhatsApp-Image-2026-03-19-at-3.31.30-PM-1.jpeg",
+        "text": ""
+      },
+      {
+        "href": "https://crownindianwindang.com.au/wp-content/uploads/2026/03/WhatsApp-Image-2026-03-19-at-3.31.30-PM.jpeg",
+        "text": ""
+      },
+      {
+        "href": "https://crownindianwindang.com.au/wp-content/uploads/2026/03/WhatsApp-Image-2026-03-19-at-3.31.31-PM-1.jpeg",
+        "text": ""
+      },
+      {
+        "href": "https://crownindianwindang.com.au/wp-content/uploads/2026/03/WhatsApp-Image-2026-03-19-at-3.31.31-PM.jpeg",
+        "text": ""
+      }
+    ],
+    "forms": [],
+    "iframes": []
+  },
+  "content": {
+    "html": "<div class=\"elementor-element elementor-element-1818e1b e-flex e-con-boxed e-con e-parent\" data-id=\"1818e1b\" data-element_type=\"container\" data-settings=\"{&quot;background_background&quot;:&quot;classic&quot;}\"><div class=\"e-con-inner\"><div class=\"elementor-element elementor-element-d3677f1 e-con-full e-flex e-con e-child\" data-id=\"d3677f1\" data-element_type=\"container\"><div class=\"elementor-element elementor-element-31074bf elementor-widget elementor-widget-heading\" data-id=\"31074bf\" data-element_type=\"widget\" data-widget_type=\"heading.default\"><h2 class=\"elementor-heading-title elementor-size-default\">Offer</h2></div></div></div></div><div class=\"elementor-element elementor-element-c747a59 e-flex e-con-boxed e-con e-parent\" data-id=\"c747a59\" data-element_type=\"container\"><div class=\"e-con-inner\"><div class=\"elementor-element elementor-element-7151492 elementor-widget elementor-widget-gallery\" data-id=\"7151492\" data-element_type=\"widget\" data-settings=\"{&quot;gallery_layout&quot;:&quot;masonry&quot;,&quot;columns&quot;:3,&quot;lazyload&quot;:&quot;yes&quot;,&quot;columns_tablet&quot;:2,&quot;columns_mobile&quot;:1,&quot;gap&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:10,&quot;sizes&quot;:[]},&quot;gap_tablet&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:10,&quot;sizes&quot;:[]},&quot;gap_mobile&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:10,&quot;sizes&quot;:[]},&quot;link_to&quot;:&quot;file&quot;,&quot;overlay_background&quot;:&quot;yes&quot;,&quot;content_hover_animation&quot;:&quot;fade-in&quot;}\" data-widget_type=\"gallery.default\"><div class=\"elementor-gallery__container\">\n<a class=\"e-gallery-item elementor-gallery-item elementor-animated-content\" href=\"https://crownindianwindang.com.au/wp-content/uploads/2026/07/WhatsApp-Image-2026-07-22-at-7.56.13-AM.jpeg\" data-elementor-open-lightbox=\"yes\" data-elementor-lightbox-slideshow=\"7151492\" data-elementor-lightbox-title=\"Crown Indian Cuisine Windang Takeaway Offer\" data-elementor-lightbox-description=\"Image showcasing Indian dishes like curries, biryani, naan, and desserts from Crown Indian Cuisine Windang with a takeaway discount offer.\" data-e-action-hash=\"#elementor-action%3Aaction%3Dlightbox%26settings%3DeyJpZCI6MTc0MCwidXJsIjoiaHR0cHM6XC9cL2Nyb3duaW5kaWFud2luZGFuZy5jb20uYXVcL3dwLWNvbnRlbnRcL3VwbG9hZHNcLzIwMjZcLzA3XC9XaGF0c0FwcC1JbWFnZS0yMDI2LTA3LTIyLWF0LTcuNTYuMTMtQU0uanBlZyIsInNsaWRlc2hvdyI6IjcxNTE0OTIifQ%3D%3D\"><div class=\"e-gallery-image elementor-gallery-item__image\" data-thumbnail=\"https://crownindianwindang.com.au/wp-content/uploads/2026/07/WhatsApp-Image-2026-07-22-at-7.56.13-AM.jpeg\" data-width=\"1280\" data-height=\"1600\" aria-label=\"Indian takeaway dishes with discount offer at Crown Indian Cuisine Windang.\" role=\"img\"></div><div class=\"elementor-gallery-item__overlay\"></div>\n</a>\n<a class=\"e-gallery-item elementor-gallery-item elementor-animated-content\" href=\"https://crownindianwindang.com.au/wp-content/uploads/2026/04/WhatsApp-Image-2026-04-10-at-5.46.47-PM-1.jpeg\" data-elementor-open-lightbox=\"yes\" data-elementor-lightbox-slideshow=\"7151492\" data-elementor-lightbox-title=\"Dinner Thali Special at Crown Indian Cuisine Windang\" data-elementor-lightbox-description=\"Affordable Indian dinner thali featuring curries, naan, rice, salad, and raita, available daily from 5-9 PM at Crown Indian Cuisine Windang.\" data-e-action-hash=\"#elementor-action%3Aaction%3Dlightbox%26settings%3DeyJpZCI6MTY1MywidXJsIjoiaHR0cHM6XC9cL2Nyb3duaW5kaWFud2luZGFuZy5jb20uYXVcL3dwLWNvbnRlbnRcL3VwbG9hZHNcLzIwMjZcLzA0XC9XaGF0c0FwcC1JbWFnZS0yMDI2LTA0LTEwLWF0LTUuNDYuNDctUE0tMS5qcGVnIiwic2xpZGVzaG93IjoiNzE1MTQ5MiJ9\"><div class=\"e-gallery-image elementor-gallery-item__image\" data-thumbnail=\"https://crownindianwindang.com.au/wp-content/uploads/2026/04/WhatsApp-Image-2026-04-10-at-5.46.47-PM-1.jpeg\" data-width=\"1280\" data-height=\"1600\" aria-label=\"Dinner Thali with curries, naan, rice, salad, and raita for $20.\" role=\"img\"></div><div class=\"elementor-gallery-item__overlay\"></div>\n</a>\n<a class=\"e-gallery-item elementor-gallery-item elementor-animated-content\" href=\"https://crownindianwindang.com.au/wp-content/uploads/2026/03/WhatsApp-Image-2026-03-19-at-3.31.30-PM-1.jpeg\" data-elementor-open-lightbox=\"yes\" data-elementor-lightbox-slideshow=\"7151492\" data-elementor-lightbox-title=\"Crown Indian Cuisine Windang\" data-elementor-lightbox-description=\"Special Indian takeaway offer with starters, curry, rice, and naan for only $27.90 at Crown Indian Cuisine Windang.\" data-e-action-hash=\"#elementor-action%3Aaction%3Dlightbox%26settings%3DeyJpZCI6MTYxMiwidXJsIjoiaHR0cHM6XC9cL2Nyb3duaW5kaWFud2luZGFuZy5jb20uYXVcL3dwLWNvbnRlbnRcL3VwbG9hZHNcLzIwMjZcLzAzXC9XaGF0c0FwcC1JbWFnZS0yMDI2LTAzLTE5LWF0LTMuMzEuMzAtUE0tMS5qcGVnIiwic2xpZGVzaG93IjoiNzE1MTQ5MiJ9\"><div class=\"e-gallery-image elementor-gallery-item__image\" data-thumbnail=\"https://crownindianwindang.com.au/wp-content/uploads/2026/03/WhatsApp-Image-2026-03-19-at-3.31.30-PM-1.jpeg\" data-width=\"1280\" data-height=\"1600\" aria-label=\"Authentic Indian takeaway meals in Windang.\" role=\"img\"></div><div class=\"elementor-gallery-item__overlay\"></div>\n</a>\n<a class=\"e-gallery-item elementor-gallery-item elementor-animated-content\" href=\"https://crownindianwindang.com.au/wp-content/uploads/2026/03/WhatsApp-Image-2026-03-19-at-3.31.30-PM.jpeg\" data-elementor-open-lightbox=\"yes\" data-elementor-lightbox-slideshow=\"7151492\" data-elementor-lightbox-title=\"Jumbo Indian Cuisine Windang Takeaway Deal\" data-elementor-lightbox-description=\"A delicious Indian takeaway platter from Crown Indian Cuisine Windang, featuring starters, curries, rice, and naan, perfect for celebrations.\" data-e-action-hash=\"#elementor-action%3Aaction%3Dlightbox%26settings%3DeyJpZCI6MTYxMywidXJsIjoiaHR0cHM6XC9cL2Nyb3duaW5kaWFud2luZGFuZy5jb20uYXVcL3dwLWNvbnRlbnRcL3VwbG9hZHNcLzIwMjZcLzAzXC9XaGF0c0FwcC1JbWFnZS0yMDI2LTAzLTE5LWF0LTMuMzEuMzAtUE0uanBlZyIsInNsaWRlc2hvdyI6IjcxNTE0OTIifQ%3D%3D\"><div class=\"e-gallery-image elementor-gallery-item__image\" data-thumbnail=\"https://crownindianwindang.com.au/wp-content/uploads/2026/03/WhatsApp-Image-2026-03-19-at-3.31.30-PM.jpeg\" data-width=\"1280\" data-height=\"1600\" aria-label=\"Jumbo Indian Cuisine Windang takeaway platter with curries and rice.\" role=\"img\"></div><div class=\"elementor-gallery-item__overlay\"></div>\n</a>\n<a class=\"e-gallery-item elementor-gallery-item elementor-animated-content\" href=\"https://crownindianwindang.com.au/wp-content/uploads/2026/03/WhatsApp-Image-2026-03-19-at-3.31.31-PM-1.jpeg\" data-elementor-open-lightbox=\"yes\" data-elementor-lightbox-slideshow=\"7151492\" data-elementor-lightbox-title=\"Crown Indian Cuisine Windang\" data-elementor-lightbox-description=\"Enjoy a delicious Indian family meal with curries, naan, and starters at Crown Indian Cuisine Windang.\" data-e-action-hash=\"#elementor-action%3Aaction%3Dlightbox%26settings%3DeyJpZCI6MTYxNCwidXJsIjoiaHR0cHM6XC9cL2Nyb3duaW5kaWFud2luZGFuZy5jb20uYXVcL3dwLWNvbnRlbnRcL3VwbG9hZHNcLzIwMjZcLzAzXC9XaGF0c0FwcC1JbWFnZS0yMDI2LTAzLTE5LWF0LTMuMzEuMzEtUE0tMS5qcGVnIiwic2xpZGVzaG93IjoiNzE1MTQ5MiJ9\"><div class=\"e-gallery-image elementor-gallery-item__image\" data-thumbnail=\"https://crownindianwindang.com.au/wp-content/uploads/2026/03/WhatsApp-Image-2026-03-19-at-3.31.31-PM-1.jpeg\" data-width=\"1280\" data-height=\"1600\" aria-label=\"Indian Takeaway Family Meal Deal.\" role=\"img\"></div><div class=\"elementor-gallery-item__overlay\"></div>\n</a>\n<a class=\"e-gallery-item elementor-gallery-item elementor-animated-content\" href=\"https://crownindianwindang.com.au/wp-content/uploads/2026/03/WhatsApp-Image-2026-03-19-at-3.31.31-PM.jpeg\" data-elementor-open-lightbox=\"yes\" data-elementor-lightbox-slideshow=\"7151492\" data-elementor-lightbox-title=\"Crown Indian Cuisine Windang\" data-elementor-lightbox-description=\"A delicious Indian takeaway meal for couples, including curries, rice, and naan, perfect for sharing at Crown Indian Cuisine Windang.\" data-e-action-hash=\"#elementor-action%3Aaction%3Dlightbox%26settings%3DeyJpZCI6MTYxNSwidXJsIjoiaHR0cHM6XC9cL2Nyb3duaW5kaWFud2luZGFuZy5jb20uYXVcL3dwLWNvbnRlbnRcL3VwbG9hZHNcLzIwMjZcLzAzXC9XaGF0c0FwcC1JbWFnZS0yMDI2LTAzLTE5LWF0LTMuMzEuMzEtUE0uanBlZyIsInNsaWRlc2hvdyI6IjcxNTE0OTIifQ%3D%3D\"><div class=\"e-gallery-image elementor-gallery-item__image\" data-thumbnail=\"https://crownindianwindang.com.au/wp-content/uploads/2026/03/WhatsApp-Image-2026-03-19-at-3.31.31-PM.jpeg\" data-width=\"1280\" data-height=\"1600\" aria-label=\"Indian Takeaway Meal for Couples.\" role=\"img\"></div><div class=\"elementor-gallery-item__overlay\"></div>\n</a></div></div></div></div>",
+    "wpRenderedHtml": "\t\t<div data-elementor-type=\"wp-page\" data-elementor-id=\"28\" class=\"elementor elementor-28\" data-elementor-post-type=\"page\">\n\t\t\t\t<div class=\"elementor-element elementor-element-1818e1b e-flex e-con-boxed e-con e-parent\" data-id=\"1818e1b\" data-element_type=\"container\" data-settings=\"{&quot;background_background&quot;:&quot;classic&quot;}\">\n\t\t\t\t\t<div class=\"e-con-inner\">\n\t\t<div class=\"elementor-element elementor-element-d3677f1 e-con-full e-flex e-con e-child\" data-id=\"d3677f1\" data-element_type=\"container\">\n\t\t\t\t</div>\n\t\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t<div class=\"elementor-element elementor-element-c747a59 e-flex e-con-boxed e-con e-parent\" data-id=\"c747a59\" data-element_type=\"container\">\n\t\t\t\t\t<div class=\"e-con-inner\">\n\t\t\t\t<div class=\"elementor-element elementor-element-7151492 elementor-widget elementor-widget-gallery\" data-id=\"7151492\" data-element_type=\"widget\" data-settings=\"{&quot;gallery_layout&quot;:&quot;masonry&quot;,&quot;columns&quot;:3,&quot;lazyload&quot;:&quot;yes&quot;,&quot;columns_tablet&quot;:2,&quot;columns_mobile&quot;:1,&quot;gap&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:10,&quot;sizes&quot;:[]},&quot;gap_tablet&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:10,&quot;sizes&quot;:[]},&quot;gap_mobile&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:10,&quot;sizes&quot;:[]},&quot;link_to&quot;:&quot;file&quot;,&quot;overlay_background&quot;:&quot;yes&quot;,&quot;content_hover_animation&quot;:&quot;fade-in&quot;}\" data-widget_type=\"gallery.default\">\n\t\t\t\t\t\t\t<div class=\"elementor-gallery__container\">\n\t\t\t\t\t\t\t<a class=\"e-gallery-item elementor-gallery-item elementor-animated-content\" href=\"https://crownindianwindang.com.au/wp-content/uploads/2026/07/WhatsApp-Image-2026-07-22-at-7.56.13-AM.jpeg\" data-elementor-open-lightbox=\"yes\" data-elementor-lightbox-slideshow=\"7151492\" data-elementor-lightbox-title=\"Crown Indian Cuisine Windang Takeaway Offer\" data-elementor-lightbox-description=\"Image showcasing Indian dishes like curries, biryani, naan, and desserts from Crown Indian Cuisine Windang with a takeaway discount offer.\" data-e-action-hash=\"#elementor-action%3Aaction%3Dlightbox%26settings%3DeyJpZCI6MTc0MCwidXJsIjoiaHR0cHM6XC9cL2Nyb3duaW5kaWFud2luZGFuZy5jb20uYXVcL3dwLWNvbnRlbnRcL3VwbG9hZHNcLzIwMjZcLzA3XC9XaGF0c0FwcC1JbWFnZS0yMDI2LTA3LTIyLWF0LTcuNTYuMTMtQU0uanBlZyIsInNsaWRlc2hvdyI6IjcxNTE0OTIifQ%3D%3D\">\n\t\t\t\t\t<div class=\"e-gallery-image elementor-gallery-item__image\" data-thumbnail=\"https://crownindianwindang.com.au/wp-content/uploads/2026/07/WhatsApp-Image-2026-07-22-at-7.56.13-AM.jpeg\" data-width=\"1280\" data-height=\"1600\" aria-label=\"Indian takeaway dishes with discount offer at Crown Indian Cuisine Windang.\" role=\"img\" ></div>\n\t\t\t\t\t\t\t\t\t\t\t<div class=\"elementor-gallery-item__overlay\"></div>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t</a>\n\t\t\t\t\t\t\t<a class=\"e-gallery-item elementor-gallery-item elementor-animated-content\" href=\"https://crownindianwindang.com.au/wp-content/uploads/2026/04/WhatsApp-Image-2026-04-10-at-5.46.47-PM-1.jpeg\" data-elementor-open-lightbox=\"yes\" data-elementor-lightbox-slideshow=\"7151492\" data-elementor-lightbox-title=\"Dinner Thali Special at Crown Indian Cuisine Windang\" data-elementor-lightbox-description=\"Affordable Indian dinner thali featuring curries, naan, rice, salad, and raita, available daily from 5-9 PM at Crown Indian Cuisine Windang.\" data-e-action-hash=\"#elementor-action%3Aaction%3Dlightbox%26settings%3DeyJpZCI6MTY1MywidXJsIjoiaHR0cHM6XC9cL2Nyb3duaW5kaWFud2luZGFuZy5jb20uYXVcL3dwLWNvbnRlbnRcL3VwbG9hZHNcLzIwMjZcLzA0XC9XaGF0c0FwcC1JbWFnZS0yMDI2LTA0LTEwLWF0LTUuNDYuNDctUE0tMS5qcGVnIiwic2xpZGVzaG93IjoiNzE1MTQ5MiJ9\">\n\t\t\t\t\t<div class=\"e-gallery-image elementor-gallery-item__image\" data-thumbnail=\"https://crownindianwindang.com.au/wp-content/uploads/2026/04/WhatsApp-Image-2026-04-10-at-5.46.47-PM-1.jpeg\" data-width=\"1280\" data-height=\"1600\" aria-label=\"Dinner Thali with curries, naan, rice, salad, and raita for $20.\" role=\"img\" ></div>\n\t\t\t\t\t\t\t\t\t\t\t<div class=\"elementor-gallery-item__overlay\"></div>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t</a>\n\t\t\t\t\t\t\t<a class=\"e-gallery-item elementor-gallery-item elementor-animated-content\" href=\"https://crownindianwindang.com.au/wp-content/uploads/2026/03/WhatsApp-Image-2026-03-19-at-3.31.30-PM-1.jpeg\" data-elementor-open-lightbox=\"yes\" data-elementor-lightbox-slideshow=\"7151492\" data-elementor-lightbox-title=\"Crown Indian Cuisine Windang\" data-elementor-lightbox-description=\"Special Indian takeaway offer with starters, curry, rice, and naan for only $27.90 at Crown Indian Cuisine Windang.\" data-e-action-hash=\"#elementor-action%3Aaction%3Dlightbox%26settings%3DeyJpZCI6MTYxMiwidXJsIjoiaHR0cHM6XC9cL2Nyb3duaW5kaWFud2luZGFuZy5jb20uYXVcL3dwLWNvbnRlbnRcL3VwbG9hZHNcLzIwMjZcLzAzXC9XaGF0c0FwcC1JbWFnZS0yMDI2LTAzLTE5LWF0LTMuMzEuMzAtUE0tMS5qcGVnIiwic2xpZGVzaG93IjoiNzE1MTQ5MiJ9\">\n\t\t\t\t\t<div class=\"e-gallery-image elementor-gallery-item__image\" data-thumbnail=\"https://crownindianwindang.com.au/wp-content/uploads/2026/03/WhatsApp-Image-2026-03-19-at-3.31.30-PM-1.jpeg\" data-width=\"1280\" data-height=\"1600\" aria-label=\"Authentic Indian takeaway meals in Windang.\" role=\"img\" ></div>\n\t\t\t\t\t\t\t\t\t\t\t<div class=\"elementor-gallery-item__overlay\"></div>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t</a>\n\t\t\t\t\t\t\t<a class=\"e-gallery-item elementor-gallery-item elementor-animated-content\" href=\"https://crownindianwindang.com.au/wp-content/uploads/2026/03/WhatsApp-Image-2026-03-19-at-3.31.30-PM.jpeg\" data-elementor-open-lightbox=\"yes\" data-elementor-lightbox-slideshow=\"7151492\" data-elementor-lightbox-title=\"Jumbo Indian Cuisine Windang Takeaway Deal\" data-elementor-lightbox-description=\"A delicious Indian takeaway platter from Crown Indian Cuisine Windang, featuring starters, curries, rice, and naan, perfect for celebrations.\" data-e-action-hash=\"#elementor-action%3Aaction%3Dlightbox%26settings%3DeyJpZCI6MTYxMywidXJsIjoiaHR0cHM6XC9cL2Nyb3duaW5kaWFud2luZGFuZy5jb20uYXVcL3dwLWNvbnRlbnRcL3VwbG9hZHNcLzIwMjZcLzAzXC9XaGF0c0FwcC1JbWFnZS0yMDI2LTAzLTE5LWF0LTMuMzEuMzAtUE0uanBlZyIsInNsaWRlc2hvdyI6IjcxNTE0OTIifQ%3D%3D\">\n\t\t\t\t\t<div class=\"e-gallery-image elementor-gallery-item__image\" data-thumbnail=\"https://crownindianwindang.com.au/wp-content/uploads/2026/03/WhatsApp-Image-2026-03-19-at-3.31.30-PM.jpeg\" data-width=\"1280\" data-height=\"1600\" aria-label=\"Jumbo Indian Cuisine Windang takeaway platter with curries and rice.\" role=\"img\" ></div>\n\t\t\t\t\t\t\t\t\t\t\t<div class=\"elementor-gallery-item__overlay\"></div>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t</a>\n\t\t\t\t\t\t\t<a class=\"e-gallery-item elementor-gallery-item elementor-animated-content\" href=\"https://crownindianwindang.com.au/wp-content/uploads/2026/03/WhatsApp-Image-2026-03-19-at-3.31.31-PM-1.jpeg\" data-elementor-open-lightbox=\"yes\" data-elementor-lightbox-slideshow=\"7151492\" data-elementor-lightbox-title=\"Crown Indian Cuisine Windang\" data-elementor-lightbox-description=\"Enjoy a delicious Indian family meal with curries, naan, and starters at Crown Indian Cuisine Windang.\" data-e-action-hash=\"#elementor-action%3Aaction%3Dlightbox%26settings%3DeyJpZCI6MTYxNCwidXJsIjoiaHR0cHM6XC9cL2Nyb3duaW5kaWFud2luZGFuZy5jb20uYXVcL3dwLWNvbnRlbnRcL3VwbG9hZHNcLzIwMjZcLzAzXC9XaGF0c0FwcC1JbWFnZS0yMDI2LTAzLTE5LWF0LTMuMzEuMzEtUE0tMS5qcGVnIiwic2xpZGVzaG93IjoiNzE1MTQ5MiJ9\">\n\t\t\t\t\t<div class=\"e-gallery-image elementor-gallery-item__image\" data-thumbnail=\"https://crownindianwindang.com.au/wp-content/uploads/2026/03/WhatsApp-Image-2026-03-19-at-3.31.31-PM-1.jpeg\" data-width=\"1280\" data-height=\"1600\" aria-label=\"Indian Takeaway Family Meal Deal.\" role=\"img\" ></div>\n\t\t\t\t\t\t\t\t\t\t\t<div class=\"elementor-gallery-item__overlay\"></div>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t</a>\n\t\t\t\t\t\t\t<a class=\"e-gallery-item elementor-gallery-item elementor-animated-content\" href=\"https://crownindianwindang.com.au/wp-content/uploads/2026/03/WhatsApp-Image-2026-03-19-at-3.31.31-PM.jpeg\" data-elementor-open-lightbox=\"yes\" data-elementor-lightbox-slideshow=\"7151492\" data-elementor-lightbox-title=\"Crown Indian Cuisine Windang\" data-elementor-lightbox-description=\"A delicious Indian takeaway meal for couples, including curries, rice, and naan, perfect for sharing at Crown Indian Cuisine Windang.\" data-e-action-hash=\"#elementor-action%3Aaction%3Dlightbox%26settings%3DeyJpZCI6MTYxNSwidXJsIjoiaHR0cHM6XC9cL2Nyb3duaW5kaWFud2luZGFuZy5jb20uYXVcL3dwLWNvbnRlbnRcL3VwbG9hZHNcLzIwMjZcLzAzXC9XaGF0c0FwcC1JbWFnZS0yMDI2LTAzLTE5LWF0LTMuMzEuMzEtUE0uanBlZyIsInNsaWRlc2hvdyI6IjcxNTE0OTIifQ%3D%3D\">\n\t\t\t\t\t<div class=\"e-gallery-image elementor-gallery-item__image\" data-thumbnail=\"https://crownindianwindang.com.au/wp-content/uploads/2026/03/WhatsApp-Image-2026-03-19-at-3.31.31-PM.jpeg\" data-width=\"1280\" data-height=\"1600\" aria-label=\"Indian Takeaway Meal for Couples.\" role=\"img\" ></div>\n\t\t\t\t\t\t\t\t\t\t\t<div class=\"elementor-gallery-item__overlay\"></div>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t</a>\n\t\t\t\t\t</div>\n\t\t\t\t\t</div>\n\t\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t",
+    "markdown": "## Offer\n\n[\n\n](https://crownindianwindang.com.au/wp-content/uploads/2026/07/WhatsApp-Image-2026-07-22-at-7.56.13-AM.jpeg)[\n\n](https://crownindianwindang.com.au/wp-content/uploads/2026/04/WhatsApp-Image-2026-04-10-at-5.46.47-PM-1.jpeg)[\n\n](https://crownindianwindang.com.au/wp-content/uploads/2026/03/WhatsApp-Image-2026-03-19-at-3.31.30-PM-1.jpeg)[\n\n](https://crownindianwindang.com.au/wp-content/uploads/2026/03/WhatsApp-Image-2026-03-19-at-3.31.30-PM.jpeg)[\n\n](https://crownindianwindang.com.au/wp-content/uploads/2026/03/WhatsApp-Image-2026-03-19-at-3.31.31-PM-1.jpeg)[\n\n](https://crownindianwindang.com.au/wp-content/uploads/2026/03/WhatsApp-Image-2026-03-19-at-3.31.31-PM.jpeg)",
+    "plainText": "Offer"
+  },
+  "mediaUsed": [
+    {
+      "url": "https://crownindianwindang.com.au/wp-content/uploads/2025/09/crom.png",
+      "kind": "img-lazy",
+      "alt": "alt=\"logo1\"",
+      "width": "280",
+      "height": "160"
+    },
+    {
+      "url": "https://crownindianwindang.com.au/wp-content/uploads/2025/09/whislod.png",
+      "kind": "img-lazy",
+      "alt": "alt=\"logo2\"",
+      "width": "280",
+      "height": "160"
+    },
+    {
+      "url": "https://crownindianwindang.com.au/wp-content/uploads/2025/09/favnew.png",
+      "kind": "meta-image"
+    },
+    {
+      "url": "https://crownindianwindang.com.au/wp-content/uploads/2026/07/WhatsApp-Image-2026-07-22-at-7.56.13-AM.jpeg",
+      "kind": "linked-media",
+      "alt": ""
+    },
+    {
+      "url": "https://crownindianwindang.com.au/wp-content/uploads/2026/04/WhatsApp-Image-2026-04-10-at-5.46.47-PM-1.jpeg",
+      "kind": "linked-media",
+      "alt": ""
+    },
+    {
+      "url": "https://crownindianwindang.com.au/wp-content/uploads/2026/03/WhatsApp-Image-2026-03-19-at-3.31.30-PM-1.jpeg",
+      "kind": "linked-media",
+      "alt": ""
+    },
+    {
+      "url": "https://crownindianwindang.com.au/wp-content/uploads/2026/03/WhatsApp-Image-2026-03-19-at-3.31.30-PM.jpeg",
+      "kind": "linked-media",
+      "alt": ""
+    },
+    {
+      "url": "https://crownindianwindang.com.au/wp-content/uploads/2026/03/WhatsApp-Image-2026-03-19-at-3.31.31-PM-1.jpeg",
+      "kind": "linked-media",
+      "alt": ""
+    },
+    {
+      "url": "https://crownindianwindang.com.au/wp-content/uploads/2026/03/WhatsApp-Image-2026-03-19-at-3.31.31-PM.jpeg",
+      "kind": "linked-media",
+      "alt": ""
+    }
+  ]
+}

@@ -1,0 +1,586 @@
+{
+  "id": 1472,
+  "slug": "a-taste-of-indian-delicacies",
+  "route": "/a-taste-of-indian-delicacies/",
+  "url": "https://crownindianwindang.com.au/a-taste-of-indian-delicacies/",
+  "date": "2025-11-26T09:40:42",
+  "dateGmt": "2025-11-26T09:40:42",
+  "modified": "2026-05-22T06:54:50",
+  "modifiedGmt": "2026-05-22T06:54:50",
+  "wpTitle": "A Taste of Indian Delicacies",
+  "excerptHtml": "<p>A taste of a delectable dish triggers a lot of sensations: joy, comfort, memories, and love, too and sadly, a lack of change bores the taste buds. We all long for something different, something new and fresh. It&#8217;s exciting! A taste of something different gives us an opportunity to create a new memory, to discover [&hellip;]</p>\n",
+  "excerptText": "A taste of a delectable dish triggers a lot of sensations: joy, comfort, memories, and love, too and sadly, a lack of change bores the taste buds. We all long for something different, something new and fresh. It’s exciting! A taste of something different gives us an opportunity to create a new memory, to discover […]",
+  "author": {
+    "id": 1,
+    "name": "admin",
+    "slug": "admin_79tmk8fe"
+  },
+  "categories": [
+    {
+      "id": 9,
+      "name": "Indian Food",
+      "slug": "indian-food"
+    },
+    {
+      "id": 10,
+      "name": "Indian Restaurant",
+      "slug": "indian-restaurant"
+    }
+  ],
+  "tags": [
+    {
+      "id": 11,
+      "name": "best indian restaurant",
+      "slug": "best-indian-restaurant"
+    },
+    {
+      "id": 14,
+      "name": "best indian restaurant in Windang",
+      "slug": "best-indian-restaurant-in-windang"
+    },
+    {
+      "id": 13,
+      "name": "indian food",
+      "slug": "indian-food"
+    }
+  ],
+  "featuredImage": {
+    "id": 1694,
+    "url": "https://crownindianwindang.com.au/wp-content/uploads/2025/11/Brown-Elegant-Food-Menu-Banner-10.png",
+    "alt": "Delicious Indian dishes including curries, biryanis, and naan at Crown Indian Windang. Experience au.",
+    "width": 1280,
+    "height": 720
+  },
+  "seo": {
+    "title": "A Taste of Indian Delicacies – Explore India’s Finest Flavours",
+    "canonical": "https://crownindianwindang.com.au/a-taste-of-indian-delicacies/",
+    "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+    "description": "Enjoy a flavorful journey through India with delicacies that highlight rich spices, cultural traditions, and unforgettable taste.",
+    "meta": {
+      "viewport": "width=device-width, initial-scale=1",
+      "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+      "description": "Enjoy a flavorful journey through India with delicacies that highlight rich spices, cultural traditions, and unforgettable taste.",
+      "author": "admin",
+      "generator": "Elementor 3.31.5; features: e_font_icon_svg, additional_custom_breakpoints, e_element_cache; settings: css_print_method-external, google_font-enabled, font_display-swap",
+      "msapplication-TileImage": "https://crownindianwindang.com.au/wp-content/uploads/2025/09/favnew.png"
+    },
+    "openGraph": {
+      "og:locale": "en_US",
+      "og:type": "article",
+      "og:title": "A Taste of Indian Delicacies – Explore India’s Finest Flavours",
+      "og:description": "Enjoy a flavorful journey through India with delicacies that highlight rich spices, cultural traditions, and unforgettable taste.",
+      "og:url": "https://crownindianwindang.com.au/a-taste-of-indian-delicacies/",
+      "og:site_name": "Crown Indian Cuisine Windang",
+      "article:publisher": "https://www.facebook.com/crownindianwindang",
+      "article:published_time": "2025-11-26T09:40:42+00:00",
+      "article:modified_time": "2026-05-22T06:54:50+00:00",
+      "og:image": "https://crownindianwindang.com.au/wp-content/uploads/2025/11/Brown-Elegant-Food-Menu-Banner-10-1024x576.png",
+      "og:image:width": "1024",
+      "og:image:height": "576",
+      "og:image:type": "image/png"
+    },
+    "twitter": {
+      "twitter:card": "summary_large_image",
+      "twitter:label1": "Written by",
+      "twitter:data1": "admin",
+      "twitter:label2": "Est. reading time",
+      "twitter:data2": "4 minutes"
+    },
+    "links": {
+      "canonical": "https://crownindianwindang.com.au/a-taste-of-indian-delicacies/",
+      "icon": [
+        "https://crownindianwindang.com.au/wp-content/uploads/2025/09/favnew.png",
+        "https://crownindianwindang.com.au/wp-content/uploads/2025/09/favnew.png"
+      ],
+      "apple-touch-icon": "https://crownindianwindang.com.au/wp-content/uploads/2025/09/favnew.png"
+    },
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "Article",
+            "@id": "https://crownindianwindang.com.au/a-taste-of-indian-delicacies/#article",
+            "isPartOf": {
+              "@id": "https://crownindianwindang.com.au/a-taste-of-indian-delicacies/"
+            },
+            "author": {
+              "name": "admin",
+              "@id": "https://crownindianwindang.com.au/#/schema/person/58afb82a2d5e4fcf8664652c3e50338d"
+            },
+            "headline": "A Taste of Indian Delicacies",
+            "datePublished": "2025-11-26T09:40:42+00:00",
+            "dateModified": "2026-05-22T06:54:50+00:00",
+            "mainEntityOfPage": {
+              "@id": "https://crownindianwindang.com.au/a-taste-of-indian-delicacies/"
+            },
+            "wordCount": 676,
+            "commentCount": 0,
+            "publisher": {
+              "@id": "https://crownindianwindang.com.au/#organization"
+            },
+            "image": {
+              "@id": "https://crownindianwindang.com.au/a-taste-of-indian-delicacies/#primaryimage"
+            },
+            "thumbnailUrl": "https://crownindianwindang.com.au/wp-content/uploads/2025/11/Brown-Elegant-Food-Menu-Banner-10.png",
+            "keywords": [
+              "best indian restaurant",
+              "best indian restaurant in Windang",
+              "indian food"
+            ],
+            "articleSection": [
+              "Indian Food",
+              "Indian Restaurant"
+            ],
+            "inLanguage": "en-US",
+            "potentialAction": [
+              {
+                "@type": "CommentAction",
+                "name": "Comment",
+                "target": [
+                  "https://crownindianwindang.com.au/a-taste-of-indian-delicacies/#respond"
+                ]
+              }
+            ]
+          },
+          {
+            "@type": "WebPage",
+            "@id": "https://crownindianwindang.com.au/a-taste-of-indian-delicacies/",
+            "url": "https://crownindianwindang.com.au/a-taste-of-indian-delicacies/",
+            "name": "A Taste of Indian Delicacies – Explore India’s Finest Flavours",
+            "isPartOf": {
+              "@id": "https://crownindianwindang.com.au/#website"
+            },
+            "primaryImageOfPage": {
+              "@id": "https://crownindianwindang.com.au/a-taste-of-indian-delicacies/#primaryimage"
+            },
+            "image": {
+              "@id": "https://crownindianwindang.com.au/a-taste-of-indian-delicacies/#primaryimage"
+            },
+            "thumbnailUrl": "https://crownindianwindang.com.au/wp-content/uploads/2025/11/Brown-Elegant-Food-Menu-Banner-10.png",
+            "datePublished": "2025-11-26T09:40:42+00:00",
+            "dateModified": "2026-05-22T06:54:50+00:00",
+            "description": "Enjoy a flavorful journey through India with delicacies that highlight rich spices, cultural traditions, and unforgettable taste.",
+            "breadcrumb": {
+              "@id": "https://crownindianwindang.com.au/a-taste-of-indian-delicacies/#breadcrumb"
+            },
+            "inLanguage": "en-US",
+            "potentialAction": [
+              {
+                "@type": "ReadAction",
+                "target": [
+                  "https://crownindianwindang.com.au/a-taste-of-indian-delicacies/"
+                ]
+              }
+            ]
+          },
+          {
+            "@type": "ImageObject",
+            "inLanguage": "en-US",
+            "@id": "https://crownindianwindang.com.au/a-taste-of-indian-delicacies/#primaryimage",
+            "url": "https://crownindianwindang.com.au/wp-content/uploads/2025/11/Brown-Elegant-Food-Menu-Banner-10.png",
+            "contentUrl": "https://crownindianwindang.com.au/wp-content/uploads/2025/11/Brown-Elegant-Food-Menu-Banner-10.png",
+            "width": 1280,
+            "height": 720,
+            "caption": "Enjoy a variety of traditional Indian delicacies at Crown Indian Windang, featuring flavorful curries, biryanis, and freshly baked naan bread."
+          },
+          {
+            "@type": "BreadcrumbList",
+            "@id": "https://crownindianwindang.com.au/a-taste-of-indian-delicacies/#breadcrumb",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://crownindianwindang.com.au/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "A Taste of Indian Delicacies"
+              }
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://crownindianwindang.com.au/#website",
+            "url": "https://crownindianwindang.com.au/",
+            "name": "Crown Indian Cuisine Windang",
+            "description": "",
+            "publisher": {
+              "@id": "https://crownindianwindang.com.au/#organization"
+            },
+            "potentialAction": [
+              {
+                "@type": "SearchAction",
+                "target": {
+                  "@type": "EntryPoint",
+                  "urlTemplate": "https://crownindianwindang.com.au/?s={search_term_string}"
+                },
+                "query-input": {
+                  "@type": "PropertyValueSpecification",
+                  "valueRequired": true,
+                  "valueName": "search_term_string"
+                }
+              }
+            ],
+            "inLanguage": "en-US"
+          },
+          {
+            "@type": "Organization",
+            "@id": "https://crownindianwindang.com.au/#organization",
+            "name": "Crown Indian Cuisine Windang",
+            "url": "https://crownindianwindang.com.au/",
+            "logo": {
+              "@type": "ImageObject",
+              "inLanguage": "en-US",
+              "@id": "https://crownindianwindang.com.au/#/schema/logo/image/",
+              "url": "https://crownindianwindang.com.au/wp-content/uploads/2025/09/whislod.png",
+              "contentUrl": "https://crownindianwindang.com.au/wp-content/uploads/2025/09/whislod.png",
+              "width": 280,
+              "height": 160,
+              "caption": "Crown Indian Cuisine Windang"
+            },
+            "image": {
+              "@id": "https://crownindianwindang.com.au/#/schema/logo/image/"
+            },
+            "sameAs": [
+              "https://www.facebook.com/crownindianwindang",
+              "https://www.instagram.com/crownindianwindang/",
+              "https://www.youtube.com/@CrownIndianWindang"
+            ]
+          },
+          {
+            "@type": "Person",
+            "@id": "https://crownindianwindang.com.au/#/schema/person/58afb82a2d5e4fcf8664652c3e50338d",
+            "name": "admin",
+            "image": {
+              "@type": "ImageObject",
+              "inLanguage": "en-US",
+              "@id": "https://crownindianwindang.com.au/wp-content/litespeed/avatar/36d01b5a7e6c9204a34bcf2fa1a4d3e2.jpg?ver=1797706579",
+              "url": "https://crownindianwindang.com.au/wp-content/litespeed/avatar/36d01b5a7e6c9204a34bcf2fa1a4d3e2.jpg?ver=1797706579",
+              "contentUrl": "https://crownindianwindang.com.au/wp-content/litespeed/avatar/36d01b5a7e6c9204a34bcf2fa1a4d3e2.jpg?ver=1797706579",
+              "caption": "admin"
+            },
+            "sameAs": [
+              "https://mittalforgings.in/crown02"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "yoastHeadJson": {
+    "title": "A Taste of Indian Delicacies – Explore India’s Finest Flavours",
+    "description": "Enjoy a flavorful journey through India with delicacies that highlight rich spices, cultural traditions, and unforgettable taste.",
+    "robots": {
+      "index": "index",
+      "follow": "follow",
+      "max-snippet": "max-snippet:-1",
+      "max-image-preview": "max-image-preview:large",
+      "max-video-preview": "max-video-preview:-1"
+    },
+    "canonical": "https://crownindianwindang.com.au/a-taste-of-indian-delicacies/",
+    "og_locale": "en_US",
+    "og_type": "article",
+    "og_title": "A Taste of Indian Delicacies – Explore India’s Finest Flavours",
+    "og_description": "Enjoy a flavorful journey through India with delicacies that highlight rich spices, cultural traditions, and unforgettable taste.",
+    "og_url": "https://crownindianwindang.com.au/a-taste-of-indian-delicacies/",
+    "og_site_name": "Crown Indian Cuisine Windang",
+    "article_publisher": "https://www.facebook.com/crownindianwindang",
+    "article_published_time": "2025-11-26T09:40:42+00:00",
+    "article_modified_time": "2026-05-22T06:54:50+00:00",
+    "og_image": [
+      {
+        "width": 1024,
+        "height": 576,
+        "url": "https://crownindianwindang.com.au/wp-content/uploads/2025/11/Brown-Elegant-Food-Menu-Banner-10-1024x576.png",
+        "type": "image/png"
+      }
+    ],
+    "author": "admin",
+    "twitter_card": "summary_large_image",
+    "twitter_misc": {
+      "Written by": "admin",
+      "Est. reading time": "4 minutes"
+    },
+    "schema": {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Article",
+          "@id": "https://crownindianwindang.com.au/a-taste-of-indian-delicacies/#article",
+          "isPartOf": {
+            "@id": "https://crownindianwindang.com.au/a-taste-of-indian-delicacies/"
+          },
+          "author": {
+            "name": "admin",
+            "@id": "https://crownindianwindang.com.au/#/schema/person/58afb82a2d5e4fcf8664652c3e50338d"
+          },
+          "headline": "A Taste of Indian Delicacies",
+          "datePublished": "2025-11-26T09:40:42+00:00",
+          "dateModified": "2026-05-22T06:54:50+00:00",
+          "mainEntityOfPage": {
+            "@id": "https://crownindianwindang.com.au/a-taste-of-indian-delicacies/"
+          },
+          "wordCount": 676,
+          "commentCount": 0,
+          "publisher": {
+            "@id": "https://crownindianwindang.com.au/#organization"
+          },
+          "image": {
+            "@id": "https://crownindianwindang.com.au/a-taste-of-indian-delicacies/#primaryimage"
+          },
+          "thumbnailUrl": "https://crownindianwindang.com.au/wp-content/uploads/2025/11/Brown-Elegant-Food-Menu-Banner-10.png",
+          "keywords": [
+            "best indian restaurant",
+            "best indian restaurant in Windang",
+            "indian food"
+          ],
+          "articleSection": [
+            "Indian Food",
+            "Indian Restaurant"
+          ],
+          "inLanguage": "en-US",
+          "potentialAction": [
+            {
+              "@type": "CommentAction",
+              "name": "Comment",
+              "target": [
+                "https://crownindianwindang.com.au/a-taste-of-indian-delicacies/#respond"
+              ]
+            }
+          ]
+        },
+        {
+          "@type": "WebPage",
+          "@id": "https://crownindianwindang.com.au/a-taste-of-indian-delicacies/",
+          "url": "https://crownindianwindang.com.au/a-taste-of-indian-delicacies/",
+          "name": "A Taste of Indian Delicacies – Explore India’s Finest Flavours",
+          "isPartOf": {
+            "@id": "https://crownindianwindang.com.au/#website"
+          },
+          "primaryImageOfPage": {
+            "@id": "https://crownindianwindang.com.au/a-taste-of-indian-delicacies/#primaryimage"
+          },
+          "image": {
+            "@id": "https://crownindianwindang.com.au/a-taste-of-indian-delicacies/#primaryimage"
+          },
+          "thumbnailUrl": "https://crownindianwindang.com.au/wp-content/uploads/2025/11/Brown-Elegant-Food-Menu-Banner-10.png",
+          "datePublished": "2025-11-26T09:40:42+00:00",
+          "dateModified": "2026-05-22T06:54:50+00:00",
+          "description": "Enjoy a flavorful journey through India with delicacies that highlight rich spices, cultural traditions, and unforgettable taste.",
+          "breadcrumb": {
+            "@id": "https://crownindianwindang.com.au/a-taste-of-indian-delicacies/#breadcrumb"
+          },
+          "inLanguage": "en-US",
+          "potentialAction": [
+            {
+              "@type": "ReadAction",
+              "target": [
+                "https://crownindianwindang.com.au/a-taste-of-indian-delicacies/"
+              ]
+            }
+          ]
+        },
+        {
+          "@type": "ImageObject",
+          "inLanguage": "en-US",
+          "@id": "https://crownindianwindang.com.au/a-taste-of-indian-delicacies/#primaryimage",
+          "url": "https://crownindianwindang.com.au/wp-content/uploads/2025/11/Brown-Elegant-Food-Menu-Banner-10.png",
+          "contentUrl": "https://crownindianwindang.com.au/wp-content/uploads/2025/11/Brown-Elegant-Food-Menu-Banner-10.png",
+          "width": 1280,
+          "height": 720,
+          "caption": "Enjoy a variety of traditional Indian delicacies at Crown Indian Windang, featuring flavorful curries, biryanis, and freshly baked naan bread."
+        },
+        {
+          "@type": "BreadcrumbList",
+          "@id": "https://crownindianwindang.com.au/a-taste-of-indian-delicacies/#breadcrumb",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://crownindianwindang.com.au/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "A Taste of Indian Delicacies"
+            }
+          ]
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://crownindianwindang.com.au/#website",
+          "url": "https://crownindianwindang.com.au/",
+          "name": "Crown Indian Cuisine Windang",
+          "description": "",
+          "publisher": {
+            "@id": "https://crownindianwindang.com.au/#organization"
+          },
+          "potentialAction": [
+            {
+              "@type": "SearchAction",
+              "target": {
+                "@type": "EntryPoint",
+                "urlTemplate": "https://crownindianwindang.com.au/?s={search_term_string}"
+              },
+              "query-input": {
+                "@type": "PropertyValueSpecification",
+                "valueRequired": true,
+                "valueName": "search_term_string"
+              }
+            }
+          ],
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "Organization",
+          "@id": "https://crownindianwindang.com.au/#organization",
+          "name": "Crown Indian Cuisine Windang",
+          "url": "https://crownindianwindang.com.au/",
+          "logo": {
+            "@type": "ImageObject",
+            "inLanguage": "en-US",
+            "@id": "https://crownindianwindang.com.au/#/schema/logo/image/",
+            "url": "https://crownindianwindang.com.au/wp-content/uploads/2025/09/whislod.png",
+            "contentUrl": "https://crownindianwindang.com.au/wp-content/uploads/2025/09/whislod.png",
+            "width": 280,
+            "height": 160,
+            "caption": "Crown Indian Cuisine Windang"
+          },
+          "image": {
+            "@id": "https://crownindianwindang.com.au/#/schema/logo/image/"
+          },
+          "sameAs": [
+            "https://www.facebook.com/crownindianwindang",
+            "https://www.instagram.com/crownindianwindang/",
+            "https://www.youtube.com/@CrownIndianWindang"
+          ]
+        },
+        {
+          "@type": "Person",
+          "@id": "https://crownindianwindang.com.au/#/schema/person/58afb82a2d5e4fcf8664652c3e50338d",
+          "name": "admin",
+          "image": {
+            "@type": "ImageObject",
+            "inLanguage": "en-US",
+            "@id": "https://crownindianwindang.com.au/wp-content/litespeed/avatar/36d01b5a7e6c9204a34bcf2fa1a4d3e2.jpg?ver=1797706579",
+            "url": "https://crownindianwindang.com.au/wp-content/litespeed/avatar/36d01b5a7e6c9204a34bcf2fa1a4d3e2.jpg?ver=1797706579",
+            "contentUrl": "https://crownindianwindang.com.au/wp-content/litespeed/avatar/36d01b5a7e6c9204a34bcf2fa1a4d3e2.jpg?ver=1797706579",
+            "caption": "admin"
+          },
+          "sameAs": [
+            "https://mittalforgings.in/crown02"
+          ]
+        }
+      ]
+    }
+  },
+  "headings": [
+    {
+      "level": "h2",
+      "text": "Contact Us"
+    },
+    {
+      "level": "h1",
+      "text": "A Taste of Indian Delicacies"
+    },
+    {
+      "level": "h2",
+      "text": "A taste of Indian Staples"
+    },
+    {
+      "level": "h2",
+      "text": "A taste of Street food"
+    },
+    {
+      "level": "h2",
+      "text": "A taste of Indian Beverages"
+    },
+    {
+      "level": "h2",
+      "text": "A taste of Indian Sweets"
+    },
+    {
+      "level": "h3",
+      "text": "CONCLUSION"
+    }
+  ],
+  "content": {
+    "wpRenderedHtml": "\n<p class=\"wp-block-paragraph\">A taste of a delectable dish triggers a lot of sensations: joy, comfort, memories, and love, too and sadly, a lack of change bores the taste buds. We all long for something different, something new and fresh. It&#8217;s exciting! A taste of something different gives us an opportunity to create a new memory, to discover a new obsession and to learn something out of the ordinary. Have you ever been curious to learn the uniqueness of every cultural dish in every country? Mostly, food lovers dream of travelling around the world just to get a taste of something unique. As much as the world offers a vast list of different cultural delicacies, let&#8217;s zoom into the map of the world, think about India! One of the largest countries in the world, located in the southern part of Asia, is rich in Culture, beauty and of course, food. How can we describe Indian food? It&#8217;s a harmony of a variety of organic and flavourful food, tangy, sweet, savoury, and of course spicy, which is the signature taste. Let&#8217;s dive deep into different Indian delicacies, and you will probably want to have a taste of any of the dishes mentioned in this blog.</p>\n\n\n\n<h2 class=\"wp-block-heading\">A taste of Indian Staples</h2>\n\n\n\n<p class=\"wp-block-paragraph\">The staples vary from region to region, but one thing is for certain, it&#8217;s the home of flavourful flatbreads like the delicious Roti, leavened and tandoori baked, they have the butter naans, the famous paratha and the simply made chapati. They all vary in taste, and the taste is richer with a side curry like butter chicken, it&#8217;s a mouth-drooling curry with chicken in tomato and butter sauce; chana masala is a stew made with chickpeas and different spices. Korm is thick and creamy, made with yoghurt, cream and spices. India also has rice as its staple in many regions. It&#8217;s creatively cooked. Something that you will need to taste is the Biryani rice.  A mixture of rice, veggies, and meat. The flavourful spices make it unique. </p>\n\n\n\n<h2 class=\"wp-block-heading\">A taste of Street food</h2>\n\n\n\n<p class=\"wp-block-paragraph\">As you imagine Indian street food, visualise something vibrant, exciting and extremely sweet for the sweet tooth people. Only a few are mentioned in this, but the list is quite long. They have the famous Pani-puri, which is a puffy fried semolina (sooji or rava) filled with boiled potatoes, chickpeas, and garnished with tamarind and mint water. They have Papdi chaat, these are crispy crackers loaded with sweet yoghurt, tamarind and mint water, and aloo tikki chaat, it&#8217;s a dish made of potato patties, topped with chutneys, sweet yoghurt and flavoured with coriander.</p>\n\n\n\n<h2 class=\"wp-block-heading\">A taste of Indian Beverages</h2>\n\n\n\n<p class=\"wp-block-paragraph\">India has a variety of drinks, healthy for the body, chilled and energetic for the summers, even spicy yet delicious for the winters; they have it all. For summer times, Lassi is a drink made of creamy yoghurt; it can be sweet or savoury according to your taste. Try tasting the Nimbu pani, which is also lemonade. The uniqueness comes in with a pinch of black salt or spice like roasted cumin. Falsa sherbet is a tangy drink. For winter seasons, Haldi doodh is a cup of warm milk with turmeric and Masala chai. </p>\n\n\n\n<h2 class=\"wp-block-heading\">A taste of Indian Sweets</h2>\n\n\n\n<p class=\"wp-block-paragraph\">The exciting part about Indian sweets is that they are made from natural ingredients such as milk, peanuts, flour, spices and ghee. One of the well-known sweets is the Jelebis, which is fermented butter which is deep-fried and served warm. Barfi is a sweet made from milk with some pistachios, coconuts, or cashew nuts.</p>\n\n\n\n<h3 class=\"wp-block-heading\">CONCLUSION</h3>\n\n\n\n<p class=\"wp-block-paragraph\">All these delicacies have a taste of their own kind, worthy of creating unforgettable memories and inspiring you to explore different Indian cuisine. You can have this mouth-watering experience at the <a href=\"https://crownindianwindang.com.au/\">Crown Indian Cuisine Windang</a><strong>. </strong>We offer the elite Indian taste with a rich Cultural experience. It&#8217;s not enough to only read about Indian food, but it&#8217;s worth experiencing to have a taste of something new, something different and something spicy.</p>\n\n\n\n<p class=\"wp-block-paragraph\"></p>\n",
+    "liveMainHtml": "<div class=\"elementor-element elementor-element-2b4230e e-flex e-con-boxed e-con e-parent\" data-id=\"2b4230e\" data-element_type=\"container\" data-settings=\"{&quot;background_background&quot;:&quot;classic&quot;}\"><div class=\"e-con-inner\"></div></div><div class=\"elementor-element elementor-element-4c99c263 e-flex e-con-boxed e-con e-parent\" data-id=\"4c99c263\" data-element_type=\"container\"><div class=\"e-con-inner\"><div class=\"elementor-element elementor-element-33cb3df e-con-full e-flex e-con e-child\" data-id=\"33cb3df\" data-element_type=\"container\"><div class=\"elementor-element elementor-element-f9fb667 e-con-full e-flex e-con e-child\" data-id=\"f9fb667\" data-element_type=\"container\"><div class=\"elementor-element elementor-element-2cbc1b4d e-con-full e-flex e-con e-child\" data-id=\"2cbc1b4d\" data-element_type=\"container\" data-settings=\"{&quot;background_background&quot;:&quot;classic&quot;}\"><div class=\"elementor-element elementor-element-4da18246 elementor-widget elementor-widget-heading\" data-id=\"4da18246\" data-element_type=\"widget\" data-widget_type=\"heading.default\"><h2 class=\"elementor-heading-title elementor-size-default\">Contact Us</h2></div><div class=\"elementor-element elementor-element-7a55fac7 elementor-widget elementor-widget-shortcode\" data-id=\"7a55fac7\" data-element_type=\"widget\" data-widget_type=\"shortcode.default\"><div class=\"elementor-shortcode\"><div class=\"wpcf7 no-js\" id=\"wpcf7-f388-p1472-o1\" lang=\"en-US\" dir=\"ltr\" data-wpcf7-id=\"388\"><div class=\"screen-reader-response\"><p role=\"status\" aria-live=\"polite\" aria-atomic=\"true\"></p><ul></ul></div><form action=\"/a-taste-of-indian-delicacies/#wpcf7-f388-p1472-o1\" method=\"post\" class=\"wpcf7-form init\" aria-label=\"Contact form\" novalidate=\"novalidate\" data-status=\"init\"><fieldset class=\"hidden-fields-container\"><input type=\"hidden\" name=\"_wpcf7\" value=\"388\"><input type=\"hidden\" name=\"_wpcf7_version\" value=\"6.1.5\"><input type=\"hidden\" name=\"_wpcf7_locale\" value=\"en_US\"><input type=\"hidden\" name=\"_wpcf7_unit_tag\" value=\"wpcf7-f388-p1472-o1\"><input type=\"hidden\" name=\"_wpcf7_container_post\" value=\"1472\"><input type=\"hidden\" name=\"_wpcf7_posted_data_hash\" value=\"\"><input type=\"hidden\" name=\"_wpcf7_recaptcha_response\" value=\"\"></fieldset><div class=\"bsm-1\"><div class=\"bsm-2\"><p><label> <span class=\"wpcf7-form-control-wrap\" data-name=\"text-822\"><input size=\"40\" maxlength=\"400\" class=\"wpcf7-form-control wpcf7-text wpcf7-validates-as-required\" aria-required=\"true\" aria-invalid=\"false\" placeholder=\"Enter your name\" value=\"\" type=\"text\" name=\"text-822\"></span> </label></p></div><div class=\"bsm-2\"><p><label><span class=\"wpcf7-form-control-wrap\" data-name=\"email-115\"><input size=\"40\" maxlength=\"400\" class=\"wpcf7-form-control wpcf7-email wpcf7-validates-as-required wpcf7-text wpcf7-validates-as-email\" aria-required=\"true\" aria-invalid=\"false\" placeholder=\"Enter your email\" value=\"\" type=\"email\" name=\"email-115\"></span></label></p></div></div><div class=\"bsm-3\"><p><label> <span class=\"wpcf7-form-control-wrap\" data-name=\"tel-318\"><input size=\"40\" maxlength=\"400\" class=\"wpcf7-form-control wpcf7-tel wpcf7-validates-as-required wpcf7-text wpcf7-validates-as-tel\" aria-required=\"true\" aria-invalid=\"false\" placeholder=\"Enter your phone number\" value=\"\" type=\"tel\" name=\"tel-318\"></span> </label></p></div><div class=\"bsm-3\"><p><label><span class=\"wpcf7-form-control-wrap\" data-name=\"textarea-157\"><textarea cols=\"40\" rows=\"10\" maxlength=\"2000\" class=\"wpcf7-form-control wpcf7-textarea wpcf7-validates-as-required\" aria-required=\"true\" aria-invalid=\"false\" placeholder=\"Type you message here...\" name=\"textarea-157\"></textarea></span></label></p></div><p><input class=\"wpcf7-form-control wpcf7-submit has-spinner\" type=\"submit\" value=\"Submit\"></p><input type=\"hidden\" class=\"wpcf7-pum\" value=\"{&quot;closepopup&quot;:false,&quot;closedelay&quot;:0,&quot;openpopup&quot;:false,&quot;openpopup_id&quot;:0}\"><div class=\"wpcf7-response-output\" aria-hidden=\"true\"></div></form></div></div></div></div></div><div class=\"elementor-element elementor-element-4e200391 e-con-full e-flex e-con e-child\" data-id=\"4e200391\" data-element_type=\"container\"><div class=\"elementor-element elementor-element-b89ebdf elementor-widget elementor-widget-theme-post-featured-image elementor-widget-image\" data-id=\"b89ebdf\" data-element_type=\"widget\" data-widget_type=\"theme-post-featured-image.default\">\n<img src=\"https://crownindianwindang.com.au/wp-content/uploads/2025/11/Brown-Elegant-Food-Menu-Banner-10.png\" loading=\"lazy\" alt=\"Delicious Indian dishes including curries, biryanis, and naan at Crown Indian Windang. Experience au.\" class=\"attachment-full size-full wp-image-1694\" height=\"720\" data-sizes=\"(max-width: 1280px) 100vw, 1280px\" width=\"1280\" srcset=\"https://crownindianwindang.com.au/wp-content/uploads/2025/11/Brown-Elegant-Food-Menu-Banner-10.png, https://crownindianwindang.com.au/wp-content/uploads/2025/11/Brown-Elegant-Food-Menu-Banner-10-300x169.png, https://crownindianwindang.com.au/wp-content/uploads/2025/11/Brown-Elegant-Food-Menu-Banner-10-1024x576.png, https://crownindianwindang.com.au/wp-content/uploads/2025/11/Brown-Elegant-Food-Menu-Banner-10-768x432.png\"></div><div class=\"elementor-element elementor-element-14c91e3 elementor-widget elementor-widget-theme-post-title elementor-page-title elementor-widget-heading\" data-id=\"14c91e3\" data-element_type=\"widget\" data-widget_type=\"theme-post-title.default\"><h1 class=\"elementor-heading-title elementor-size-default\">A Taste of Indian Delicacies</h1></div><div class=\"elementor-element elementor-element-f0f5293 elementor-widget elementor-widget-theme-post-content\" data-id=\"f0f5293\" data-element_type=\"widget\" data-widget_type=\"theme-post-content.default\"><div class=\"post-views content-post post-1472 entry-meta pvc-container pvc-views load-static\" data-pvc-metric=\"views\" data-pvc-type=\"post\" data-pvc-id=\"1472\" data-pvc-period=\"total\" data-pvc-server-formatted=\"true\"><span class=\"pvc-icon\" aria-hidden=\"true\"></span> <span class=\"post-views-label pvc-label\">Views:</span> <span class=\"post-views-count pvc-count\">43</span></div><p class=\"wp-block-paragraph\">A taste of a delectable dish triggers a lot of sensations: joy, comfort, memories, and love, too and sadly, a lack of change bores the taste buds. We all long for something different, something new and fresh. It’s exciting! A taste of something different gives us an opportunity to create a new memory, to discover a new obsession and to learn something out of the ordinary. Have you ever been curious to learn the uniqueness of every cultural dish in every country? Mostly, food lovers dream of travelling around the world just to get a taste of something unique. As much as the world offers a vast list of different cultural delicacies, let’s zoom into the map of the world, think about India! One of the largest countries in the world, located in the southern part of Asia, is rich in Culture, beauty and of course, food. How can we describe Indian food? It’s a harmony of a variety of organic and flavourful food, tangy, sweet, savoury, and of course spicy, which is the signature taste. Let’s dive deep into different Indian delicacies, and you will probably want to have a taste of any of the dishes mentioned in this blog.</p><h2 class=\"wp-block-heading\">A taste of Indian Staples</h2><p class=\"wp-block-paragraph\">The staples vary from region to region, but one thing is for certain, it’s the home of flavourful flatbreads like the delicious Roti, leavened and tandoori baked, they have the butter naans, the famous paratha and the simply made chapati. They all vary in taste, and the taste is richer with a side curry like butter chicken, it’s a mouth-drooling curry with chicken in tomato and butter sauce; chana masala is a stew made with chickpeas and different spices. Korm is thick and creamy, made with yoghurt, cream and spices. India also has rice as its staple in many regions. It’s creatively cooked. Something that you will need to taste is the Biryani rice.&nbsp; A mixture of rice, veggies, and meat. The flavourful spices make it unique.&nbsp;</p><h2 class=\"wp-block-heading\">A taste of Street food</h2><p class=\"wp-block-paragraph\">As you imagine Indian street food, visualise something vibrant, exciting and extremely sweet for the sweet tooth people. Only a few are mentioned in this, but the list is quite long. They have the famous Pani-puri, which is a puffy fried semolina (sooji or rava) filled with boiled potatoes, chickpeas, and garnished with tamarind and mint water. They have Papdi chaat, these are crispy crackers loaded with sweet yoghurt, tamarind and mint water, and aloo tikki chaat, it’s a dish made of potato patties, topped with chutneys, sweet yoghurt and flavoured with coriander.</p><h2 class=\"wp-block-heading\">A taste of Indian Beverages</h2><p class=\"wp-block-paragraph\">India has a variety of drinks, healthy for the body, chilled and energetic for the summers, even spicy yet delicious for the winters; they have it all. For summer times, Lassi is a drink made of creamy yoghurt; it can be sweet or savoury according to your taste. Try tasting the Nimbu pani, which is also lemonade. The uniqueness comes in with a pinch of black salt or spice like roasted cumin. Falsa sherbet is a tangy drink. For winter seasons, Haldi doodh is a cup of warm milk with turmeric and Masala chai.&nbsp;</p><h2 class=\"wp-block-heading\">A taste of Indian Sweets</h2><p class=\"wp-block-paragraph\">The exciting part about Indian sweets is that they are made from natural ingredients such as milk, peanuts, flour, spices and ghee. One of the well-known sweets is the Jelebis, which is fermented butter which is deep-fried and served warm. Barfi is a sweet made from milk with some pistachios, coconuts, or cashew nuts.</p><h3 class=\"wp-block-heading\">CONCLUSION</h3><p class=\"wp-block-paragraph\">All these delicacies have a taste of their own kind, worthy of creating unforgettable memories and inspiring you to explore different Indian cuisine. You can have this mouth-watering experience at the <a href=\"https://crownindianwindang.com.au/\">Crown Indian Cuisine Windang</a><strong>. </strong>We offer the elite Indian taste with a rich Cultural experience. It’s not enough to only read about Indian food, but it’s worth experiencing to have a taste of something new, something different and something spicy.</p><p class=\"wp-block-paragraph\"></p></div></div></div></div></div>",
+    "markdown": "A taste of a delectable dish triggers a lot of sensations: joy, comfort, memories, and love, too and sadly, a lack of change bores the taste buds. We all long for something different, something new and fresh. It’s exciting! A taste of something different gives us an opportunity to create a new memory, to discover a new obsession and to learn something out of the ordinary. Have you ever been curious to learn the uniqueness of every cultural dish in every country? Mostly, food lovers dream of travelling around the world just to get a taste of something unique. As much as the world offers a vast list of different cultural delicacies, let’s zoom into the map of the world, think about India! One of the largest countries in the world, located in the southern part of Asia, is rich in Culture, beauty and of course, food. How can we describe Indian food? It’s a harmony of a variety of organic and flavourful food, tangy, sweet, savoury, and of course spicy, which is the signature taste. Let’s dive deep into different Indian delicacies, and you will probably want to have a taste of any of the dishes mentioned in this blog.\n\n## A taste of Indian Staples\n\nThe staples vary from region to region, but one thing is for certain, it’s the home of flavourful flatbreads like the delicious Roti, leavened and tandoori baked, they have the butter naans, the famous paratha and the simply made chapati. They all vary in taste, and the taste is richer with a side curry like butter chicken, it’s a mouth-drooling curry with chicken in tomato and butter sauce; chana masala is a stew made with chickpeas and different spices. Korm is thick and creamy, made with yoghurt, cream and spices. India also has rice as its staple in many regions. It’s creatively cooked. Something that you will need to taste is the Biryani rice.  A mixture of rice, veggies, and meat. The flavourful spices make it unique. \n\n## A taste of Street food\n\nAs you imagine Indian street food, visualise something vibrant, exciting and extremely sweet for the sweet tooth people. Only a few are mentioned in this, but the list is quite long. They have the famous Pani-puri, which is a puffy fried semolina (sooji or rava) filled with boiled potatoes, chickpeas, and garnished with tamarind and mint water. They have Papdi chaat, these are crispy crackers loaded with sweet yoghurt, tamarind and mint water, and aloo tikki chaat, it’s a dish made of potato patties, topped with chutneys, sweet yoghurt and flavoured with coriander.\n\n## A taste of Indian Beverages\n\nIndia has a variety of drinks, healthy for the body, chilled and energetic for the summers, even spicy yet delicious for the winters; they have it all. For summer times, Lassi is a drink made of creamy yoghurt; it can be sweet or savoury according to your taste. Try tasting the Nimbu pani, which is also lemonade. The uniqueness comes in with a pinch of black salt or spice like roasted cumin. Falsa sherbet is a tangy drink. For winter seasons, Haldi doodh is a cup of warm milk with turmeric and Masala chai. \n\n## A taste of Indian Sweets\n\nThe exciting part about Indian sweets is that they are made from natural ingredients such as milk, peanuts, flour, spices and ghee. One of the well-known sweets is the Jelebis, which is fermented butter which is deep-fried and served warm. Barfi is a sweet made from milk with some pistachios, coconuts, or cashew nuts.\n\n### CONCLUSION\n\nAll these delicacies have a taste of their own kind, worthy of creating unforgettable memories and inspiring you to explore different Indian cuisine. You can have this mouth-watering experience at the [Crown Indian Cuisine Windang](https://crownindianwindang.com.au/)**.** We offer the elite Indian taste with a rich Cultural experience. It’s not enough to only read about Indian food, but it’s worth experiencing to have a taste of something new, something different and something spicy.",
+    "plainText": "A taste of a delectable dish triggers a lot of sensations: joy, comfort, memories, and love, too and sadly, a lack of change bores the taste buds. We all long for something different, something new and fresh. It’s exciting! A taste of something different gives us an opportunity to create a new memory, to discover a new obsession and to learn something out of the ordinary. Have you ever been curious to learn the uniqueness of every cultural dish in every country? Mostly, food lovers dream of travelling around the world just to get a taste of something unique. As much as the world offers a vast list of different cultural delicacies, let’s zoom into the map of the world, think about India! One of the largest countries in the world, located in the southern part of Asia, is rich in Culture, beauty and of course, food. How can we describe Indian food? It’s a harmony of a variety of organic and flavourful food, tangy, sweet, savoury, and of course spicy, which is the signature taste. Let’s dive deep into different Indian delicacies, and you will probably want to have a taste of any of the dishes mentioned in this blog. A taste of Indian Staples The staples vary from region to region, but one thing is for certain, it’s the home of flavourful flatbreads like the delicious Roti, leavened and tandoori baked, they have the butter naans, the famous paratha and the simply made chapati. They all vary in taste, and the taste is richer with a side curry like butter chicken, it’s a mouth-drooling curry with chicken in tomato and butter sauce; chana masala is a stew made with chickpeas and different spices. Korm is thick and creamy, made with yoghurt, cream and spices. India also has rice as its staple in many regions. It’s creatively cooked. Something that you will need to taste is the Biryani rice. A mixture of rice, veggies, and meat. The flavourful spices make it unique. A taste of Street food As you imagine Indian street food, visualise something vibrant, exciting and extremely sweet for the sweet tooth people. Only a few are mentioned in this, but the list is quite long. They have the famous Pani-puri, which is a puffy fried semolina (sooji or rava) filled with boiled potatoes, chickpeas, and garnished with tamarind and mint water. They have Papdi chaat, these are crispy crackers loaded with sweet yoghurt, tamarind and mint water, and aloo tikki chaat, it’s a dish made of potato patties, topped with chutneys, sweet yoghurt and flavoured with coriander. A taste of Indian Beverages India has a variety of drinks, healthy for the body, chilled and energetic for the summers, even spicy yet delicious for the winters; they have it all. For summer times, Lassi is a drink made of creamy yoghurt; it can be sweet or savoury according to your taste. Try tasting the Nimbu pani, which is also lemonade. The uniqueness comes in with a pinch of black salt or spice like roasted cumin. Falsa sherbet is a tangy drink. For winter seasons, Haldi doodh is a cup of warm milk with turmeric and Masala chai. A taste of Indian Sweets The exciting part about Indian sweets is that they are made from natural ingredients such as milk, peanuts, flour, spices and ghee. One of the well-known sweets is the Jelebis, which is fermented butter which is deep-fried and served warm. Barfi is a sweet made from milk with some pistachios, coconuts, or cashew nuts. CONCLUSION All these delicacies have a taste of their own kind, worthy of creating unforgettable memories and inspiring you to explore different Indian cuisine. You can have this mouth-watering experience at the Crown Indian Cuisine Windang. We offer the elite Indian taste with a rich Cultural experience. It’s not enough to only read about Indian food, but it’s worth experiencing to have a taste of something new, something different and something spicy."
+  },
+  "mediaUsed": [
+    {
+      "url": "https://crownindianwindang.com.au/wp-content/uploads/2025/09/crom.png",
+      "kind": "img-lazy",
+      "alt": "alt=\"logo1\"",
+      "width": "280",
+      "height": "160"
+    },
+    {
+      "url": "https://crownindianwindang.com.au/wp-content/uploads/2025/11/Brown-Elegant-Food-Menu-Banner-10.png",
+      "kind": "img-lazy",
+      "alt": "Delicious Indian dishes including curries, biryanis, and naan at Crown Indian Windang. Experience au.",
+      "width": "1280",
+      "height": "720"
+    },
+    {
+      "url": "https://crownindianwindang.com.au/wp-content/uploads/2025/11/Brown-Elegant-Food-Menu-Banner-10-300x169.png",
+      "kind": "srcset",
+      "alt": "Delicious Indian dishes including curries, biryanis, and naan at Crown Indian Windang. Experience au."
+    },
+    {
+      "url": "https://crownindianwindang.com.au/wp-content/uploads/2025/11/Brown-Elegant-Food-Menu-Banner-10-1024x576.png",
+      "kind": "srcset",
+      "alt": "Delicious Indian dishes including curries, biryanis, and naan at Crown Indian Windang. Experience au."
+    },
+    {
+      "url": "https://crownindianwindang.com.au/wp-content/uploads/2025/11/Brown-Elegant-Food-Menu-Banner-10-768x432.png",
+      "kind": "srcset",
+      "alt": "Delicious Indian dishes including curries, biryanis, and naan at Crown Indian Windang. Experience au."
+    },
+    {
+      "url": "https://crownindianwindang.com.au/wp-content/uploads/2025/09/whislod.png",
+      "kind": "img-lazy",
+      "alt": "alt=\"logo2\"",
+      "width": "280",
+      "height": "160"
+    },
+    {
+      "url": "https://crownindianwindang.com.au/wp-content/uploads/2026/10/WhatsApp-Image-2026-10-23-at-4.52.25-PM-2-819x1024.jpeg",
+      "kind": "img-lazy",
+      "alt": "Crown Indian Cuisine Windang closed sign due to rush.",
+      "width": "819",
+      "height": "1024"
+    },
+    {
+      "url": "https://crownindianwindang.com.au/wp-content/uploads/2026/10/WhatsApp-Image-2026-10-23-at-4.52.25-PM-2-240x300.jpeg",
+      "kind": "srcset",
+      "alt": "Crown Indian Cuisine Windang closed sign due to rush."
+    },
+    {
+      "url": "https://crownindianwindang.com.au/wp-content/uploads/2026/10/WhatsApp-Image-2026-10-23-at-4.52.25-PM-2-768x960.jpeg",
+      "kind": "srcset",
+      "alt": "Crown Indian Cuisine Windang closed sign due to rush."
+    },
+    {
+      "url": "https://crownindianwindang.com.au/wp-content/uploads/2026/10/WhatsApp-Image-2026-10-23-at-4.52.25-PM-2-1229x1536.jpeg",
+      "kind": "srcset",
+      "alt": "Crown Indian Cuisine Windang closed sign due to rush."
+    },
+    {
+      "url": "https://crownindianwindang.com.au/wp-content/uploads/2026/10/WhatsApp-Image-2026-10-23-at-4.52.25-PM-2.jpeg",
+      "kind": "srcset",
+      "alt": "Crown Indian Cuisine Windang closed sign due to rush."
+    },
+    {
+      "url": "https://crownindianwindang.com.au/wp-content/uploads/2025/09/favnew.png",
+      "kind": "meta-image"
+    }
+  ]
+}

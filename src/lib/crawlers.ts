@@ -1,0 +1,69 @@
+import {
+  getCmsMedia,
+  getCmsMenu,
+  getCmsPages,
+  getCmsPosts,
+  getCmsSiteSettings,
+} from "./cms-store";
+import { getCategories, SITE_URL } from "./site-data";
+
+export function generateLlmsTxt(): string {
+  const settings = getCmsSiteSettings();
+  const pages = Object.values(getCmsPages());
+  const menu = getCmsMenu();
+  const posts = getCmsPosts();
+  const categories = getCategories();
+  const media = getCmsMedia();
+  const crawlers = settings.crawlers!;
+
+  const totalDishes = menu.categories.reduce((sum, c) => sum + c.items.length, 0);
+
+  const lines: string[] = [
+    `# ${settings.brandName}`,
+    "",
+    `> ${crawlers.llmsSummary || settings.tagline}`,
+    "",
+    "## Restaurant Overview",
+    `- **Address:** ${settings.address}`,
+    `- **Phone:** ${settings.phone}`,
+    `- **Email:** ${settings.email}`,
+    `- **Opening Hours:** ${settings.hours.dailySummary} | Lunch: ${settings.hours.lunchHours} | Dinner: ${settings.hours.dinnerHours}`,
+    `- **Order Online:** ${settings.orderOnlineUrl}`,
+    `- **Sitemap:** ${SITE_URL}/sitemap.xml`,
+    "",
+    "## Main Pages",
+    ...pages.map(
+      (p) => `- [${p.heading}](${SITE_URL}${p.route}): ${p.seoDescription || p.subheading}`
+    ),
+    "",
+    `## Menu Categories (${menu.categories.length} categories, ${totalDishes} dishes)`,
+    ...menu.categories.map((cat) => {
+      const sample = cat.items
+        .slice(0, 4)
+        .map((i) => `${i.name}${i.price ? ` (${i.price})` : ""}`)
+        .join(", ");
+      return `- **${cat.title}** (${cat.items.length} items): ${sample}`;
+    }),
+    "",
+    `## Special Offers & Gallery`,
+    `- Active Offers: ${media.offers.filter((o) => o.active !== false).length} ([View Offers](${SITE_URL}/offer/))`,
+    `- Photo Gallery: ${media.gallery.length} photos ([View Gallery](${SITE_URL}/gallery/))`,
+    "",
+    `## Blog Categories (${categories.length})`,
+    ...categories.map((c) => `- [${c.name}](${SITE_URL}/category/${c.slug}/)`),
+    "",
+    `## Recent Blog Guides (${posts.length} published)`,
+    ...posts.slice(0, 20).map(
+      (post) =>
+        `- [${post.title}](${SITE_URL}/${post.slug}/)${
+          post.description ? `: ${post.description}` : ""
+        }`
+    ),
+  ];
+
+  if (crawlers.llmsExtraNotes?.trim()) {
+    lines.push("", "## Notes for AI Assistants", crawlers.llmsExtraNotes.trim());
+  }
+
+  return lines.join("\n") + "\n";
+}
