@@ -7,7 +7,7 @@ import {
   getCmsSiteSettings,
 } from "./cms-store";
 import { FEATURED_TRADITIONAL_DISHES, HERO_BANNERS, OCCASION_MENU_TABS } from "./home-data";
-import { getCategories, getTags, SITE_URL, toLocalAsset } from "./site-data";
+import { getCategories, getSiteUrl, getTags, toLocalAsset } from "./site-data";
 
 const LIVE_PAGE_LASTMOD: Record<string, string> = {
   "/": "2026-12-11T11:21:30+00:00",
@@ -64,21 +64,21 @@ function maxIsoDate(dates: Array<string | undefined | null>, fallback?: string):
   return best || formatIsoUtc();
 }
 
-function toAbsoluteSiteUrl(raw?: string | null): string {
+function toAbsoluteSiteUrl(raw?: string | null, siteUrl = getSiteUrl()): string {
   if (!raw) return "";
   const cleaned = toLocalAsset(raw).trim();
   if (!cleaned) return "";
   if (/^https?:\/\//i.test(cleaned)) return cleaned;
-  return `${SITE_URL}${cleaned.startsWith("/") ? "" : "/"}${cleaned}`;
+  return `${siteUrl}${cleaned.startsWith("/") ? "" : "/"}${cleaned}`;
 }
 
-function extractImagesFromHtml(html?: string | null): string[] {
+function extractImagesFromHtml(html?: string | null, siteUrl = getSiteUrl()): string[] {
   if (!html) return [];
   const urls: string[] = [];
   const regex = /<img[^>]+src=["']([^"']+)["']/gi;
   let match: RegExpExecArray | null;
   while ((match = regex.exec(html)) !== null) {
-    const abs = toAbsoluteSiteUrl(match[1]);
+    const abs = toAbsoluteSiteUrl(match[1], siteUrl);
     if (abs) urls.push(abs);
   }
   return urls;
@@ -131,7 +131,7 @@ ${rows.join("\n")}
 `;
 }
 
-async function buildPageEntries(): Promise<SitemapUrlEntry[]> {
+async function buildPageEntries(siteUrl = getSiteUrl()): Promise<SitemapUrlEntry[]> {
   const [pagesMap, seoMap, menu, media] = await Promise.all([
     getCmsPages(),
     getCmsSeoMap(),
@@ -169,66 +169,66 @@ async function buildPageEntries(): Promise<SitemapUrlEntry[]> {
     ]);
 
     const imgs: string[] = [];
-    if (page.ogImage) imgs.push(toAbsoluteSiteUrl(page.ogImage));
-    if (seoRecord?.ogImage) imgs.push(toAbsoluteSiteUrl(seoRecord.ogImage));
+    if (page.ogImage) imgs.push(toAbsoluteSiteUrl(page.ogImage, siteUrl));
+    if (seoRecord?.ogImage) imgs.push(toAbsoluteSiteUrl(seoRecord.ogImage, siteUrl));
 
     if (route === "/") {
       for (const b of page.heroBanners || HERO_BANNERS) {
-        if (b.src) imgs.push(toAbsoluteSiteUrl(b.src));
+        if (b.src) imgs.push(toAbsoluteSiteUrl(b.src, siteUrl));
       }
       for (const card of FEATURED_TRADITIONAL_DISHES) {
-        if (card.image) imgs.push(toAbsoluteSiteUrl(card.image));
+        if (card.image) imgs.push(toAbsoluteSiteUrl(card.image, siteUrl));
       }
       for (const tab of OCCASION_MENU_TABS) {
         for (const item of tab.items) {
-          if (item.image) imgs.push(toAbsoluteSiteUrl(item.image));
+          if (item.image) imgs.push(toAbsoluteSiteUrl(item.image, siteUrl));
         }
       }
       for (const g of media.gallery.slice(0, 6)) {
-        if (g.image) imgs.push(toAbsoluteSiteUrl(g.image));
+        if (g.image) imgs.push(toAbsoluteSiteUrl(g.image, siteUrl));
       }
     } else if (route === "/our-menu/") {
       for (const cat of menu.categories) {
         for (const item of cat.items) {
-          if (item.image) imgs.push(toAbsoluteSiteUrl(item.image));
+          if (item.image) imgs.push(toAbsoluteSiteUrl(item.image, siteUrl));
         }
       }
     } else if (route === "/offer/") {
       for (const o of media.offers.filter((item) => item.active !== false)) {
-        if (o.image) imgs.push(toAbsoluteSiteUrl(o.image));
+        if (o.image) imgs.push(toAbsoluteSiteUrl(o.image, siteUrl));
       }
     } else if (route === "/gallery/") {
       for (const g of media.gallery) {
-        if (g.image) imgs.push(toAbsoluteSiteUrl(g.image));
+        if (g.image) imgs.push(toAbsoluteSiteUrl(g.image, siteUrl));
       }
     } else if (page.heroImage) {
-      imgs.push(toAbsoluteSiteUrl(page.heroImage));
+      imgs.push(toAbsoluteSiteUrl(page.heroImage, siteUrl));
     }
 
     return {
-      loc: `${SITE_URL}${route}`,
+      loc: `${siteUrl}${route}`,
       lastmod,
       images: dedupeUrls(imgs),
     };
   });
 }
 
-async function buildPostEntries(): Promise<SitemapUrlEntry[]> {
+async function buildPostEntries(siteUrl = getSiteUrl()): Promise<SitemapUrlEntry[]> {
   const posts = await getCmsPosts();
   return posts.map((post) => {
     const imgs = dedupeUrls([
-      ...(post.featuredImage ? [toAbsoluteSiteUrl(post.featuredImage)] : []),
-      ...extractImagesFromHtml(post.contentHtml),
+      ...(post.featuredImage ? [toAbsoluteSiteUrl(post.featuredImage, siteUrl)] : []),
+      ...extractImagesFromHtml(post.contentHtml, siteUrl),
     ]);
     return {
-      loc: `${SITE_URL}/${post.slug}/`,
+      loc: `${siteUrl}/${post.slug}/`,
       lastmod: formatIsoUtc(post.modified || post.date),
       images: imgs,
     };
   });
 }
 
-async function buildCategoryEntries(): Promise<SitemapUrlEntry[]> {
+async function buildCategoryEntries(siteUrl = getSiteUrl()): Promise<SitemapUrlEntry[]> {
   const [posts, seoMap] = await Promise.all([getCmsPosts(), getCmsSeoMap()]);
   const categories = getCategories();
 
@@ -244,13 +244,13 @@ async function buildCategoryEntries(): Promise<SitemapUrlEntry[]> {
       LIVE_CATEGORY_LASTMOD[cat.slug]
     );
     return {
-      loc: `${SITE_URL}${route}`,
+      loc: `${siteUrl}${route}`,
       lastmod,
     };
   });
 }
 
-async function buildTagEntries(): Promise<SitemapUrlEntry[]> {
+async function buildTagEntries(siteUrl = getSiteUrl()): Promise<SitemapUrlEntry[]> {
   const [posts, seoMap] = await Promise.all([getCmsPosts(), getCmsSeoMap()]);
   const tags = getTags();
 
@@ -262,43 +262,44 @@ async function buildTagEntries(): Promise<SitemapUrlEntry[]> {
       ...tagPosts.map((p) => p.modified || p.date),
     ]);
     return {
-      loc: `${SITE_URL}${route}`,
+      loc: `${siteUrl}${route}`,
       lastmod,
     };
   });
 }
 
 export async function generateSitemapIndexXml(): Promise<string> {
+  const siteUrl = getSiteUrl();
   const [settings, postEntries, pageEntries, categoryEntries, tagEntries] = await Promise.all([
     getCmsSiteSettings(),
-    buildPostEntries(),
-    buildPageEntries(),
-    buildCategoryEntries(),
-    buildTagEntries(),
+    buildPostEntries(siteUrl),
+    buildPageEntries(siteUrl),
+    buildCategoryEntries(siteUrl),
+    buildTagEntries(siteUrl),
   ]);
 
   const crawlers = settings.crawlers;
   const partitions: Array<{ loc: string; lastmod: string }> = [
     {
-      loc: `${SITE_URL}/post-sitemap.xml`,
+      loc: `${siteUrl}/post-sitemap.xml`,
       lastmod: maxIsoDate(postEntries.map((e) => e.lastmod)),
     },
     {
-      loc: `${SITE_URL}/page-sitemap.xml`,
+      loc: `${siteUrl}/page-sitemap.xml`,
       lastmod: maxIsoDate(pageEntries.map((e) => e.lastmod)),
     },
   ];
 
   if (crawlers?.sitemapIncludeCategories !== false) {
     partitions.push({
-      loc: `${SITE_URL}/category-sitemap.xml`,
+      loc: `${siteUrl}/category-sitemap.xml`,
       lastmod: maxIsoDate(categoryEntries.map((e) => e.lastmod)),
     });
   }
 
   if (crawlers?.sitemapIncludeTags === true) {
     partitions.push({
-      loc: `${SITE_URL}/tag-sitemap.xml`,
+      loc: `${siteUrl}/tag-sitemap.xml`,
       lastmod: maxIsoDate(tagEntries.map((e) => e.lastmod)),
     });
   }

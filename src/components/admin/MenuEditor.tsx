@@ -6,8 +6,8 @@ import type { CmsDishItem, CmsMenuCategory } from "@/lib/cms-types";
 import { AdminPagination } from "./AdminPagination";
 import { swalConfirm, swalInfo, swalPrompt } from "@/lib/swal";
 
-const CATS_PER_PAGE = 7;
-const DISHES_PER_PAGE = 4;
+const CATS_PER_PAGE = 10;
+const DISHES_PER_PAGE = 10;
 
 export function MenuEditor({
   initialCategories,

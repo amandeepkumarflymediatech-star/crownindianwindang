@@ -5,7 +5,7 @@ import {
   getCmsPosts,
   getCmsSiteSettings,
 } from "./cms-store";
-import { getCategories, SITE_URL } from "./site-data";
+import { getCategories, getSiteUrl } from "./site-data";
 
 export async function generateLlmsTxt(): Promise<string> {
   const [settings, pagesMap, menu, posts, media] = await Promise.all([
@@ -16,6 +16,7 @@ export async function generateLlmsTxt(): Promise<string> {
     getCmsMedia(),
   ]);
   const pages = Object.values(pagesMap);
+  const siteUrl = getSiteUrl();
   const categories = getCategories();
   const crawlers = settings.crawlers!;
 
@@ -32,11 +33,11 @@ export async function generateLlmsTxt(): Promise<string> {
     `- **Email:** ${settings.email}`,
     `- **Opening Hours:** ${settings.hours.dailySummary} | Lunch: ${settings.hours.lunchHours} | Dinner: ${settings.hours.dinnerHours}`,
     `- **Order Online:** ${settings.orderOnlineUrl}`,
-    `- **Sitemap Index:** ${SITE_URL}/sitemap_index.xml`,
+    `- **Sitemap Index:** ${siteUrl}/sitemap_index.xml`,
     "",
     "## Main Pages",
     ...pages.map(
-      (p) => `- [${p.heading}](${SITE_URL}${p.route}): ${p.seoDescription || p.subheading}`
+      (p) => `- [${p.heading}](${siteUrl}${p.route}): ${p.seoDescription || p.subheading}`
     ),
     "",
     `## Menu Categories (${menu.categories.length} categories, ${totalDishes} dishes)`,
@@ -49,16 +50,16 @@ export async function generateLlmsTxt(): Promise<string> {
     }),
     "",
     `## Special Offers & Gallery`,
-    `- Active Offers: ${media.offers.filter((o) => o.active !== false).length} ([View Offers](${SITE_URL}/offer/))`,
-    `- Photo Gallery: ${media.gallery.length} photos ([View Gallery](${SITE_URL}/gallery/))`,
+    `- Active Offers: ${media.offers.filter((o) => o.active !== false).length} ([View Offers](${siteUrl}/offer/))`,
+    `- Photo Gallery: ${media.gallery.length} photos ([View Gallery](${siteUrl}/gallery/))`,
     "",
     `## Blog Categories (${categories.length})`,
-    ...categories.map((c) => `- [${c.name}](${SITE_URL}/category/${c.slug}/)`),
+    ...categories.map((c) => `- [${c.name}](${siteUrl}/category/${c.slug}/)`),
     "",
     `## Recent Blog Guides (${posts.length} published)`,
     ...posts.slice(0, 20).map(
       (post) =>
-        `- [${post.title}](${SITE_URL}/${post.slug}/)${
+        `- [${post.title}](${siteUrl}/${post.slug}/)${
           post.description ? `: ${post.description}` : ""
         }`
     ),

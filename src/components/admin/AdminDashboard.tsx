@@ -62,8 +62,8 @@ const ADMIN_TABS: Array<{ id: AdminTab; label: string; icon: typeof LayoutDashbo
   { id: "inquiries", label: "Inquiries", icon: Inbox },
 ];
 
-const NAV_LINKS_PER_PAGE = 5;
-const INQUIRIES_PER_PAGE = 5;
+const NAV_LINKS_PER_PAGE = 10;
+const INQUIRIES_PER_PAGE = 10;
 
 export function AdminDashboard({
   initialSite,

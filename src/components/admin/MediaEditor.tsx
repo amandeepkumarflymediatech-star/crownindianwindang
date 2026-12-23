@@ -6,8 +6,8 @@ import type { CmsMediaCard } from "@/lib/cms-types";
 import { AdminPagination } from "./AdminPagination";
 import { swalConfirm, swalInfo, swalPrompt } from "@/lib/swal";
 
-const OFFERS_PER_PAGE = 6;
-const GALLERY_PER_PAGE = 8;
+const OFFERS_PER_PAGE = 10;
+const GALLERY_PER_PAGE = 10;
 
 export function MediaEditor({
   initialOffers,

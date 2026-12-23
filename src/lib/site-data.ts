@@ -6,7 +6,25 @@ import type { RowDataPacket } from "mysql2/promise";
 import { ensureMysqlPool } from "./mysql";
 
 const ROOT = path.join(process.cwd(), "content");
-export const SITE_URL = "https://crownindianwindang.com.au";
+export const PRODUCTION_SITE_URL = "https://crownindianwindang.com.au";
+
+export function getSiteUrl(): string {
+  const siteKey = "SITE_URL";
+  const publicKey = "NEXT_PUBLIC_SITE_URL";
+  const raw =
+    process.env[siteKey]?.trim() ||
+    process.env[publicKey]?.trim() ||
+    PRODUCTION_SITE_URL;
+  const normalized = raw.replace(/\/+$/, "");
+  try {
+    new URL(normalized);
+    return normalized;
+  } catch {
+    return PRODUCTION_SITE_URL;
+  }
+}
+
+export const SITE_URL = getSiteUrl();
 export const ORDER_ONLINE_URL = "https://crown-indian-windang.square.site/s/order";
 
 export interface SeoEntry {
@@ -100,8 +118,12 @@ export function toLocalAsset(rawUrl?: string | null): string {
   if (spMatch) {
     url = "https://" + spMatch[1];
   }
-  if (url.startsWith(SITE_URL + "/wp-content/")) {
-    url = url.slice(SITE_URL.length);
+  const activeSiteUrl = getSiteUrl();
+  for (const origin of [activeSiteUrl, PRODUCTION_SITE_URL]) {
+    if (url.startsWith(origin + "/wp-content/")) {
+      url = url.slice(origin.length);
+      break;
+    }
   }
   const cdnBase = process.env.ASSET_CDN_BASE_URL?.trim().replace(/\/+$/, "");
   if (cdnBase && url.startsWith("/wp-content/")) {
@@ -128,15 +150,21 @@ export function rewriteHtmlContent(html: string): string {
     $el.removeAttr("srcset data-srcset data-src data-lazy-src data-lazyloaded data-sizes fetchpriority decoding");
   });
 
+  const activeSiteUrl = getSiteUrl();
   $("a[href]").each((_, el) => {
     const $el = $(el);
     const href = $el.attr("href") || "";
-    if (href.startsWith(SITE_URL + "/wp-content/")) {
-      $el.attr("href", href.slice(SITE_URL.length));
-    } else if (href === SITE_URL || href === SITE_URL + "/") {
-      $el.attr("href", "/");
-    } else if (href.startsWith(SITE_URL + "/")) {
-      $el.attr("href", href.slice(SITE_URL.length));
+    for (const origin of [activeSiteUrl, PRODUCTION_SITE_URL]) {
+      if (href.startsWith(origin + "/wp-content/")) {
+        $el.attr("href", href.slice(origin.length));
+        break;
+      } else if (href === origin || href === origin + "/") {
+        $el.attr("href", "/");
+        break;
+      } else if (href.startsWith(origin + "/")) {
+        $el.attr("href", href.slice(origin.length));
+        break;
+      }
     }
   });
 
@@ -233,10 +261,15 @@ export async function buildNextMetadata(
     cmsOverride?.description?.trim() ||
     seo?.description ||
     "Authentic Indian restaurant in Windang, Wollongong. Dine-in, takeaway, and catering at 4/239 Windang Road.";
-  const canonical =
+  const activeSiteUrl = getSiteUrl();
+  const rawCanonical =
     cmsSeo?.canonical?.trim() ||
     seo?.canonical ||
-    `${SITE_URL}${normalizedRoute}`;
+    `${activeSiteUrl}${normalizedRoute}`;
+  const canonical =
+    rawCanonical.startsWith(PRODUCTION_SITE_URL) && activeSiteUrl !== PRODUCTION_SITE_URL
+      ? `${activeSiteUrl}${rawCanonical.slice(PRODUCTION_SITE_URL.length)}`
+      : rawCanonical;
   const robotsRaw = cmsSeo?.robots?.trim() || seo?.robots || "index, follow";
   const noindex = robotsRaw.includes("noindex");
   const nofollow = robotsRaw.includes("nofollow");

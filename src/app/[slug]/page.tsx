@@ -80,13 +80,28 @@ export default async function DynamicSlugPage({
             <div className="flex flex-wrap items-center gap-3 text-xs text-[#525c55]">
               <span className="inline-flex items-center gap-1.5">
                 <Calendar className="h-3.5 w-3.5 text-[#ff9c00]" />
-                <time dateTime={post.date}>
-                  {new Date(post.date).toLocaleDateString("en-AU", {
-                    year: "numeric",
-                    month: "long",
-                    day: "numeric",
-                  })}
-                </time>
+                <span>
+                  Published:{" "}
+                  <time dateTime={post.date}>
+                    {new Date(post.date).toLocaleDateString("en-AU", {
+                      year: "numeric",
+                      month: "long",
+                      day: "numeric",
+                    })}
+                  </time>
+                </span>
+                {post.modified && (
+                  <span className="text-[#69727d]">
+                    • Updated:{" "}
+                    <time dateTime={post.modified}>
+                      {new Date(post.modified).toLocaleDateString("en-AU", {
+                        year: "numeric",
+                        month: "long",
+                        day: "numeric",
+                      })}
+                    </time>
+                  </span>
+                )}
               </span>
 
               {post.categories.map((catSlug) => {

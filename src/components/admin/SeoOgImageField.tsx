@@ -4,7 +4,7 @@ import { useState, type DragEvent } from "react";
 import { FolderOpen, ImageIcon, Loader2, Upload, X } from "lucide-react";
 import { AdminPagination } from "./AdminPagination";
 
-const LIBRARY_PER_PAGE = 8;
+const LIBRARY_PER_PAGE = 10;
 
 export function SeoOgImageField({
   value,

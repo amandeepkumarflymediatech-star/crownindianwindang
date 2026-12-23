@@ -75,7 +75,7 @@ export async function POST(req: Request) {
     seoTitle: body.seoTitle?.trim() || `${body.title.trim()} - Crown Indian Cuisine Windang`,
     description: body.description?.trim() || "",
     date: body.date || now,
-    modified: now,
+    modified: body.modified || now,
     categories,
     tags: body.tags || [],
     featuredImage: body.featuredImage?.trim() || "",
@@ -153,7 +153,10 @@ export async function PUT(req: Request) {
       fields.excerpt !== undefined
         ? fields.excerpt.trim()
         : fields.description?.trim() || existing.excerpt,
-    modified: new Date().toISOString(),
+    modified:
+      fields.modified && fields.modified !== existing.modified
+        ? fields.modified
+        : new Date().toISOString(),
   };
 
   posts[idx] = updated;

@@ -12,7 +12,7 @@ import {
   saveCmsSeoMap,
 } from "@/lib/cms-store";
 import type { CmsSeoRecord } from "@/lib/cms-types";
-import { SITE_URL } from "@/lib/site-data";
+import { getSiteUrl } from "@/lib/site-data";
 
 function revalidateAllSeo(routes: string[]) {
   revalidatePath("/", "layout");
@@ -94,7 +94,7 @@ export async function POST(req: Request) {
     type: body.type || "custom",
     title: body.title.trim(),
     description: body.description?.trim() || "",
-    canonical: body.canonical?.trim() || `${SITE_URL}${route}`,
+    canonical: body.canonical?.trim() || `${getSiteUrl()}${route}`,
     robots:
       body.robots?.trim() ||
       "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
@@ -144,7 +144,7 @@ export async function PUT(req: Request) {
     title: body.title?.trim() || existing.title,
     description:
       body.description !== undefined ? body.description.trim() : existing.description,
-    canonical: body.canonical?.trim() || `${SITE_URL}${nextRoute}`,
+    canonical: body.canonical?.trim() || `${getSiteUrl()}${nextRoute}`,
     robots: body.robots?.trim() || existing.robots,
     ogTitle:
       body.ogTitle !== undefined

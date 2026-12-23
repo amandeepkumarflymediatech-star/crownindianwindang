@@ -1,13 +1,14 @@
 "use client";
 
 import { useState } from "react";
-import { Edit3, ExternalLink, Plus, RefreshCw, Save, Search, Trash2, X } from "lucide-react";
+import { Edit3, ExternalLink, Plus, RefreshCw, Save, Search, Trash2, Wand2, X } from "lucide-react";
 import type { CmsSeoRecord } from "@/lib/cms-types";
 import { AdminPagination } from "./AdminPagination";
 import { SeoOgImageField } from "./SeoOgImageField";
 import { swalConfirm, swalInfo } from "@/lib/swal";
+import { routeFromTitle } from "@/lib/slugify";
 
-const SEO_PER_PAGE = 6;
+const SEO_PER_PAGE = 10;
 
 export function SeoManager({
   records,
@@ -25,6 +26,7 @@ export function SeoManager({
   const [editing, setEditing] = useState<(Partial<CmsSeoRecord> & { originalRoute?: string }) | null>(
     null
   );
+  const [autoRoute, setAutoRoute] = useState(true);
   const [saving, setSaving] = useState(false);
 
   const filtered = records.filter((r) => {
@@ -43,6 +45,7 @@ export function SeoManager({
   const visible = filtered.slice((safePage - 1) * SEO_PER_PAGE, safePage * SEO_PER_PAGE);
 
   function startNew() {
+    setAutoRoute(true);
     setEditing({
       route: "/",
       type: "custom",
@@ -172,11 +175,33 @@ export function SeoManager({
         {/* Route & Meta Basics */}
         <div className="grid gap-2.5 sm:grid-cols-3">
           <div>
-            <label className="text-xs font-semibold">Route Path *</label>
+            <div className="flex items-center justify-between gap-2">
+              <label className="text-xs font-semibold">Route Path *</label>
+              <button
+                type="button"
+                onClick={() => {
+                  const nextRoute = routeFromTitle(editing.title || "");
+                  setAutoRoute(true);
+                  setEditing({ ...editing, route: nextRoute });
+                }}
+                title="Auto-generate route slug from SEO Title"
+                className={`inline-flex items-center gap-1 rounded-full px-2 py-0.5 text-[10px] font-semibold transition ${
+                  autoRoute
+                    ? "bg-[#ff9c00]/20 text-[#b86e00]"
+                    : "bg-[#faf7f0] text-[#525c55] hover:bg-[#ff9c00]/20 hover:text-[#b86e00]"
+                }`}
+              >
+                <Wand2 className="h-2.5 w-2.5" />
+                {autoRoute ? "Auto" : "Regenerate"}
+              </button>
+            </div>
             <input
               type="text"
               value={editing.route || ""}
-              onChange={(e) => setEditing({ ...editing, route: e.target.value })}
+              onChange={(e) => {
+                setAutoRoute(false);
+                setEditing({ ...editing, route: e.target.value });
+              }}
               placeholder="/my-page/"
               className="mt-1 w-full rounded-xl border border-[#1a2d1f]/15 px-3 py-1.5 text-xs sm:text-sm"
             />
@@ -227,7 +252,14 @@ export function SeoManager({
             <input
               type="text"
               value={editing.title || ""}
-              onChange={(e) => setEditing({ ...editing, title: e.target.value })}
+              onChange={(e) => {
+                const nextTitle = e.target.value;
+                setEditing({
+                  ...editing,
+                  title: nextTitle,
+                  ...(autoRoute ? { route: routeFromTitle(nextTitle) } : {}),
+                });
+              }}
               className="mt-1 w-full rounded-xl border border-[#1a2d1f]/15 px-3 py-1.5 text-sm"
             />
           </div>
@@ -434,7 +466,10 @@ export function SeoManager({
                 </a>
                 <button
                   type="button"
-                  onClick={() => setEditing({ ...rec, originalRoute: rec.route })}
+                  onClick={() => {
+                    setAutoRoute(false);
+                    setEditing({ ...rec, originalRoute: rec.route });
+                  }}
                   className="inline-flex items-center gap-1 rounded-full border border-[#1a2d1f]/15 px-3 py-1 text-xs font-semibold text-[#0f1f14] hover:border-[#ff9c00]"
                 >
                   <Edit3 className="h-3 w-3" />

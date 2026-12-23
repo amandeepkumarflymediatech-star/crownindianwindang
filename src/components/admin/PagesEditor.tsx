@@ -9,12 +9,14 @@ import {
   Save,
   Search,
   Trash2,
+  Wand2,
   X,
 } from "lucide-react";
 import type { CmsPageContent } from "@/lib/cms-types";
 import { AdminPagination } from "./AdminPagination";
 import { SeoOgImageField } from "./SeoOgImageField";
 import { swalConfirm, swalInfo } from "@/lib/swal";
+import { slugifyText } from "@/lib/slugify";
 
 const CORE_SLUGS = new Set([
   "home",
@@ -28,9 +30,9 @@ const CORE_SLUGS = new Set([
   "blog",
 ]);
 
-const PAGES_PER_PAGE = 6;
-const SECTIONS_PER_PAGE = 2;
-const FAQS_PER_PAGE = 2;
+const PAGES_PER_PAGE = 10;
+const SECTIONS_PER_PAGE = 10;
+const FAQS_PER_PAGE = 10;
 
 export function PagesEditor({
   pages,
@@ -47,6 +49,7 @@ export function PagesEditor({
   // When editingSlug is "__NEW__", we are creating a new dynamic SEO page
   const [editingSlug, setEditingSlug] = useState<string | null>(null);
   const [draft, setDraft] = useState<CmsPageContent | null>(null);
+  const [autoSlug, setAutoSlug] = useState(true);
   const [subTab, setSubTab] = useState<"hero" | "sections" | "faqs">("hero");
   const [secPage, setSecPage] = useState(1);
   const [faqPage, setFaqPage] = useState(1);
@@ -70,6 +73,7 @@ export function PagesEditor({
   );
 
   function startNewPage() {
+    setAutoSlug(true);
     setEditingSlug("__NEW__");
     setDraft({
       slug: "",
@@ -96,6 +100,7 @@ export function PagesEditor({
   }
 
   function startEdit(p: CmsPageContent) {
+    setAutoSlug(false);
     setEditingSlug(p.slug);
     setDraft(JSON.parse(JSON.stringify(p)) as CmsPageContent);
     setSubTab("hero");
@@ -289,18 +294,74 @@ export function PagesEditor({
                 <input
                   type="text"
                   value={draft.heading}
-                  onChange={(e) => setDraft({ ...draft, heading: e.target.value })}
+                  onChange={(e) => {
+                    const nextHeading = e.target.value;
+                    if (autoSlug && !isCore) {
+                      const nextSlug = slugifyText(nextHeading);
+                      setDraft({
+                        ...draft,
+                        heading: nextHeading,
+                        slug: nextSlug,
+                        route: nextSlug ? `/${nextSlug}/` : "/",
+                      });
+                    } else {
+                      setDraft({ ...draft, heading: nextHeading });
+                    }
+                  }}
                   placeholder="Best Indian Food Shellharbour"
                   className="mt-1 w-full rounded-xl border border-[#1a2d1f]/15 px-3 py-1.5 text-sm"
                 />
               </div>
               <div>
-                <label className="text-xs font-semibold text-[#0f1f14]">URL Slug</label>
+                <div className="flex items-center justify-between gap-2">
+                  <label className="text-xs font-semibold text-[#0f1f14]">URL Slug</label>
+                  {!isCore && (
+                    <button
+                      type="button"
+                      onClick={() => {
+                        const nextSlug = slugifyText(draft.heading || "");
+                        setAutoSlug(true);
+                        setDraft({
+                          ...draft,
+                          slug: nextSlug,
+                          route: nextSlug ? `/${nextSlug}/` : "/",
+                        });
+                      }}
+                      title="Auto-generate slug from H1 Heading"
+                      className={`inline-flex items-center gap-1 rounded-full px-2 py-0.5 text-[10px] font-semibold transition ${
+                        autoSlug
+                          ? "bg-[#ff9c00]/20 text-[#b86e00]"
+                          : "bg-[#faf7f0] text-[#525c55] hover:bg-[#ff9c00]/20 hover:text-[#b86e00]"
+                      }`}
+                    >
+                      <Wand2 className="h-2.5 w-2.5" />
+                      {autoSlug ? "Auto" : "Regenerate"}
+                    </button>
+                  )}
+                </div>
                 <input
                   type="text"
                   value={draft.slug}
                   disabled={isCore}
-                  onChange={(e) => setDraft({ ...draft, slug: e.target.value })}
+                  onChange={(e) => {
+                    setAutoSlug(false);
+                    const val = e.target.value;
+                    setDraft({
+                      ...draft,
+                      slug: val,
+                      route: val.trim() ? `/${slugifyText(val)}/` : "/",
+                    });
+                  }}
+                  onBlur={() => {
+                    if (!isCore && draft.slug) {
+                      const clean = slugifyText(draft.slug);
+                      setDraft({
+                        ...draft,
+                        slug: clean,
+                        route: clean ? `/${clean}/` : "/",
+                      });
+                    }
+                  }}
                   placeholder="auto-from-heading"
                   className="mt-1 w-full rounded-xl border border-[#1a2d1f]/15 px-3 py-1.5 text-sm disabled:bg-gray-100 disabled:text-gray-500"
                 />

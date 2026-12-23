@@ -1,6 +1,6 @@
 import type { MetadataRoute } from "next";
 import { getCmsSiteSettings } from "@/lib/cms-store";
-import { SITE_URL } from "@/lib/site-data";
+import { getSiteUrl } from "@/lib/site-data";
 
 export const dynamic = "force-dynamic";
 
@@ -20,6 +20,6 @@ export default async function robots(): Promise<MetadataRoute.Robots> {
         disallow,
       },
     ],
-    ...(includeSitemap ? { sitemap: `${SITE_URL}/sitemap_index.xml` } : {}),
+    ...(includeSitemap ? { sitemap: `${getSiteUrl()}/sitemap_index.xml` } : {}),
   };
 }

@@ -49,14 +49,29 @@ export function BlogExplorer({ posts }: { posts: CmsPost[] }) {
                   <Link href={`/${post.slug}/`}>{post.title}</Link>
                 </h2>
 
-                <div className="mt-2 text-xs text-[#69727d]">
-                  <time dateTime={post.date}>
-                    {new Date(post.date).toLocaleDateString("en-US", {
-                      year: "numeric",
-                      month: "long",
-                      day: "numeric",
-                    })}
-                  </time>
+                <div className="mt-2 flex flex-wrap items-center gap-x-2 text-xs text-[#69727d]">
+                  <span>
+                    Published:{" "}
+                    <time dateTime={post.date}>
+                      {new Date(post.date).toLocaleDateString("en-US", {
+                        year: "numeric",
+                        month: "long",
+                        day: "numeric",
+                      })}
+                    </time>
+                  </span>
+                  {post.modified && (
+                    <span>
+                      • Updated:{" "}
+                      <time dateTime={post.modified}>
+                        {new Date(post.modified).toLocaleDateString("en-US", {
+                          year: "numeric",
+                          month: "long",
+                          day: "numeric",
+                        })}
+                      </time>
+                    </span>
+                  )}
                 </div>
 
                 {(post.excerpt || post.description) && (

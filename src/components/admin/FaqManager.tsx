@@ -6,8 +6,8 @@ import type { CmsPageContent } from "@/lib/cms-types";
 import { AdminPagination } from "./AdminPagination";
 import { swalConfirm, swalInfo } from "@/lib/swal";
 
-const SECTIONS_PER_PAGE = 5;
-const FAQS_PER_PAGE = 2;
+const SECTIONS_PER_PAGE = 10;
+const FAQS_PER_PAGE = 10;
 
 export function FaqManager({
   pages,

@@ -2,11 +2,12 @@
 
 import dynamic from "next/dynamic";
 import { useState } from "react";
-import { Edit3, ExternalLink, Plus, RefreshCw, Save, Search, Trash2, X } from "lucide-react";
+import { Edit3, ExternalLink, Plus, RefreshCw, Save, Search, Trash2, Wand2, X } from "lucide-react";
 import type { CmsPost } from "@/lib/cms-types";
 import { AdminPagination } from "./AdminPagination";
 import { SeoOgImageField } from "./SeoOgImageField";
 import { swalConfirm, swalInfo } from "@/lib/swal";
+import { slugifyText } from "@/lib/slugify";
 
 const BlogRichEditor = dynamic(
   () => import("./BlogRichEditor").then((m) => m.BlogRichEditor),
@@ -20,7 +21,25 @@ const BlogRichEditor = dynamic(
   }
 );
 
-const POSTS_PER_PAGE = 6;
+const POSTS_PER_PAGE = 10;
+
+function formatAdminDate(raw?: string): string {
+  if (!raw) return "—";
+  const d = new Date(raw);
+  return Number.isNaN(d.getTime())
+    ? "—"
+    : d.toLocaleDateString("en-AU", { day: "2-digit", month: "short", year: "numeric" });
+}
+
+function toDateInputValue(raw?: string): string {
+  if (raw) {
+    const d = new Date(raw);
+    if (!Number.isNaN(d.getTime())) {
+      return d.toISOString().slice(0, 10);
+    }
+  }
+  return new Date().toISOString().slice(0, 10);
+}
 const KNOWN_CATEGORIES = [
   { slug: "indian-food", label: "Indian Food" },
   { slug: "indian-restaurant", label: "Indian Restaurant" },
@@ -43,6 +62,7 @@ export function PostsEditor({
   const [editing, setEditing] = useState<(Partial<CmsPost> & { originalSlug?: string }) | null>(
     null
   );
+  const [autoSlug, setAutoSlug] = useState(true);
   const [saving, setSaving] = useState(false);
 
   const filtered = posts.filter((p) => {
@@ -64,13 +84,16 @@ export function PostsEditor({
   const visible = filtered.slice((safePage - 1) * POSTS_PER_PAGE, safePage * POSTS_PER_PAGE);
 
   function startNew() {
+    const now = new Date().toISOString();
+    setAutoSlug(true);
     setEditing({
       title: "",
       slug: "",
       seoTitle: "",
       description: "",
       excerpt: "",
-      date: new Date().toISOString(),
+      date: now,
+      modified: now,
       categories: ["indian-food"],
       tags: [],
       featuredImage: "",
@@ -157,9 +180,8 @@ export function PostsEditor({
 
   if (editing) {
     const isNew = !editing.originalSlug;
-    const dateInputValue = editing.date
-      ? new Date(editing.date).toISOString().slice(0, 10)
-      : new Date().toISOString().slice(0, 10);
+    const dateInputValue = toDateInputValue(editing.date);
+    const modifiedInputValue = toDateInputValue(editing.modified || editing.date);
 
     return (
       <div className="space-y-4 rounded-2xl border border-[#ff9c00]/40 bg-white p-4 shadow-sm sm:p-5">
@@ -185,13 +207,15 @@ export function PostsEditor({
                 {editing.published ? "Published" : "Draft"}
               </span>
             </div>
-            {!isNew && (
-              <p className="mt-0.5 text-[11px] text-[#525c55]">
-                Route: <span className="font-medium">/{editing.slug}/</span>
-                {editing.modified &&
-                  ` • Updated: ${new Date(editing.modified).toLocaleDateString("en-AU")}`}
-              </p>
-            )}
+            <p className="mt-0.5 text-[11px] text-[#525c55]">
+              {!isNew && (
+                <>
+                  Route: <span className="font-medium">/{editing.slug}/</span> •{" "}
+                </>
+              )}
+              Published: <span className="font-medium">{formatAdminDate(editing.date)}</span> •{" "}
+              Updated: <span className="font-medium">{formatAdminDate(editing.modified || editing.date)}</span>
+            </p>
           </div>
 
           <div className="flex flex-wrap items-center gap-2">
@@ -235,28 +259,62 @@ export function PostsEditor({
 
         {/* Core Article Fields (All Visible Together) */}
         <div className="grid gap-3 sm:grid-cols-12">
-          <div className="sm:col-span-5">
+          <div className="sm:col-span-4">
             <label className="text-xs font-semibold text-[#0f1f14]">Article Title *</label>
             <input
               type="text"
               value={editing.title || ""}
-              onChange={(e) => setEditing({ ...editing, title: e.target.value })}
+              onChange={(e) => {
+                const nextTitle = e.target.value;
+                setEditing({
+                  ...editing,
+                  title: nextTitle,
+                  ...(autoSlug ? { slug: slugifyText(nextTitle) } : {}),
+                });
+              }}
               placeholder="Enter article title..."
               className="mt-1 w-full rounded-xl border border-[#1a2d1f]/15 px-3 py-2 text-sm"
             />
           </div>
           <div className="sm:col-span-4">
-            <label className="text-xs font-semibold text-[#0f1f14]">URL Slug</label>
+            <div className="flex items-center justify-between gap-2">
+              <label className="text-xs font-semibold text-[#0f1f14]">URL Slug</label>
+              <button
+                type="button"
+                onClick={() => {
+                  const generated = slugifyText(editing.title || "");
+                  setAutoSlug(true);
+                  setEditing({ ...editing, slug: generated });
+                }}
+                title="Auto-generate slug from Article Title"
+                className={`inline-flex items-center gap-1 rounded-full px-2 py-0.5 text-[10px] font-semibold transition ${
+                  autoSlug
+                    ? "bg-[#ff9c00]/20 text-[#b86e00]"
+                    : "bg-[#faf7f0] text-[#525c55] hover:bg-[#ff9c00]/20 hover:text-[#b86e00]"
+                }`}
+              >
+                <Wand2 className="h-2.5 w-2.5" />
+                {autoSlug ? "Auto" : "Regenerate"}
+              </button>
+            </div>
             <input
               type="text"
               value={editing.slug || ""}
-              onChange={(e) => setEditing({ ...editing, slug: e.target.value })}
+              onChange={(e) => {
+                setAutoSlug(false);
+                setEditing({ ...editing, slug: e.target.value });
+              }}
+              onBlur={() => {
+                if (editing.slug) {
+                  setEditing({ ...editing, slug: slugifyText(editing.slug) });
+                }
+              }}
               placeholder="auto-generated-from-title"
               className="mt-1 w-full rounded-xl border border-[#1a2d1f]/15 px-3 py-2 text-sm"
             />
           </div>
-          <div className="sm:col-span-3">
-            <label className="text-xs font-semibold text-[#0f1f14]">Publish Date</label>
+          <div className="sm:col-span-2">
+            <label className="text-xs font-semibold text-[#0f1f14]">Published Date</label>
             <input
               type="date"
               value={dateInputValue}
@@ -268,7 +326,23 @@ export function PostsEditor({
                   });
                 }
               }}
-              className="mt-1 w-full rounded-xl border border-[#1a2d1f]/15 px-3 py-2 text-xs sm:text-sm"
+              className="mt-1 w-full rounded-xl border border-[#1a2d1f]/15 px-2.5 py-2 text-xs"
+            />
+          </div>
+          <div className="sm:col-span-2">
+            <label className="text-xs font-semibold text-[#0f1f14]">Updated Date</label>
+            <input
+              type="date"
+              value={modifiedInputValue}
+              onChange={(e) => {
+                if (e.target.value) {
+                  setEditing({
+                    ...editing,
+                    modified: new Date(`${e.target.value}T09:00:00Z`).toISOString(),
+                  });
+                }
+              }}
+              className="mt-1 w-full rounded-xl border border-[#1a2d1f]/15 px-2.5 py-2 text-xs"
             />
           </div>
         </div>
@@ -551,6 +625,8 @@ export function PostsEditor({
                   <p className="truncate text-sm font-medium text-[#0f1f14]">{post.title}</p>
                   <p className="truncate text-[11px] text-[#69727d]">
                     /{post.slug}/ • {post.published ? "Published" : "Draft"}
+                    {" • "}Published: {formatAdminDate(post.date)}
+                    {" • "}Updated: {formatAdminDate(post.modified || post.date)}
                     {post.categories?.length ? ` • ${post.categories.join(", ")}` : ""}
                   </p>
                 </div>
@@ -570,7 +646,10 @@ export function PostsEditor({
                 )}
                 <button
                   type="button"
-                  onClick={() => setEditing({ ...post, originalSlug: post.slug })}
+                  onClick={() => {
+                    setAutoSlug(false);
+                    setEditing({ ...post, originalSlug: post.slug });
+                  }}
                   className="inline-flex items-center gap-1 rounded-full border border-[#1a2d1f]/15 px-3 py-1 text-xs font-semibold text-[#0f1f14] hover:border-[#ff9c00]"
                 >
                   <Edit3 className="h-3 w-3" />
