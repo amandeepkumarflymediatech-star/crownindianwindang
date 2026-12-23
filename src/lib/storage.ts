@@ -59,8 +59,46 @@ function trimTrailingSlash(value: string): string {
 
 function normalizeRemoteDir(dir: string): string {
   const cleaned = dir.trim().replace(/\\/g, "/");
-  if (!cleaned || cleaned === "/") return "/";
+  if (!cleaned) return "";
+  if (cleaned === "/") return "/";
   return cleaned.replace(/\/+$/, "");
+}
+
+function joinRemotePath(base: string, ...segments: string[]): string {
+  const cleanSegments = segments
+    .map((s) => s.replace(/^\/+|\/+$/g, ""))
+    .filter(Boolean);
+  if (!base || base === ".") {
+    return cleanSegments.join("/");
+  }
+  if (base === "/") {
+    return `/${cleanSegments.join("/")}`;
+  }
+  return [base.replace(/\/+$/, ""), ...cleanSegments].join("/");
+}
+
+async function ensureRemoteDir(client: SftpClient, targetDir: string): Promise<void> {
+  if (!targetDir || targetDir === "." || targetDir === "/") return;
+  if (await client.exists(targetDir)) return;
+
+  const isAbs = targetDir.startsWith("/");
+  const parts = targetDir.split("/").filter(Boolean);
+  const toCreate: string[] = [];
+
+  // Walk upward to find the deepest existing ancestor so we never call mkdir on /home or /home/<user>
+  for (let i = parts.length; i >= 1; i--) {
+    const candidate = (isAbs ? "/" : "") + parts.slice(0, i).join("/");
+    if (await client.exists(candidate)) {
+      break;
+    }
+    toCreate.unshift(candidate);
+  }
+
+  for (const dir of toCreate) {
+    if (!(await client.exists(dir))) {
+      await client.mkdir(dir, false);
+    }
+  }
 }
 
 export function getSftpStorageConfig(): SftpStorageConfig {
@@ -144,7 +182,9 @@ async function collectSftpImages(
   depth = 0
 ): Promise<Array<{ url: string; mtime: number }>> {
   if (depth > 2) return [];
-  const currentDir = subPath ? `${remoteDir}/${subPath}` : remoteDir;
+  const currentDir = subPath
+    ? joinRemotePath(remoteDir, subPath)
+    : remoteDir || ".";
   const out: Array<{ url: string; mtime: number }> = [];
 
   try {
@@ -186,11 +226,17 @@ export async function uploadImageToStorage(
   const cfg = getSftpStorageConfig();
 
   if (cfg.enabled) {
-    const remoteFolder = `${cfg.remoteDir}/${folder}`;
-    const remotePath = `${remoteFolder}/${filename}`;
+    if (/^\/home\/cpaneluser(\/|$)/i.test(cfg.remoteDir)) {
+      throw new Error(
+        "WHM_SFTP_REMOTE_DIR still uses the placeholder '/home/cpaneluser'. Replace it with 'public_html/uploads' (relative to your SFTP home) or '/home/<your-actual-cpanel-user>/public_html/uploads'."
+      );
+    }
+
+    const remoteFolder = joinRemotePath(cfg.remoteDir, folder);
+    const remotePath = joinRemotePath(remoteFolder, filename);
 
     await withSftpClient(cfg, async (client) => {
-      await client.mkdir(remoteFolder, true);
+      await ensureRemoteDir(client, remoteFolder);
       await client.put(buffer, remotePath);
     });
 
@@ -263,10 +309,7 @@ export async function getStorageStatus(): Promise<StorageStatus> {
 
   try {
     await withSftpClient(cfg, async (client) => {
-      const exists = await client.exists(cfg.remoteDir);
-      if (!exists) {
-        await client.mkdir(cfg.remoteDir, true);
-      }
+      await ensureRemoteDir(client, cfg.remoteDir);
     });
     return {
       mode: "sftp",

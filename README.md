@@ -47,7 +47,7 @@ Copy `.env.example` to `.env.local` and configure:
    - `WHM_SFTP_PORT=22` (or your custom WHM SSH port)
    - `WHM_SFTP_USER=<cpaneluser>`
    - `WHM_SFTP_PASSWORD=<ssh-password>` (or `WHM_SFTP_PRIVATE_KEY` PEM/base64)
-   - `WHM_SFTP_REMOTE_DIR=/home/<cpaneluser>/public_html/uploads`
+   - `WHM_SFTP_REMOTE_DIR=public_html/uploads` (relative to your cPanel SFTP home, or `/home/<actual-cpanel-user>/public_html/uploads`)
    - `WHM_SFTP_PUBLIC_URL=https://<your-whm-domain>/uploads`
 4. Existing migrated `/wp-content/...` images stay working locally (or set `ASSET_CDN_BASE_URL` if you mirror them to WHM), while all new admin uploads go to WHM via SFTP and are listed in the Media Library.
 
