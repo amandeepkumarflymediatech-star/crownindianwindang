@@ -19,5 +19,7 @@ export async function PUT(req: Request) {
   await saveCmsMenu(body);
   revalidatePath("/");
   revalidatePath("/our-menu/");
+  revalidatePath("/sitemap_index.xml");
+  revalidatePath("/page-sitemap.xml");
   return NextResponse.json({ ok: true, data: body });
 }

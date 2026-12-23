@@ -24,5 +24,7 @@ export async function PUT(req: Request) {
   await saveCmsMedia(body);
   revalidatePath("/offer/");
   revalidatePath("/gallery/");
+  revalidatePath("/sitemap_index.xml");
+  revalidatePath("/page-sitemap.xml");
   return NextResponse.json({ ok: true, data: body });
 }

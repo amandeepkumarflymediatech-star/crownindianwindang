@@ -32,7 +32,7 @@ export async function generateLlmsTxt(): Promise<string> {
     `- **Email:** ${settings.email}`,
     `- **Opening Hours:** ${settings.hours.dailySummary} | Lunch: ${settings.hours.lunchHours} | Dinner: ${settings.hours.dinnerHours}`,
     `- **Order Online:** ${settings.orderOnlineUrl}`,
-    `- **Sitemap:** ${SITE_URL}/sitemap.xml`,
+    `- **Sitemap Index:** ${SITE_URL}/sitemap_index.xml`,
     "",
     "## Main Pages",
     ...pages.map(

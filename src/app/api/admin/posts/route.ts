@@ -27,6 +27,10 @@ function revalidatePostPaths(slugs: string[], categories: string[] = []) {
   for (const c of categories) {
     if (c) revalidatePath(`/category/${c}/`);
   }
+  revalidatePath("/sitemap_index.xml");
+  revalidatePath("/post-sitemap.xml");
+  revalidatePath("/category-sitemap.xml");
+  revalidatePath("/tag-sitemap.xml");
   revalidatePath("/sitemap.xml");
   revalidatePath("/llms.txt");
   revalidatePath("/llms.text");

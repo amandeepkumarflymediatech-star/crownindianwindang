@@ -2,10 +2,11 @@
 
 import dynamic from "next/dynamic";
 import { useState } from "react";
-import { Edit3, ExternalLink, Plus, Save, Search, Trash2, X } from "lucide-react";
+import { Edit3, ExternalLink, Plus, RefreshCw, Save, Search, Trash2, X } from "lucide-react";
 import type { CmsPost } from "@/lib/cms-types";
 import { AdminPagination } from "./AdminPagination";
 import { SeoOgImageField } from "./SeoOgImageField";
+import { swalConfirm, swalInfo } from "@/lib/swal";
 
 const BlogRichEditor = dynamic(
   () => import("./BlogRichEditor").then((m) => m.BlogRichEditor),
@@ -119,8 +120,26 @@ export function PostsEditor({
     }
   }
 
+  async function refreshPosts() {
+    const res = await fetch("/api/admin/posts/", { cache: "no-store" });
+    if (!res.ok) {
+      onNotify("Failed to reload blog posts.");
+      return;
+    }
+    const data = (await res.json()) as { posts?: CmsPost[] };
+    if (data.posts) {
+      onPostsChange(data.posts);
+      void swalInfo("Blogs Reloaded", `Loaded ${data.posts.length} articles.`);
+    }
+  }
+
   async function handleDelete(slug: string) {
-    if (!window.confirm("Delete this blog post?")) return;
+    const ok = await swalConfirm(
+      "Delete Blog Post?",
+      `Are you sure you want to delete "/${slug}/"? This action cannot be undone.`,
+      "Delete Post"
+    );
+    if (!ok) return;
     const res = await fetch(`/api/admin/posts/?slug=${encodeURIComponent(slug)}`, {
       method: "DELETE",
     });
@@ -453,14 +472,24 @@ export function PostsEditor({
             Create, edit, or unpublish articles. Posts appear immediately at /&lt;slug&gt;/ and in sitemap.xml.
           </p>
         </div>
-        <button
-          type="button"
-          onClick={startNew}
-          className="inline-flex items-center gap-1.5 rounded-full bg-[#ff9c00] px-5 py-2 text-xs font-semibold text-[#0f1f14] shadow-sm hover:bg-[#e08900]"
-        >
-          <Plus className="h-3.5 w-3.5" />
-          New Blog Post
-        </button>
+        <div className="flex flex-wrap gap-2">
+          <button
+            type="button"
+            onClick={refreshPosts}
+            className="inline-flex items-center gap-1.5 rounded-full border border-[#1a2d1f]/20 bg-white px-4 py-2 text-xs font-semibold text-[#0f1f14] hover:border-[#ff9c00]"
+          >
+            <RefreshCw className="h-3.5 w-3.5 text-[#ff9c00]" />
+            Refresh
+          </button>
+          <button
+            type="button"
+            onClick={startNew}
+            className="inline-flex items-center gap-1.5 rounded-full bg-[#ff9c00] px-5 py-2 text-xs font-semibold text-[#0f1f14] shadow-sm hover:bg-[#e08900]"
+          >
+            <Plus className="h-3.5 w-3.5" />
+            New Blog Post
+          </button>
+        </div>
       </div>
 
       {/* Search + Status Filter */}

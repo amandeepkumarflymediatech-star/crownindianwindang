@@ -25,6 +25,8 @@ function revalidateSeoFeeds(routes: string[]) {
   for (const r of routes) {
     if (r) revalidatePath(r);
   }
+  revalidatePath("/sitemap_index.xml");
+  revalidatePath("/page-sitemap.xml");
   revalidatePath("/sitemap.xml");
   revalidatePath("/llms.txt");
   revalidatePath("/llms.text");

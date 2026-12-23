@@ -19,6 +19,11 @@ function revalidateAllSeo(routes: string[]) {
   for (const r of routes) {
     if (r) revalidatePath(r);
   }
+  revalidatePath("/sitemap_index.xml");
+  revalidatePath("/post-sitemap.xml");
+  revalidatePath("/page-sitemap.xml");
+  revalidatePath("/category-sitemap.xml");
+  revalidatePath("/tag-sitemap.xml");
   revalidatePath("/sitemap.xml");
   revalidatePath("/robots.txt");
   revalidatePath("/llms.txt");

@@ -20,6 +20,6 @@ export default async function robots(): Promise<MetadataRoute.Robots> {
         disallow,
       },
     ],
-    ...(includeSitemap ? { sitemap: `${SITE_URL}/sitemap.xml` } : {}),
+    ...(includeSitemap ? { sitemap: `${SITE_URL}/sitemap_index.xml` } : {}),
   };
 }

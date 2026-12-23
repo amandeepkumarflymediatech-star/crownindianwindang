@@ -18,7 +18,8 @@
     "nodemailer": "^11.1.0",
     "react": "^19.0.0",
     "react-dom": "^19.0.0",
-    "ssh2-sftp-client": "^13.0.1"
+    "ssh2-sftp-client": "^13.0.1",
+    "sweetalert2": "^11.26.28"
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4.1.0",

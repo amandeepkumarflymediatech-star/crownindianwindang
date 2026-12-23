@@ -1,10 +1,11 @@
 "use client";
 
 import { useState } from "react";
-import { Edit3, ExternalLink, Plus, Save, Search, Trash2, X } from "lucide-react";
+import { Edit3, ExternalLink, Plus, RefreshCw, Save, Search, Trash2, X } from "lucide-react";
 import type { CmsSeoRecord } from "@/lib/cms-types";
 import { AdminPagination } from "./AdminPagination";
 import { SeoOgImageField } from "./SeoOgImageField";
+import { swalConfirm, swalInfo } from "@/lib/swal";
 
 const SEO_PER_PAGE = 6;
 
@@ -97,8 +98,26 @@ export function SeoManager({
     }
   }
 
+  async function refreshSeoRecords() {
+    const res = await fetch("/api/admin/seo/", { cache: "no-store" });
+    if (!res.ok) {
+      onNotify("Failed to fetch SEO rules.");
+      return;
+    }
+    const data = (await res.json()) as { records?: CmsSeoRecord[] };
+    if (data.records) {
+      onRecordsChange(data.records);
+      void swalInfo("SEO Rules Reloaded", `Loaded ${data.records.length} route SEO rules.`);
+    }
+  }
+
   async function handleDelete(route: string) {
-    if (!window.confirm(`Delete SEO rule for "${route}"?`)) return;
+    const ok = await swalConfirm(
+      "Delete SEO Rule?",
+      `Delete custom SEO override for "${route}"?`,
+      "Delete Rule"
+    );
+    if (!ok) return;
     const res = await fetch(`/api/admin/seo/?route=${encodeURIComponent(route)}`, {
       method: "DELETE",
     });
@@ -353,6 +372,14 @@ export function SeoManager({
               {tp}
             </button>
           ))}
+          <button
+            type="button"
+            onClick={refreshSeoRecords}
+            className="inline-flex items-center gap-1 rounded-full border border-[#1a2d1f]/20 bg-white px-3.5 py-1.5 text-xs font-semibold text-[#0f1f14] hover:border-[#ff9c00]"
+          >
+            <RefreshCw className="h-3.5 w-3.5 text-[#ff9c00]" />
+            Refresh
+          </button>
           <button
             type="button"
             onClick={startNew}

@@ -4,6 +4,7 @@ import { useState } from "react";
 import { ArrowDown, ArrowUp, ExternalLink, Plus, Save, Search, Trash2 } from "lucide-react";
 import type { CmsPageContent } from "@/lib/cms-types";
 import { AdminPagination } from "./AdminPagination";
+import { swalConfirm, swalInfo } from "@/lib/swal";
 
 const SECTIONS_PER_PAGE = 5;
 const FAQS_PER_PAGE = 2;
@@ -76,6 +77,18 @@ export function FaqManager({
     });
     setQuery("");
     setFaqPage(1);
+    void swalInfo("FAQ Item Added", `Added new FAQ to ${activePage.route}. Click Save FAQ Section to publish.`);
+  }
+
+  async function deleteFaq(index: number) {
+    const ok = await swalConfirm(
+      "Delete FAQ?",
+      "Remove this question & answer from this page?",
+      "Delete FAQ"
+    );
+    if (!ok) return;
+    updatePageSection({ faqs: allFaqs.filter((_, j) => j !== index) });
+    void swalInfo("FAQ Removed", "Click Save FAQ Section to apply changes.");
   }
 
   function moveFaq(index: number, delta: -1 | 1) {
@@ -339,9 +352,7 @@ export function FaqManager({
                 </button>
                 <button
                   type="button"
-                  onClick={() =>
-                    updatePageSection({ faqs: allFaqs.filter((_, j) => j !== index) })
-                  }
+                  onClick={() => void deleteFaq(index)}
                   aria-label="Delete FAQ"
                   className="rounded-lg p-1 text-red-600 hover:bg-red-50"
                 >

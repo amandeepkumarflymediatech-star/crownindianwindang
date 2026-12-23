@@ -5,6 +5,7 @@ import {
   Edit3,
   ExternalLink,
   Plus,
+  RefreshCw,
   Save,
   Search,
   Trash2,
@@ -13,6 +14,7 @@ import {
 import type { CmsPageContent } from "@/lib/cms-types";
 import { AdminPagination } from "./AdminPagination";
 import { SeoOgImageField } from "./SeoOgImageField";
+import { swalConfirm, swalInfo } from "@/lib/swal";
 
 const CORE_SLUGS = new Set([
   "home",
@@ -157,12 +159,28 @@ export function PagesEditor({
     }
   }
 
+  async function refreshPages() {
+    const res = await fetch("/api/admin/pages/", { cache: "no-store" });
+    if (!res.ok) {
+      onNotify("Failed to fetch pages.");
+      return;
+    }
+    const data = (await res.json()) as Record<string, CmsPageContent>;
+    onPagesChange(data);
+    void swalInfo("Pages Reloaded", `Loaded ${Object.keys(data).length} SEO pages.`);
+  }
+
   async function handleDelete(slug: string, heading: string) {
     if (CORE_SLUGS.has(slug)) {
       onNotify("Core website pages cannot be deleted.");
       return;
     }
-    if (!window.confirm(`Delete dynamic SEO page "${heading}" (/${slug}/)?`)) return;
+    const ok = await swalConfirm(
+      "Delete Dynamic SEO Page?",
+      `Delete "${heading}" (/${slug}/)? This also updates sitemap.xml and SEO Manager.`,
+      "Delete Page"
+    );
+    if (!ok) return;
     const res = await fetch(`/api/admin/pages/?slug=${encodeURIComponent(slug)}`, {
       method: "DELETE",
     });
@@ -623,14 +641,24 @@ export function PagesEditor({
             Create, edit, or delete dynamic SEO pages. Changes reflect live on routes and sitemap.xml.
           </p>
         </div>
-        <button
-          type="button"
-          onClick={startNewPage}
-          className="inline-flex items-center gap-1.5 rounded-full bg-[#ff9c00] px-5 py-2 text-xs font-semibold text-[#0f1f14] shadow-sm hover:bg-[#e08900]"
-        >
-          <Plus className="h-3.5 w-3.5" />
-          New SEO Page
-        </button>
+        <div className="flex flex-wrap gap-2">
+          <button
+            type="button"
+            onClick={refreshPages}
+            className="inline-flex items-center gap-1.5 rounded-full border border-[#1a2d1f]/20 bg-white px-4 py-2 text-xs font-semibold text-[#0f1f14] hover:border-[#ff9c00]"
+          >
+            <RefreshCw className="h-3.5 w-3.5 text-[#ff9c00]" />
+            Refresh
+          </button>
+          <button
+            type="button"
+            onClick={startNewPage}
+            className="inline-flex items-center gap-1.5 rounded-full bg-[#ff9c00] px-5 py-2 text-xs font-semibold text-[#0f1f14] shadow-sm hover:bg-[#e08900]"
+          >
+            <Plus className="h-3.5 w-3.5" />
+            New SEO Page
+          </button>
+        </div>
       </div>
 
       {/* Filter Pages */}

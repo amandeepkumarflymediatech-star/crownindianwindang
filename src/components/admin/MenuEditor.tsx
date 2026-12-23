@@ -1,9 +1,10 @@
 "use client";
 
 import { useState } from "react";
-import { Plus, Save, Trash2, Upload } from "lucide-react";
+import { Plus, RefreshCw, Save, Trash2, Upload } from "lucide-react";
 import type { CmsDishItem, CmsMenuCategory } from "@/lib/cms-types";
 import { AdminPagination } from "./AdminPagination";
+import { swalConfirm, swalInfo, swalPrompt } from "@/lib/swal";
 
 const CATS_PER_PAGE = 7;
 const DISHES_PER_PAGE = 4;
@@ -56,26 +57,46 @@ export function MenuEditor({
     }
   }
 
-  function addCategory() {
-    const title = window.prompt("New Menu Category Title:");
-    if (!title?.trim()) return;
+  async function refreshMenu() {
+    const res = await fetch("/api/admin/menu/", { cache: "no-store" });
+    if (!res.ok) {
+      onNotify("Failed to load menu categories.");
+      return;
+    }
+    const data = (await res.json()) as { categories?: CmsMenuCategory[] };
+    if (data.categories) {
+      setCategories(data.categories);
+      void swalInfo("Menu Reloaded", `Loaded ${data.categories.length} menu categories.`);
+    }
+  }
+
+  async function addCategory() {
+    const title = await swalPrompt("New Menu Category", "e.g. Chef Specials");
+    if (!title) return;
     const id = title
       .toLowerCase()
       .replace(/[^a-z0-9]+/g, "-")
       .replace(/^-+|-+$/g, "");
-    const next = [...categories, { id: id || `cat-${Date.now()}`, title: title.trim(), items: [] }];
+    const next = [...categories, { id: id || `cat-${Date.now()}`, title, items: [] }];
     setCategories(next);
     setSelectedCatId(next[next.length - 1].id);
     setCatPage(Math.ceil(next.length / CATS_PER_PAGE));
     setDishPage(1);
+    void swalInfo("Category Added", `Added "${title}". Click Save Menu Changes to publish.`);
   }
 
-  function deleteCategory(catId: string) {
-    if (!window.confirm("Delete this entire menu category and its dishes?")) return;
+  async function deleteCategory(catId: string) {
+    const ok = await swalConfirm(
+      "Delete Category?",
+      "Delete this entire menu category and all of its dishes?",
+      "Delete Category"
+    );
+    if (!ok) return;
     const next = categories.filter((c) => c.id !== catId);
     setCategories(next);
     setSelectedCatId(next[0]?.id || "");
     setDishPage(1);
+    void swalInfo("Category Removed", "Click Save Menu Changes to persist deletion.");
   }
 
   function updateDish(catId: string, dishId: string, patch: Partial<CmsDishItem>) {
@@ -105,12 +126,19 @@ export function MenuEditor({
     setDishPage(1);
   }
 
-  function deleteDish(catId: string, dishId: string) {
+  async function deleteDish(catId: string, dishId: string) {
+    const ok = await swalConfirm(
+      "Remove Dish?",
+      "Remove this dish from the category?",
+      "Remove"
+    );
+    if (!ok) return;
     setCategories((prev) =>
       prev.map((c) =>
         c.id === catId ? { ...c, items: c.items.filter((d) => d.id !== dishId) } : c
       )
     );
+    void swalInfo("Dish Removed", "Click Save Menu Changes to apply.");
   }
 
   async function uploadDishImage(catId: string, dishId: string, file: File) {
@@ -136,6 +164,14 @@ export function MenuEditor({
           </p>
         </div>
         <div className="flex flex-wrap gap-2">
+          <button
+            type="button"
+            onClick={refreshMenu}
+            className="inline-flex items-center gap-1.5 rounded-full border border-[#0f1f14]/20 bg-white px-4 py-2 text-xs font-semibold text-[#0f1f14] hover:border-[#ff9c00]"
+          >
+            <RefreshCw className="h-3.5 w-3.5 text-[#ff9c00]" />
+            Refresh
+          </button>
           <button
             type="button"
             onClick={addCategory}

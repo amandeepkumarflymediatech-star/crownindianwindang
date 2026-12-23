@@ -3,6 +3,7 @@
 import { useState, type FormEvent } from "react";
 import Link from "next/link";
 import { Lock, Loader2 } from "lucide-react";
+import { swalError, swalSuccess } from "@/lib/swal";
 
 export function AdminLogin() {
   const [password, setPassword] = useState("");
@@ -21,14 +22,19 @@ export function AdminLogin() {
       });
       const data = (await res.json()) as { ok?: boolean; error?: string };
       if (!res.ok || !data.ok) {
-        setError(data.error || "Invalid passcode.");
+        const msg = data.error || "Invalid passcode.";
+        setError(msg);
         setLoading(false);
+        void swalError("Sign In Failed", msg);
         return;
       }
+      await swalSuccess("Welcome to Crown CMS", "Signed in successfully.");
       window.location.reload();
     } catch {
-      setError("Network error while signing in.");
+      const msg = "Network error while signing in.";
+      setError(msg);
       setLoading(false);
+      void swalError("Connection Error", msg);
     }
   }
 

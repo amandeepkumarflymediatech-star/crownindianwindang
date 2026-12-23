@@ -4,6 +4,7 @@ import { useEffect, useState, type FormEvent } from "react";
 import { CheckCircle2, Loader2, ShieldCheck } from "lucide-react";
 import type { PublicTurnstileConfig } from "@/lib/turnstile";
 import { TurnstileWidget } from "./TurnstileWidget";
+import { swalError, swalSuccess } from "@/lib/swal";
 
 export function InquiryForm({
   formType,
@@ -58,8 +59,10 @@ export function InquiryForm({
   async function handleSubmit(e: FormEvent) {
     e.preventDefault();
     if (captchaActive && !turnstileToken) {
+      const msg = "Please complete the Cloudflare Turnstile verification before submitting.";
       setStatus("error");
-      setFeedback("Please complete the Cloudflare Turnstile verification before submitting.");
+      setFeedback(msg);
+      void swalError("Verification Required", msg);
       return;
     }
 
@@ -87,12 +90,23 @@ export function InquiryForm({
       }
 
       if (!res.ok || !data.ok) {
+        const errMsg = data.error || "Please check your details and try again.";
         setStatus("error");
-        setFeedback(data.error || "Please check your details and try again.");
+        setFeedback(errMsg);
+        void swalError("Submission Failed", errMsg);
         return;
       }
+      const okMsg = data.message || "Thank you! Your inquiry has been received.";
       setStatus("success");
-      setFeedback(data.message || "Thank you! Your inquiry has been received.");
+      setFeedback(okMsg);
+      void swalSuccess(
+        formType === "book-a-table"
+          ? "Booking Request Sent!"
+          : formType === "catering"
+          ? "Catering Inquiry Sent!"
+          : "Message Sent!",
+        okMsg
+      );
       setName("");
       setEmail("");
       setPhone("");
@@ -103,8 +117,10 @@ export function InquiryForm({
         setTurnstileToken("");
         setResetNonce((n) => n + 1);
       }
+      const netMsg = "Network error while submitting. Please call us on 0242183242.";
       setStatus("error");
-      setFeedback("Network error while submitting. Please call us on 0242183242.");
+      setFeedback(netMsg);
+      void swalError("Network Error", netMsg);
     }
   }
 

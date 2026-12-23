@@ -22,6 +22,11 @@ export async function PUT(req: Request) {
   revalidatePath("/book-a-table/");
   revalidatePath("/catering/");
   revalidatePath("/blog/");
+  revalidatePath("/sitemap_index.xml");
+  revalidatePath("/post-sitemap.xml");
+  revalidatePath("/page-sitemap.xml");
+  revalidatePath("/category-sitemap.xml");
+  revalidatePath("/tag-sitemap.xml");
   revalidatePath("/sitemap.xml");
   revalidatePath("/robots.txt");
   revalidatePath("/llms.txt");
