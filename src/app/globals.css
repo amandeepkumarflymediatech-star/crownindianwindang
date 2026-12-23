@@ -65,6 +65,10 @@ body {
   font-size: clamp(1.15rem, 2vw, 1.35rem);
 }
 
+.wp-prose {
+  overflow-wrap: anywhere;
+}
+
 .wp-prose p {
   margin-bottom: 1.15em;
   line-height: 1.8;
@@ -135,4 +139,208 @@ body {
 .wp-prose th {
   background-color: var(--crown-green-mid);
   color: #fff;
+}
+
+/* Christmas Snowfall, Header Garland & Floating Tree */
+#xmas2-snow {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 45;
+  pointer-events: none;
+}
+
+.xmas2-garland {
+  position: absolute;
+  left: 0;
+  bottom: -14px;
+  width: 100%;
+  height: 24px;
+  z-index: 45;
+  pointer-events: none;
+  overflow: visible;
+}
+
+.xmas2-wire {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 22px;
+}
+
+.xmas2-wire path {
+  fill: none;
+  stroke: #b49a62;
+  stroke-width: 1.7;
+}
+
+.xmas2-bulb {
+  position: absolute;
+  top: 7px;
+  width: 10px;
+  height: 14px;
+  border-radius: 45% 45% 50% 50%;
+  background: var(--bulb-color);
+  box-shadow:
+    0 0 5px var(--bulb-color),
+    0 0 12px var(--bulb-color),
+    0 0 20px var(--bulb-color);
+  animation: xmas2Glow 1.5s infinite alternate;
+}
+
+.xmas2-bulb::before {
+  content: "";
+  position: absolute;
+  top: -3px;
+  left: 3px;
+  width: 4px;
+  height: 4px;
+  background: #b5a17b;
+  border-radius: 2px;
+}
+
+.xmas2-bulb:nth-child(4n+1) {
+  --bulb-color: #ff424c;
+}
+
+.xmas2-bulb:nth-child(4n+2) {
+  --bulb-color: #45dc9b;
+  animation-delay: 0.4s;
+}
+
+.xmas2-bulb:nth-child(4n+3) {
+  --bulb-color: #ffd65d;
+  animation-delay: 0.8s;
+}
+
+.xmas2-bulb:nth-child(4n+4) {
+  --bulb-color: #56b9ff;
+  animation-delay: 1.1s;
+}
+
+@keyframes xmas2Glow {
+  from {
+    opacity: 0.55;
+    filter: brightness(0.8);
+  }
+  to {
+    opacity: 1;
+    filter: brightness(1.5);
+  }
+}
+
+#xmas-tree-toggle {
+  position: fixed;
+  right: 22px;
+  left: auto;
+  bottom: 22px;
+  width: 96px;
+  height: 132px;
+  z-index: 45;
+  cursor: pointer;
+  border: none;
+  outline: none;
+  padding: 0;
+  margin: 0;
+  background: transparent;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  filter: drop-shadow(0 5px 10px rgba(0, 0, 0, 0.2));
+  animation: xmasTreeFloat 3s ease-in-out infinite;
+  -webkit-tap-highlight-color: transparent;
+}
+
+#xmas-tree-toggle svg {
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+
+@keyframes xmasTreeFloat {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-7px);
+  }
+}
+
+#xmas-tree-toggle .tree-light {
+  animation: xmasTreeLightGlow 1.2s infinite alternate;
+}
+
+#xmas-tree-toggle .tree-light:nth-of-type(2n) {
+  animation-delay: 0.5s;
+}
+
+#xmas-tree-toggle .tree-light:nth-of-type(3n) {
+  animation-delay: 0.9s;
+}
+
+@keyframes xmasTreeLightGlow {
+  from {
+    opacity: 0.45;
+    filter: brightness(0.8);
+  }
+  to {
+    opacity: 1;
+    filter: brightness(1.8) drop-shadow(0 0 5px currentColor);
+  }
+}
+
+#xmas-tree-toggle.lights-off .tree-light {
+  opacity: 0.15;
+  animation: none;
+  filter: none;
+}
+
+#xmas-tree-toggle .tree-star {
+  transform-origin: 50% 50%;
+  animation: xmasTreeStarGlow 2s infinite alternate;
+}
+
+#xmas-tree-toggle.lights-off .tree-star {
+  animation: none;
+  filter: none;
+}
+
+@keyframes xmasTreeStarGlow {
+  from {
+    filter: drop-shadow(0 0 2px #ffd34f);
+  }
+  to {
+    filter: drop-shadow(0 0 9px #ffd34f);
+  }
+}
+
+@media (max-width: 767px) {
+  .xmas2-bulb {
+    width: 7px;
+    height: 10px;
+  }
+
+  .xmas2-garland {
+    height: 20px;
+    bottom: -11px;
+  }
+
+  #xmas-tree-toggle {
+    width: 70px;
+    height: 98px;
+    right: 10px;
+    bottom: 62px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .xmas2-bulb,
+  #xmas-tree-toggle,
+  #xmas-tree-toggle .tree-light,
+  #xmas-tree-toggle .tree-star {
+    animation: none !important;
+  }
 }

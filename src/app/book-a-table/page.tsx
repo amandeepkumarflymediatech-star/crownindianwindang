@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import { getCmsPage } from "@/lib/cms-store";
-import { buildNextMetadata, getJsonLdForRoute } from "@/lib/site-data";
-import { JsonLd } from "@/components/JsonLd";
+import { buildNextMetadata } from "@/lib/site-data";
 import { DynamicPageFaqSection } from "@/components/DynamicPageFaqSection";
 import { InquiryForm } from "@/components/InquiryForm";
 import { PageHeroBanner } from "@/components/PageHeroBanner";
@@ -10,7 +9,7 @@ import { getPublicTurnstileConfig } from "@/lib/turnstile";
 export const dynamic = "force-dynamic";
 
 export async function generateMetadata(): Promise<Metadata> {
-  const page = getCmsPage("book-a-table");
+  const page = await getCmsPage("book-a-table");
   return buildNextMetadata("/book-a-table/", {
     title: page.seoTitle,
     description: page.seoDescription,
@@ -18,14 +17,14 @@ export async function generateMetadata(): Promise<Metadata> {
   });
 }
 
-export default function BookATablePage() {
-  const page = getCmsPage("book-a-table");
-  const jsonLd = getJsonLdForRoute("/book-a-table/");
+export default async function BookATablePage() {
+  const [page, initialTurnstile] = await Promise.all([
+    getCmsPage("book-a-table"),
+    getPublicTurnstileConfig(),
+  ]);
 
   return (
     <>
-      <JsonLd items={jsonLd} />
-
       <PageHeroBanner
         title={page.heading}
         backgroundImage="/wp-content/uploads/2025/10/WhatsApp-Image-2025-10-27-at-9.44.13-AM.jpeg"
@@ -42,7 +41,7 @@ export default function BookATablePage() {
               formType="book-a-table"
               includeDate
               submitLabel="Send Message"
-              initialTurnstile={getPublicTurnstileConfig()}
+              initialTurnstile={initialTurnstile}
             />
           </div>
         </div>

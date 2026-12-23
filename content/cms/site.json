@@ -157,5 +157,15 @@
     "siteKey": "",
     "secretKey": "",
     "theme": "auto"
+  },
+  "tracking": {
+    "gtmId": "",
+    "gaMeasurementId": "G-T3E7TF6XYJ",
+    "metaPixelId": "1350421080116394",
+    "googleSiteVerification": "",
+    "bingSiteVerification": "",
+    "customHeadHtml": "",
+    "customBodyStartHtml": "",
+    "customFooterHtml": ""
   }
 }

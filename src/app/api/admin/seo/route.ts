@@ -25,8 +25,8 @@ function revalidateAllSeo(routes: string[]) {
   revalidatePath("/llms.text");
 }
 
-function syncLinkedContentSeo(record: CmsSeoRecord) {
-  const pages = getCmsPages();
+async function syncLinkedContentSeo(record: CmsSeoRecord) {
+  const pages = await getCmsPages();
   const matchedPageKey = Object.keys(pages).find(
     (k) => normalizeCmsRoute(pages[k].route) === record.route
   );
@@ -36,10 +36,10 @@ function syncLinkedContentSeo(record: CmsSeoRecord) {
       seoTitle: record.title,
       seoDescription: record.description,
     };
-    saveCmsPages(pages);
+    await saveCmsPages(pages);
   }
 
-  const posts = getCmsPosts(true);
+  const posts = await getCmsPosts(true);
   const matchedPostIdx = posts.findIndex(
     (p) => normalizeCmsRoute(`/${p.slug}/`) === record.route
   );
@@ -50,7 +50,7 @@ function syncLinkedContentSeo(record: CmsSeoRecord) {
       description: record.description,
       ...(record.ogImage ? { featuredImage: record.ogImage } : {}),
     };
-    saveCmsPosts(posts);
+    await saveCmsPosts(posts);
   }
 }
 
@@ -58,7 +58,7 @@ export async function GET() {
   if (!(await isAdminAuthenticated())) {
     return NextResponse.json({ error: "Unauthorized" }, { status: 401 });
   }
-  const map = getCmsSeoMap();
+  const map = await getCmsSeoMap();
   const records = Object.values(map).sort((a, b) => a.route.localeCompare(b.route));
   return NextResponse.json({ records });
 }
@@ -76,7 +76,7 @@ export async function POST(req: Request) {
   }
 
   const route = normalizeCmsRoute(body.route);
-  const map = getCmsSeoMap();
+  const map = await getCmsSeoMap();
   if (map[route]) {
     return NextResponse.json(
       { error: `An SEO rule for "${route}" already exists.` },
@@ -102,8 +102,8 @@ export async function POST(req: Request) {
   };
 
   map[route] = created;
-  saveCmsSeoMap(map);
-  syncLinkedContentSeo(created);
+  await saveCmsSeoMap(map);
+  await syncLinkedContentSeo(created);
   revalidateAllSeo([created.route]);
   return NextResponse.json({ ok: true, record: created });
 }
@@ -118,7 +118,7 @@ export async function PUT(req: Request) {
     return NextResponse.json({ error: "Route is required." }, { status: 400 });
   }
 
-  const map = getCmsSeoMap();
+  const map = await getCmsSeoMap();
   const existing = map[targetRoute];
   if (!existing) {
     return NextResponse.json({ error: "SEO record not found." }, { status: 404 });
@@ -160,8 +160,8 @@ export async function PUT(req: Request) {
     delete map[targetRoute];
   }
   map[nextRoute] = updated;
-  saveCmsSeoMap(map);
-  syncLinkedContentSeo(updated);
+  await saveCmsSeoMap(map);
+  await syncLinkedContentSeo(updated);
   revalidateAllSeo([targetRoute, nextRoute]);
   return NextResponse.json({ ok: true, record: updated });
 }
@@ -176,11 +176,11 @@ export async function DELETE(req: Request) {
     return NextResponse.json({ error: "Missing route parameter." }, { status: 400 });
   }
   const route = normalizeCmsRoute(rawRoute);
-  const map = getCmsSeoMap();
+  const map = await getCmsSeoMap();
   if (!map[route]) {
     return NextResponse.json({ error: "SEO record not found." }, { status: 404 });
   }
-  deleteCmsSeoRecord(route);
+  await deleteCmsSeoRecord(route);
   revalidateAllSeo([route]);
   return NextResponse.json({ ok: true });
 }

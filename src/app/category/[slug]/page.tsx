@@ -3,7 +3,6 @@ import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 import { getCmsPosts } from "@/lib/cms-store";
 import { buildNextMetadata, getCategories } from "@/lib/site-data";
-import { JsonLd } from "@/components/JsonLd";
 
 export const dynamic = "force-dynamic";
 
@@ -29,12 +28,10 @@ export default async function CategoryArchivePage({
   const cat = getCategories().find((c) => c.slug === slug);
   if (!cat) notFound();
 
-  const posts = getCmsPosts().filter((p) => p.categories.includes(slug));
+  const posts = (await getCmsPosts()).filter((p) => p.categories.includes(slug));
 
   return (
     <>
-      <JsonLd items={cat.seo?.jsonLd || []} />
-
       <section className="bg-gradient-to-br from-[#0f1f14] to-[#1a2d1f] py-14 text-white">
         <div className="mx-auto max-w-5xl px-4 text-center sm:px-6">
           <p className="text-xs font-semibold tracking-widest text-[#ff9c00] uppercase">Category</p>

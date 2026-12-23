@@ -34,7 +34,7 @@ export async function GET() {
   if (!(await isAdminAuthenticated())) {
     return NextResponse.json({ error: "Unauthorized" }, { status: 401 });
   }
-  return NextResponse.json(getCmsPages());
+  return NextResponse.json(await getCmsPages());
 }
 
 export async function POST(req: Request) {
@@ -46,8 +46,8 @@ export async function POST(req: Request) {
     return NextResponse.json({ error: "Page heading is required." }, { status: 400 });
   }
 
-  const pages = getCmsPages();
-  const posts = getCmsPosts(true);
+  const pages = await getCmsPages();
+  const posts = await getCmsPosts(true);
   const rawSlug = body.slug?.trim() || body.heading;
   let slug = slugify(rawSlug);
   if (!slug) {
@@ -96,8 +96,8 @@ export async function POST(req: Request) {
   };
 
   const nextPages = { ...pages, [slug]: created };
-  saveCmsPages(nextPages);
-  upsertCmsSeoRecord({
+  await saveCmsPages(nextPages);
+  await upsertCmsSeoRecord({
     route: created.route,
     type: "page",
     title: created.seoTitle,
@@ -117,7 +117,7 @@ export async function PUT(req: Request) {
     | Record<string, CmsPageContent>
     | { originalSlug?: string; page: CmsPageContent };
 
-  const currentPages = getCmsPages();
+  const currentPages = await getCmsPages();
 
   // Single-page update (with optional custom slug rename)
   if ("page" in body && body.page && typeof body.page === "object" && "slug" in body.page) {
@@ -139,7 +139,7 @@ export async function PUT(req: Request) {
           { status: 409 }
         );
       }
-      const posts = getCmsPosts(true);
+      const posts = await getCmsPosts(true);
       if (currentPages[nextSlug] || posts.some((p) => p.slug === nextSlug)) {
         return NextResponse.json(
           { error: `Another page or post already uses "/${nextSlug}/".` },
@@ -159,11 +159,11 @@ export async function PUT(req: Request) {
     const nextPages = { ...currentPages };
     if (nextSlug !== origKey) {
       delete nextPages[origKey];
-      deleteCmsSeoRecord(existing.route);
+      await deleteCmsSeoRecord(existing.route);
     }
     nextPages[nextSlug] = updated;
-    saveCmsPages(nextPages);
-    upsertCmsSeoRecord({
+    await saveCmsPages(nextPages);
+    await upsertCmsSeoRecord({
       route: updated.route,
       type: "page",
       title: updated.seoTitle || updated.heading,
@@ -177,7 +177,7 @@ export async function PUT(req: Request) {
 
   // Bulk dictionary update (preserves existing entries cleanly)
   const dict = body as Record<string, CmsPageContent>;
-  saveCmsPages(dict);
+  await saveCmsPages(dict);
   revalidateSeoFeeds(Object.values(dict).map((p) => p.route));
   return NextResponse.json({ ok: true, data: dict, pages: dict });
 }
@@ -198,7 +198,7 @@ export async function DELETE(req: Request) {
     );
   }
 
-  const pages = getCmsPages();
+  const pages = await getCmsPages();
   const target = pages[slug];
   if (!target) {
     return NextResponse.json({ error: "Page not found." }, { status: 404 });
@@ -206,8 +206,8 @@ export async function DELETE(req: Request) {
 
   const nextPages = { ...pages };
   delete nextPages[slug];
-  saveCmsPages(nextPages);
-  deleteCmsSeoRecord(target.route);
+  await saveCmsPages(nextPages);
+  await deleteCmsSeoRecord(target.route);
   revalidateSeoFeeds([target.route]);
   return NextResponse.json({ ok: true, pages: nextPages });
 }

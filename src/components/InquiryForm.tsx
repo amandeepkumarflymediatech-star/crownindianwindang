@@ -109,7 +109,7 @@ export function InquiryForm({
   }
 
   const inputClass = darkSurface
-    ? "w-full rounded-xl border border-white/20 bg-white/10 px-4 py-3 text-sm text-white placeholder:text-white/60 focus:border-[#ff9c00] focus:outline-none"
+    ? "w-full rounded-lg border border-white/25 bg-white px-4 py-3 text-sm text-[#1a2d1f] placeholder:text-[#69727d] focus:border-[#ff9c00] focus:outline-none"
     : "w-full rounded-xl border border-[#1a2d1f]/20 bg-white px-4 py-3 text-sm text-[#1a2d1f] placeholder:text-[#69727d] focus:border-[#ff9c00] focus:outline-none";
 
   const resolvedTheme =

@@ -3,7 +3,7 @@ import { generateLlmsTxt } from "@/lib/crawlers";
 export const dynamic = "force-dynamic";
 
 export async function GET() {
-  const body = generateLlmsTxt();
+  const body = await generateLlmsTxt();
   return new Response(body, {
     status: 200,
     headers: {

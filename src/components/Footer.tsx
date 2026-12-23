@@ -159,11 +159,11 @@ export function Footer({ settings }: { settings: SiteSettings }) {
           <h2 className="font-display text-[22px] tracking-wide text-white uppercase">
             Timings
           </h2>
-          <ul className="mt-5 space-y-2 text-[14px] text-white/90">
+          <ul className="mt-5 space-y-2 text-xs text-white/90 sm:text-[14px]">
             {footerTimings.map((t) => (
-              <li key={t.day} className="flex items-center gap-2">
-                <Clock className="h-3.5 w-3.5 shrink-0 text-white" />
-                <span>
+              <li key={t.day} className="flex items-start gap-2 sm:items-center">
+                <Clock className="mt-0.5 h-3.5 w-3.5 shrink-0 text-white sm:mt-0" />
+                <span className="break-words">
                   {t.day}........ {t.hours}
                 </span>
               </li>

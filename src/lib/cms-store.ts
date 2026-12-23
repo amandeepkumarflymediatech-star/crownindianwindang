@@ -1,5 +1,6 @@
 import fs from "node:fs";
 import path from "node:path";
+import type { RowDataPacket } from "mysql2/promise";
 import type {
   CmsInquiry,
   CmsMediaCard,
@@ -8,9 +9,11 @@ import type {
   CmsPost,
   CmsSeoRecord,
   CrawlerSettings,
+  GlobalTrackingSettings,
   SiteSettings,
   TurnstileSettings,
 } from "./cms-types";
+import { ensureMysqlPool } from "./mysql";
 import {
   SITE_URL,
   decodeHtmlEntities,
@@ -35,7 +38,7 @@ function ensureCmsDir() {
   }
 }
 
-function readCmsFile<T>(filename: string, seedFn: () => T): T {
+function readJsonFallback<T>(filename: string, seedFn: () => T): T {
   ensureCmsDir();
   const fullPath = path.join(CMS_DIR, filename);
   if (!fs.existsSync(fullPath)) {
@@ -46,7 +49,7 @@ function readCmsFile<T>(filename: string, seedFn: () => T): T {
   return JSON.parse(fs.readFileSync(fullPath, "utf8")) as T;
 }
 
-function writeCmsFile<T>(filename: string, data: T): void {
+function writeJsonFallback<T>(filename: string, data: T): void {
   ensureCmsDir();
   const fullPath = path.join(CMS_DIR, filename);
   fs.writeFileSync(fullPath, JSON.stringify(data, null, 2), "utf8");
@@ -57,6 +60,17 @@ export const DEFAULT_TURNSTILE_SETTINGS: TurnstileSettings = {
   siteKey: "",
   secretKey: "",
   theme: "auto",
+};
+
+export const DEFAULT_TRACKING_SETTINGS: GlobalTrackingSettings = {
+  gtmId: "",
+  gaMeasurementId: "G-T3E7TF6XYJ",
+  metaPixelId: "1350421080116394",
+  googleSiteVerification: "",
+  bingSiteVerification: "",
+  customHeadHtml: "",
+  customBodyStartHtml: "",
+  customFooterHtml: "",
 };
 
 export const DEFAULT_CRAWLER_SETTINGS: CrawlerSettings = {
@@ -132,6 +146,8 @@ function seedSiteSettings(): SiteSettings {
     },
     crawlers: DEFAULT_CRAWLER_SETTINGS,
     turnstile: DEFAULT_TURNSTILE_SETTINGS,
+    tracking: DEFAULT_TRACKING_SETTINGS,
+    enableChristmasEffect: true,
   };
 }
 
@@ -401,6 +417,71 @@ function seedPosts(): CmsPost[] {
   });
 }
 
+function seedSeoMap(): Record<string, CmsSeoRecord> {
+  const manifest = getSeoManifest();
+  const map: Record<string, CmsSeoRecord> = {};
+
+  for (const entry of manifest) {
+    const r = normalizeCmsRoute(entry.route);
+    const type: CmsSeoRecord["type"] = entry.type === "archive" ? "custom" : entry.type;
+    map[r] = {
+      route: r,
+      type,
+      title: entry.title || "Crown Indian Cuisine Windang",
+      description: entry.description || "",
+      canonical: entry.canonical || `${SITE_URL}${r}`,
+      robots:
+        entry.robots ||
+        "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+      ogTitle: entry.openGraph?.["og:title"] || entry.title || "",
+      ogDescription: entry.openGraph?.["og:description"] || entry.description || "",
+      ogImage: toLocalAsset(entry.openGraph?.["og:image"]) || "",
+      ogType: entry.openGraph?.["og:type"] === "article" ? "article" : "website",
+      schemaJsonLd: entry.jsonLd?.length ? JSON.stringify(entry.jsonLd, null, 2) : "",
+    };
+  }
+
+  for (const page of Object.values(readJsonFallback("pages.json", seedPages))) {
+    const r = normalizeCmsRoute(page.route);
+    if (!map[r]) {
+      map[r] = {
+        route: r,
+        type: "page",
+        title: page.seoTitle || page.heading,
+        description: page.seoDescription || page.subheading || "",
+        canonical: `${SITE_URL}${r}`,
+        robots: "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+        ogTitle: page.seoTitle || page.heading,
+        ogDescription: page.seoDescription || page.subheading || "",
+        ogImage: page.ogImage || page.heroImage || "",
+        ogType: "website",
+        schemaJsonLd: "",
+      };
+    }
+  }
+
+  for (const post of readJsonFallback("posts.json", seedPosts)) {
+    const r = normalizeCmsRoute(`/${post.slug}/`);
+    if (!map[r]) {
+      map[r] = {
+        route: r,
+        type: "post",
+        title: post.seoTitle || post.title,
+        description: post.description || post.excerpt || "",
+        canonical: `${SITE_URL}${r}`,
+        robots: "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+        ogTitle: post.seoTitle || post.title,
+        ogDescription: post.description || post.excerpt || "",
+        ogImage: post.featuredImage || "",
+        ogType: "article",
+        schemaJsonLd: "",
+      };
+    }
+  }
+
+  return map;
+}
+
 // Core App Router page slugs that cannot be deleted or shadowed
 export const CORE_PAGE_SLUGS = new Set([
   "home",
@@ -428,11 +509,17 @@ export const RESERVED_ROUTE_SLUGS = new Set([
   ...CORE_PAGE_SLUGS,
 ]);
 
-// Public / Admin Read & Write API
-export function getCmsSiteSettings(): SiteSettings {
-  const settings = readCmsFile("site.json", seedSiteSettings);
+export function normalizeCmsRoute(route: string): string {
+  const trimmed = route.trim();
+  if (!trimmed || trimmed === "/") return "/";
+  const cleaned = trimmed.replace(/^\/+|\/+$/g, "");
+  return cleaned ? `/${cleaned}/` : "/";
+}
+
+function normalizeSiteSettings(settings: SiteSettings): SiteSettings {
   return {
     ...settings,
+    enableChristmasEffect: settings.enableChristmasEffect ?? true,
     crawlers: {
       ...DEFAULT_CRAWLER_SETTINGS,
       ...(settings.crawlers || {}),
@@ -441,171 +528,409 @@ export function getCmsSiteSettings(): SiteSettings {
       ...DEFAULT_TURNSTILE_SETTINGS,
       ...(settings.turnstile || {}),
     },
+    tracking: {
+      ...DEFAULT_TRACKING_SETTINGS,
+      ...(settings.tracking || {}),
+    },
   };
 }
 
-export function saveCmsSiteSettings(data: SiteSettings): void {
-  writeCmsFile("site.json", data);
+// --- Site Settings ---
+export async function getCmsSiteSettings(): Promise<SiteSettings> {
+  const pool = await ensureMysqlPool();
+  if (pool) {
+    const [rows] = await pool.query<RowDataPacket[]>(
+      "SELECT data FROM cms_site_settings WHERE id = 'default' LIMIT 1"
+    );
+    if (rows.length > 0) {
+      return normalizeSiteSettings(JSON.parse(rows[0].data) as SiteSettings);
+    }
+    const seed = normalizeSiteSettings(readJsonFallback("site.json", seedSiteSettings));
+    await saveCmsSiteSettings(seed);
+    return seed;
+  }
+  return normalizeSiteSettings(readJsonFallback("site.json", seedSiteSettings));
 }
 
-export function getCmsMenu(): { categories: CmsMenuCategory[] } {
-  return readCmsFile("menu.json", seedMenu);
+export async function saveCmsSiteSettings(data: SiteSettings): Promise<void> {
+  const normalized = normalizeSiteSettings(data);
+  writeJsonFallback("site.json", normalized);
+  const pool = await ensureMysqlPool();
+  if (pool) {
+    await pool.query(
+      "INSERT INTO cms_site_settings (id, data) VALUES ('default', ?) ON DUPLICATE KEY UPDATE data = VALUES(data)",
+      [JSON.stringify(normalized)]
+    );
+  }
 }
 
-export function saveCmsMenu(data: { categories: CmsMenuCategory[] }): void {
-  writeCmsFile("menu.json", data);
+// --- Menu ---
+export async function getCmsMenu(): Promise<{ categories: CmsMenuCategory[] }> {
+  const pool = await ensureMysqlPool();
+  if (pool) {
+    const [rows] = await pool.query<RowDataPacket[]>(
+      "SELECT id, title, subtitle, items_json FROM cms_menu_categories ORDER BY sort_order ASC"
+    );
+    if (rows.length > 0) {
+      return {
+        categories: rows.map((r) => ({
+          id: r.id,
+          title: r.title,
+          subtitle: r.subtitle || undefined,
+          items: JSON.parse(r.items_json),
+        })),
+      };
+    }
+    const seed = readJsonFallback("menu.json", seedMenu);
+    await saveCmsMenu(seed);
+    return seed;
+  }
+  return readJsonFallback("menu.json", seedMenu);
 }
 
-export function getCmsPages(): Record<string, CmsPageContent> {
-  return readCmsFile("pages.json", seedPages);
+export async function saveCmsMenu(data: { categories: CmsMenuCategory[] }): Promise<void> {
+  writeJsonFallback("menu.json", data);
+  const pool = await ensureMysqlPool();
+  if (pool) {
+    const conn = await pool.getConnection();
+    try {
+      await conn.beginTransaction();
+      await conn.query("DELETE FROM cms_menu_categories");
+      for (let i = 0; i < data.categories.length; i++) {
+        const cat = data.categories[i];
+        await conn.query(
+          "INSERT INTO cms_menu_categories (id, title, subtitle, sort_order, items_json) VALUES (?, ?, ?, ?, ?)",
+          [cat.id, cat.title, cat.subtitle || null, i, JSON.stringify(cat.items || [])]
+        );
+      }
+      await conn.commit();
+    } catch (e) {
+      await conn.rollback();
+      throw e;
+    } finally {
+      conn.release();
+    }
+  }
 }
 
-export function findCmsPageBySlug(slug: string): CmsPageContent | null {
-  const pages = getCmsPages();
+// --- Pages ---
+export async function getCmsPages(): Promise<Record<string, CmsPageContent>> {
+  const pool = await ensureMysqlPool();
+  if (pool) {
+    const [rows] = await pool.query<RowDataPacket[]>(
+      "SELECT slug, data FROM cms_pages ORDER BY sort_order ASC"
+    );
+    if (rows.length > 0) {
+      const out: Record<string, CmsPageContent> = {};
+      for (const r of rows) {
+        out[r.slug] = JSON.parse(r.data) as CmsPageContent;
+      }
+      return out;
+    }
+    const seed = readJsonFallback("pages.json", seedPages);
+    await saveCmsPages(seed);
+    return seed;
+  }
+  return readJsonFallback("pages.json", seedPages);
+}
+
+export async function findCmsPageBySlug(slug: string): Promise<CmsPageContent | null> {
+  const pages = await getCmsPages();
   return pages[slug] || null;
 }
 
-export function getCmsPage(slug: string): CmsPageContent {
-  const pages = getCmsPages();
+export async function getCmsPage(slug: string): Promise<CmsPageContent> {
+  const pages = await getCmsPages();
   return pages[slug] || Object.values(pages)[0];
 }
 
-export function saveCmsPages(data: Record<string, CmsPageContent>): void {
-  writeCmsFile("pages.json", data);
+export async function saveCmsPages(data: Record<string, CmsPageContent>): Promise<void> {
+  writeJsonFallback("pages.json", data);
+  const pool = await ensureMysqlPool();
+  if (pool) {
+    const conn = await pool.getConnection();
+    try {
+      await conn.beginTransaction();
+      await conn.query("DELETE FROM cms_pages");
+      const entries = Object.entries(data);
+      for (let i = 0; i < entries.length; i++) {
+        const [slug, page] = entries[i];
+        await conn.query(
+          "INSERT INTO cms_pages (slug, route, heading, is_custom, sort_order, data) VALUES (?, ?, ?, ?, ?, ?)",
+          [
+            slug,
+            page.route || `/${slug}/`,
+            page.heading || slug,
+            page.isCustom ? 1 : 0,
+            i,
+            JSON.stringify(page),
+          ]
+        );
+      }
+      await conn.commit();
+    } catch (e) {
+      await conn.rollback();
+      throw e;
+    } finally {
+      conn.release();
+    }
+  }
 }
 
-export function getCmsMedia(): { offers: CmsMediaCard[]; gallery: CmsMediaCard[] } {
-  return readCmsFile("media.json", seedMedia);
+// --- Media (Offers & Gallery) ---
+export async function getCmsMedia(): Promise<{
+  offers: CmsMediaCard[];
+  gallery: CmsMediaCard[];
+}> {
+  const pool = await ensureMysqlPool();
+  if (pool) {
+    const [rows] = await pool.query<RowDataPacket[]>(
+      "SELECT id, kind, title, image, alt, caption, active FROM cms_media_items ORDER BY sort_order ASC"
+    );
+    if (rows.length > 0) {
+      const offers: CmsMediaCard[] = [];
+      const gallery: CmsMediaCard[] = [];
+      for (const r of rows) {
+        const item: CmsMediaCard = {
+          id: r.id,
+          title: r.title || "",
+          image: r.image,
+          alt: r.alt || "",
+          caption: r.caption || undefined,
+          active: r.active !== 0,
+        };
+        if (r.kind === "offer") offers.push(item);
+        else gallery.push(item);
+      }
+      return { offers, gallery };
+    }
+    const seed = readJsonFallback("media.json", seedMedia);
+    await saveCmsMedia(seed);
+    return seed;
+  }
+  return readJsonFallback("media.json", seedMedia);
 }
 
-export function saveCmsMedia(data: { offers: CmsMediaCard[]; gallery: CmsMediaCard[] }): void {
-  writeCmsFile("media.json", data);
+export async function saveCmsMedia(data: {
+  offers: CmsMediaCard[];
+  gallery: CmsMediaCard[];
+}): Promise<void> {
+  writeJsonFallback("media.json", data);
+  const pool = await ensureMysqlPool();
+  if (pool) {
+    const conn = await pool.getConnection();
+    try {
+      await conn.beginTransaction();
+      await conn.query("DELETE FROM cms_media_items");
+      for (let i = 0; i < data.offers.length; i++) {
+        const o = data.offers[i];
+        await conn.query(
+          "INSERT INTO cms_media_items (id, kind, title, image, alt, caption, active, sort_order) VALUES (?, 'offer', ?, ?, ?, ?, ?, ?)",
+          [o.id, o.title, o.image, o.alt, o.caption || null, o.active !== false ? 1 : 0, i]
+        );
+      }
+      for (let i = 0; i < data.gallery.length; i++) {
+        const g = data.gallery[i];
+        await conn.query(
+          "INSERT INTO cms_media_items (id, kind, title, image, alt, caption, active, sort_order) VALUES (?, 'gallery', ?, ?, ?, ?, ?, ?)",
+          [g.id, g.title, g.image, g.alt, g.caption || null, g.active !== false ? 1 : 0, i]
+        );
+      }
+      await conn.commit();
+    } catch (e) {
+      await conn.rollback();
+      throw e;
+    } finally {
+      conn.release();
+    }
+  }
 }
 
-export function getCmsPosts(includeDrafts = false): CmsPost[] {
-  const posts = readCmsFile("posts.json", seedPosts);
+// --- Posts ---
+function mapPostRow(r: RowDataPacket): CmsPost {
+  return {
+    id: Number(r.id),
+    slug: r.slug,
+    title: r.title,
+    seoTitle: r.seo_title || "",
+    description: r.description || "",
+    date: r.published_at || "",
+    modified: r.modified_at || "",
+    categories: JSON.parse(r.categories_json || "[]") as string[],
+    tags: JSON.parse(r.tags_json || "[]") as string[],
+    featuredImage: r.featured_image || "",
+    featuredImageAlt: r.featured_image_alt || "",
+    excerpt: r.excerpt || "",
+    contentHtml: r.content_html || "",
+    published: Boolean(r.published),
+  };
+}
+
+export async function getCmsPosts(includeDrafts = false): Promise<CmsPost[]> {
+  const pool = await ensureMysqlPool();
+  if (pool) {
+    const [countRows] = await pool.query<RowDataPacket[]>(
+      "SELECT COUNT(*) AS cnt FROM cms_posts"
+    );
+    if (Number(countRows[0]?.cnt || 0) === 0) {
+      const seed = readJsonFallback("posts.json", seedPosts);
+      if (seed.length > 0) await saveCmsPosts(seed);
+    }
+
+    const sql = includeDrafts
+      ? "SELECT * FROM cms_posts ORDER BY published_at DESC, id DESC"
+      : "SELECT * FROM cms_posts WHERE published = 1 ORDER BY published_at DESC, id DESC";
+    const [rows] = await pool.query<RowDataPacket[]>(sql);
+    return rows
+      .map(mapPostRow)
+      .sort((a, b) => new Date(b.date).getTime() - new Date(a.date).getTime());
+  }
+
+  const posts = readJsonFallback("posts.json", seedPosts);
   const filtered = includeDrafts ? posts : posts.filter((p) => p.published);
   return [...filtered].sort((a, b) => new Date(b.date).getTime() - new Date(a.date).getTime());
 }
 
-export function getCmsPostBySlug(slug: string, includeDrafts = false): CmsPost | null {
-  const posts = getCmsPosts(includeDrafts);
+export async function getCmsPostBySlug(
+  slug: string,
+  includeDrafts = false
+): Promise<CmsPost | null> {
+  const pool = await ensureMysqlPool();
+  if (pool) {
+    const [countRows] = await pool.query<RowDataPacket[]>(
+      "SELECT COUNT(*) AS cnt FROM cms_posts"
+    );
+    if (Number(countRows[0]?.cnt || 0) === 0) {
+      const seed = readJsonFallback("posts.json", seedPosts);
+      if (seed.length > 0) await saveCmsPosts(seed);
+    }
+    const sql = includeDrafts
+      ? "SELECT * FROM cms_posts WHERE slug = ? LIMIT 1"
+      : "SELECT * FROM cms_posts WHERE slug = ? AND published = 1 LIMIT 1";
+    const [rows] = await pool.query<RowDataPacket[]>(sql, [slug]);
+    return rows.length > 0 ? mapPostRow(rows[0]) : null;
+  }
+
+  const posts = await getCmsPosts(includeDrafts);
   return posts.find((p) => p.slug === slug) || null;
 }
 
-export function saveCmsPosts(posts: CmsPost[]): void {
-  writeCmsFile("posts.json", posts);
-}
-
-export function getCmsInquiries(): CmsInquiry[] {
-  return readCmsFile("inquiries.json", () => []);
-}
-
-export function addCmsInquiry(
-  payload: Omit<CmsInquiry, "id" | "status" | "createdAt">
-): CmsInquiry {
-  const list = getCmsInquiries();
-  const entry: CmsInquiry = {
-    ...payload,
-    id: `inq-${Date.now()}-${Math.random().toString(36).slice(2, 7)}`,
-    status: "new",
-    createdAt: new Date().toISOString(),
-  };
-  list.unshift(entry);
-  writeCmsFile("inquiries.json", list);
-  return entry;
-}
-
-export function saveCmsInquiries(list: CmsInquiry[]): void {
-  writeCmsFile("inquiries.json", list);
-}
-
-export function normalizeCmsRoute(route: string): string {
-  const trimmed = route.trim();
-  if (!trimmed || trimmed === "/") return "/";
-  const cleaned = trimmed.replace(/^\/+|\/+$/g, "");
-  return cleaned ? `/${cleaned}/` : "/";
-}
-
-function seedSeoMap(): Record<string, CmsSeoRecord> {
-  const manifest = getSeoManifest();
-  const map: Record<string, CmsSeoRecord> = {};
-
-  for (const entry of manifest) {
-    const r = normalizeCmsRoute(entry.route);
-    const type: CmsSeoRecord["type"] =
-      entry.type === "archive" ? "custom" : entry.type;
-    map[r] = {
-      route: r,
-      type,
-      title: entry.title || "Crown Indian Cuisine Windang",
-      description: entry.description || "",
-      canonical: entry.canonical || `${SITE_URL}${r}`,
-      robots:
-        entry.robots ||
-        "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
-      ogTitle: entry.openGraph?.["og:title"] || entry.title || "",
-      ogDescription: entry.openGraph?.["og:description"] || entry.description || "",
-      ogImage: toLocalAsset(entry.openGraph?.["og:image"]) || "",
-      ogType: entry.openGraph?.["og:type"] === "article" ? "article" : "website",
-      schemaJsonLd: entry.jsonLd?.length ? JSON.stringify(entry.jsonLd, null, 2) : "",
-    };
-  }
-
-  // Ensure any CMS pages & posts are represented even if not in initial static manifest
-  for (const page of Object.values(getCmsPages())) {
-    const r = normalizeCmsRoute(page.route);
-    if (!map[r]) {
-      map[r] = {
-        route: r,
-        type: "page",
-        title: page.seoTitle || page.heading,
-        description: page.seoDescription || page.subheading || "",
-        canonical: `${SITE_URL}${r}`,
-        robots: "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
-        ogTitle: page.seoTitle || page.heading,
-        ogDescription: page.seoDescription || page.subheading || "",
-        ogImage: page.heroImage || "",
-        ogType: "website",
-        schemaJsonLd: "",
-      };
+export async function saveCmsPosts(posts: CmsPost[]): Promise<void> {
+  writeJsonFallback("posts.json", posts);
+  const pool = await ensureMysqlPool();
+  if (pool) {
+    const conn = await pool.getConnection();
+    try {
+      await conn.beginTransaction();
+      await conn.query("DELETE FROM cms_posts");
+      for (const p of posts) {
+        await conn.query(
+          `INSERT INTO cms_posts
+            (id, slug, title, seo_title, description, published_at, modified_at, categories_json, tags_json, featured_image, featured_image_alt, excerpt, content_html, published)
+           VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)`,
+          [
+            p.id,
+            p.slug,
+            p.title,
+            p.seoTitle || "",
+            p.description || "",
+            p.date || "",
+            p.modified || "",
+            JSON.stringify(p.categories || []),
+            JSON.stringify(p.tags || []),
+            p.featuredImage || "",
+            p.featuredImageAlt || "",
+            p.excerpt || "",
+            p.contentHtml || "",
+            p.published ? 1 : 0,
+          ]
+        );
+      }
+      await conn.commit();
+    } catch (e) {
+      await conn.rollback();
+      throw e;
+    } finally {
+      conn.release();
     }
   }
+}
 
-  for (const post of getCmsPosts(true)) {
-    const r = normalizeCmsRoute(`/${post.slug}/`);
-    if (!map[r]) {
-      map[r] = {
-        route: r,
-        type: "post",
-        title: post.seoTitle || post.title,
-        description: post.description || post.excerpt || "",
-        canonical: `${SITE_URL}${r}`,
-        robots: "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
-        ogTitle: post.seoTitle || post.title,
-        ogDescription: post.description || post.excerpt || "",
-        ogImage: post.featuredImage || "",
-        ogType: "article",
-        schemaJsonLd: "",
-      };
+// --- SEO Manager ---
+export async function getCmsSeoMap(): Promise<Record<string, CmsSeoRecord>> {
+  const pool = await ensureMysqlPool();
+  if (pool) {
+    const [rows] = await pool.query<RowDataPacket[]>("SELECT * FROM cms_seo_records");
+    if (rows.length > 0) {
+      const out: Record<string, CmsSeoRecord> = {};
+      for (const r of rows) {
+        out[r.route] = {
+          route: r.route,
+          type: r.type as CmsSeoRecord["type"],
+          title: r.title,
+          description: r.description || "",
+          canonical: r.canonical || `${SITE_URL}${r.route}`,
+          robots: r.robots || "",
+          ogTitle: r.og_title || "",
+          ogDescription: r.og_description || "",
+          ogImage: r.og_image || "",
+          ogType: r.og_type === "article" ? "article" : "website",
+          schemaJsonLd: r.schema_json_ld || "",
+          updatedAt: r.updated_at || undefined,
+        };
+      }
+      return out;
+    }
+    const seed = readJsonFallback("seo.json", seedSeoMap);
+    await saveCmsSeoMap(seed);
+    return seed;
+  }
+  return readJsonFallback("seo.json", seedSeoMap);
+}
+
+export async function saveCmsSeoMap(data: Record<string, CmsSeoRecord>): Promise<void> {
+  writeJsonFallback("seo.json", data);
+  const pool = await ensureMysqlPool();
+  if (pool) {
+    const conn = await pool.getConnection();
+    try {
+      await conn.beginTransaction();
+      await conn.query("DELETE FROM cms_seo_records");
+      for (const rec of Object.values(data)) {
+        await conn.query(
+          `INSERT INTO cms_seo_records
+            (route, type, title, description, canonical, robots, og_title, og_description, og_image, og_type, schema_json_ld, updated_at)
+           VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)`,
+          [
+            rec.route,
+            rec.type,
+            rec.title,
+            rec.description || "",
+            rec.canonical || "",
+            rec.robots || "",
+            rec.ogTitle || "",
+            rec.ogDescription || "",
+            rec.ogImage || "",
+            rec.ogType || "website",
+            rec.schemaJsonLd || "",
+            rec.updatedAt || null,
+          ]
+        );
+      }
+      await conn.commit();
+    } catch (e) {
+      await conn.rollback();
+      throw e;
+    } finally {
+      conn.release();
     }
   }
-
-  return map;
 }
 
-export function getCmsSeoMap(): Record<string, CmsSeoRecord> {
-  return readCmsFile("seo.json", seedSeoMap);
-}
-
-export function saveCmsSeoMap(data: Record<string, CmsSeoRecord>): void {
-  writeCmsFile("seo.json", data);
-}
-
-export function upsertCmsSeoRecord(
+export async function upsertCmsSeoRecord(
   record: Partial<CmsSeoRecord> & { route: string }
-): CmsSeoRecord {
-  const map = getCmsSeoMap();
+): Promise<CmsSeoRecord> {
+  const map = await getCmsSeoMap();
   const route = normalizeCmsRoute(record.route);
   const existing = map[route];
   const next: CmsSeoRecord = {
@@ -631,15 +956,172 @@ export function upsertCmsSeoRecord(
     updatedAt: new Date().toISOString(),
   };
   map[route] = next;
-  saveCmsSeoMap(map);
+  writeJsonFallback("seo.json", map);
+
+  const pool = await ensureMysqlPool();
+  if (pool) {
+    await pool.query(
+      `INSERT INTO cms_seo_records
+        (route, type, title, description, canonical, robots, og_title, og_description, og_image, og_type, schema_json_ld, updated_at)
+       VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+       ON DUPLICATE KEY UPDATE
+        type=VALUES(type), title=VALUES(title), description=VALUES(description),
+        canonical=VALUES(canonical), robots=VALUES(robots), og_title=VALUES(og_title),
+        og_description=VALUES(og_description), og_image=VALUES(og_image),
+        og_type=VALUES(og_type), schema_json_ld=VALUES(schema_json_ld), updated_at=VALUES(updated_at)`,
+      [
+        next.route,
+        next.type,
+        next.title,
+        next.description,
+        next.canonical,
+        next.robots,
+        next.ogTitle || "",
+        next.ogDescription || "",
+        next.ogImage || "",
+        next.ogType || "website",
+        next.schemaJsonLd || "",
+        next.updatedAt || null,
+      ]
+    );
+  }
   return next;
 }
 
-export function deleteCmsSeoRecord(route: string): void {
-  const map = getCmsSeoMap();
+export async function deleteCmsSeoRecord(route: string): Promise<void> {
+  const map = await getCmsSeoMap();
   const normalized = normalizeCmsRoute(route);
   if (map[normalized]) {
     delete map[normalized];
-    saveCmsSeoMap(map);
+    writeJsonFallback("seo.json", map);
   }
+  const pool = await ensureMysqlPool();
+  if (pool) {
+    await pool.query("DELETE FROM cms_seo_records WHERE route = ?", [normalized]);
+  }
+}
+
+// --- Inquiries ---
+export async function getCmsInquiries(): Promise<CmsInquiry[]> {
+  const pool = await ensureMysqlPool();
+  if (pool) {
+    const [rows] = await pool.query<RowDataPacket[]>(
+      "SELECT * FROM cms_inquiries ORDER BY created_at DESC"
+    );
+    if (rows.length > 0) {
+      return rows.map((r) => ({
+        id: r.id,
+        formType: r.form_type as CmsInquiry["formType"],
+        name: r.name,
+        email: r.email,
+        phone: r.phone,
+        date: r.preferred_date || "",
+        message: r.message || "",
+        status: r.status as CmsInquiry["status"],
+        createdAt: r.created_at,
+      }));
+    }
+    const existing = readJsonFallback<CmsInquiry[]>("inquiries.json", () => []);
+    if (existing.length > 0) {
+      await saveCmsInquiries(existing);
+    }
+    return existing;
+  }
+  return readJsonFallback<CmsInquiry[]>("inquiries.json", () => []);
+}
+
+export async function addCmsInquiry(
+  payload: Omit<CmsInquiry, "id" | "status" | "createdAt">
+): Promise<CmsInquiry> {
+  const entry: CmsInquiry = {
+    ...payload,
+    id: `inq-${Date.now()}-${Math.random().toString(36).slice(2, 7)}`,
+    status: "new",
+    createdAt: new Date().toISOString(),
+  };
+
+  const list = readJsonFallback<CmsInquiry[]>("inquiries.json", () => []);
+  list.unshift(entry);
+  writeJsonFallback("inquiries.json", list);
+
+  const pool = await ensureMysqlPool();
+  if (pool) {
+    await pool.query(
+      "INSERT INTO cms_inquiries (id, form_type, name, email, phone, preferred_date, message, status, created_at) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)",
+      [
+        entry.id,
+        entry.formType,
+        entry.name,
+        entry.email,
+        entry.phone,
+        entry.date || "",
+        entry.message || "",
+        entry.status,
+        entry.createdAt,
+      ]
+    );
+  }
+  return entry;
+}
+
+export async function saveCmsInquiries(list: CmsInquiry[]): Promise<void> {
+  writeJsonFallback("inquiries.json", list);
+  const pool = await ensureMysqlPool();
+  if (pool) {
+    const conn = await pool.getConnection();
+    try {
+      await conn.beginTransaction();
+      await conn.query("DELETE FROM cms_inquiries");
+      for (const i of list) {
+        await conn.query(
+          "INSERT INTO cms_inquiries (id, form_type, name, email, phone, preferred_date, message, status, created_at) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)",
+          [
+            i.id,
+            i.formType,
+            i.name,
+            i.email,
+            i.phone,
+            i.date || "",
+            i.message || "",
+            i.status,
+            i.createdAt,
+          ]
+        );
+      }
+      await conn.commit();
+    } catch (e) {
+      await conn.rollback();
+      throw e;
+    } finally {
+      conn.release();
+    }
+  }
+}
+
+// --- Dynamic FAQ Schema ---
+export async function getDynamicFaqJsonLdForRoute(
+  route: string
+): Promise<Record<string, unknown> | null> {
+  const normalized = normalizeCmsRoute(route);
+  const pages = Object.values(await getCmsPages());
+  const page = pages.find((p) => normalizeCmsRoute(p.route) === normalized);
+  if (!page || page.showFaqs === false || !page.faqs?.length) return null;
+
+  const activeFaqs = page.faqs.filter(
+    (f) => f.active !== false && f.question?.trim() && f.answer?.trim()
+  );
+  if (activeFaqs.length === 0) return null;
+
+  return {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: activeFaqs.map((f) => ({
+      "@type": "Question",
+      name: f.question.trim(),
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: f.answer.trim(),
+      },
+    })),
+  };
 }

@@ -18,6 +18,17 @@ export interface CrawlerSettings {
   llmsExtraNotes: string;
 }
 
+export interface GlobalTrackingSettings {
+  gtmId: string;
+  gaMeasurementId: string;
+  metaPixelId: string;
+  googleSiteVerification: string;
+  bingSiteVerification: string;
+  customHeadHtml: string;
+  customBodyStartHtml: string;
+  customFooterHtml: string;
+}
+
 export interface TurnstileSettings {
   enabled: boolean;
   siteKey: string;
@@ -65,6 +76,8 @@ export interface SiteSettings {
   };
   crawlers?: CrawlerSettings;
   turnstile?: TurnstileSettings;
+  tracking?: GlobalTrackingSettings;
+  enableChristmasEffect?: boolean;
 }
 
 export interface CmsDishItem {

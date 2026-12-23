@@ -23,7 +23,7 @@ export async function GET() {
   if (!(await isAdminAuthenticated())) {
     return NextResponse.json({ error: "Unauthorized" }, { status: 401 });
   }
-  const media = getCmsMedia();
+  const media = await getCmsMedia();
   const publicDir = path.join(process.cwd(), "public");
   const library = walkMediaFiles(path.join(publicDir, "wp-content", "uploads"), publicDir);
   return NextResponse.json({ ...media, library });
@@ -34,7 +34,7 @@ export async function PUT(req: Request) {
     return NextResponse.json({ error: "Unauthorized" }, { status: 401 });
   }
   const body = (await req.json()) as { offers: CmsMediaCard[]; gallery: CmsMediaCard[] };
-  saveCmsMedia(body);
+  await saveCmsMedia(body);
   revalidatePath("/offer/");
   revalidatePath("/gallery/");
   return NextResponse.json({ ok: true, data: body });

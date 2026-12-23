@@ -1,16 +1,15 @@
 import Link from "next/link";
 import type { Metadata } from "next";
 import { getCmsMenu, getCmsPage, getCmsSiteSettings } from "@/lib/cms-store";
-import { buildNextMetadata, getJsonLdForRoute } from "@/lib/site-data";
-import { FEATURED_TRADITIONAL_DISHES } from "@/lib/home-data";
-import { JsonLd } from "@/components/JsonLd";
+import { buildNextMetadata } from "@/lib/site-data";
+import { FEATURED_TRADITIONAL_DISHES, OCCASION_MENU_TABS } from "@/lib/home-data";
 import { DynamicPageFaqSection } from "@/components/DynamicPageFaqSection";
-import { OccasionMenuTabs } from "@/components/HomeShowcase";
+import { OccasionMenuTabs, TestimonialsCarousel } from "@/components/HomeShowcase";
 
 export const dynamic = "force-dynamic";
 
 export async function generateMetadata(): Promise<Metadata> {
-  const page = getCmsPage("home");
+  const page = await getCmsPage("home");
   return buildNextMetadata("/", {
     title: page.seoTitle,
     description: page.seoDescription,
@@ -18,18 +17,31 @@ export async function generateMetadata(): Promise<Metadata> {
   });
 }
 
-export default function HomePage() {
-  const page = getCmsPage("home");
-  const settings = getCmsSiteSettings();
-  const menu = getCmsMenu();
-  const jsonLd = getJsonLdForRoute("/");
+export default async function HomePage() {
+  const [page, settings, menu] = await Promise.all([
+    getCmsPage("home"),
+    getCmsSiteSettings(),
+    getCmsMenu(),
+  ]);
 
-  const occasionCategories = menu.categories.filter((c) =>
-    ["appetizers-vegetarian", "appetizers-non-vegetarian", "non-veg-mains", "veg-mains"].includes(
-      c.id
-    )
-  );
-  const tabCats = occasionCategories.length > 0 ? occasionCategories : menu.categories.slice(0, 4);
+  // Match exact live homepage showcase items while pulling live CMS price/description overrides
+  const allCmsItems = menu.categories.flatMap((c) => c.items);
+  const occasionTabs = OCCASION_MENU_TABS.map((tab) => ({
+    id: tab.id,
+    label: tab.label,
+    items: tab.items.map((item) => {
+      const normalized = item.name.toLowerCase().replace(/\([^)]*\)/g, "").trim();
+      const matched = allCmsItems.find(
+        (m) => m.name.toLowerCase().replace(/\([^)]*\)/g, "").trim() === normalized
+      );
+      return matched
+        ? {
+            ...item,
+            description: matched.description || item.description,
+          }
+        : item;
+    }),
+  }));
 
   const banners = page.heroBanners || [];
   const desktopHero = banners[0]?.src || "/wp-content/uploads/2026/07/20-web.jpg-1.jpeg";
@@ -47,8 +59,6 @@ export default function HomePage() {
 
   return (
     <>
-      <JsonLd items={jsonLd} />
-
       {/* Section 1: Centered Hero Flyer on White Background (matching live screenshot) */}
       <section className="bg-white pt-4 pb-6">
         <div className="mx-auto max-w-[1140px] px-4">
@@ -170,7 +180,7 @@ export default function HomePage() {
 
       {/* Section 3: Dark Emerald #1A2D1F + Smoke Texture (EXPERIENCE REFINED INDIAN DINING) */}
       <section
-        className="relative overflow-hidden bg-[#1A2D1F] py-16 text-white"
+        className="relative overflow-hidden bg-[#15261B] py-16 text-white"
         style={{
           backgroundImage:
             "url(/wp-content/uploads/2025/09/png-transparent-black-background-and-smoke-smoke-effect-smoke-wisp-of-smoke-thumbnail.png)",
@@ -178,7 +188,7 @@ export default function HomePage() {
           backgroundPosition: "center",
         }}
       >
-        <div className="absolute inset-0 bg-[#1A2D1F]/88" />
+        <div className="absolute inset-0 bg-[#15261B]/82" />
 
         <div className="relative mx-auto max-w-[1140px] space-y-14 px-4">
           <div className="mx-auto max-w-3xl text-center">
@@ -205,14 +215,14 @@ export default function HomePage() {
               <div className="mt-6">
                 <Link
                   href="/about-us/"
-                  className="inline-flex rounded-full border border-[#FF9C00] px-7 py-2 text-xs text-white transition hover:bg-[#FF9C00] hover:text-[#1A2D1F] sm:text-sm"
+                  className="inline-flex rounded-full border border-[#FF9C00]/80 px-6 py-1.5 text-xs text-white transition hover:bg-[#FF9C00] hover:text-[#1A2D1F]"
                 >
                   About Us
                 </Link>
               </div>
             </div>
 
-            <div className="overflow-hidden border border-[#FF9C00]/60 shadow-xl">
+            <div className="overflow-hidden shadow-xl">
               <img
                 src="/wp-content/uploads/2025/10/s3.jpg"
                 alt="Traditional Indian culinary heritage at Crown Indian Cuisine Windang"
@@ -223,7 +233,7 @@ export default function HomePage() {
 
           {/* Row 2: Cooking Video (left) + INDIAN CUISINE MADE PERFECT IN WOLLONGONG! (right) */}
           <div className="grid items-center gap-10 lg:grid-cols-2">
-            <div className="overflow-hidden border border-[#FF9C00] shadow-xl">
+            <div className="overflow-hidden shadow-xl">
               <video
                 src="/wp-content/uploads/2025/09/6786779_Highdef_Digital_Animation_1280x720-1.mp4"
                 autoPlay
@@ -247,7 +257,7 @@ export default function HomePage() {
               <div className="mt-6">
                 <Link
                   href="/contact-us/"
-                  className="inline-flex rounded-full border border-[#FF9C00] px-7 py-2 text-xs text-white transition hover:bg-[#FF9C00] hover:text-[#1A2D1F] sm:text-sm"
+                  className="inline-flex rounded-full border border-[#FF9C00]/80 px-6 py-1.5 text-xs text-white transition hover:bg-[#FF9C00] hover:text-[#1A2D1F]"
                 >
                   Contact Us
                 </Link>
@@ -259,7 +269,7 @@ export default function HomePage() {
 
       {/* Section 4: Textured Background fg.png - IDEAL CHOICE FOR ALL OCCASIONS! */}
       <section
-        className="bg-[#FFFAF3] bg-cover bg-center py-14 sm:py-16"
+        className="bg-white bg-cover bg-center py-14 sm:py-16"
         style={{ backgroundImage: "url(/wp-content/uploads/2025/09/fg.png)" }}
       >
         <div className="mx-auto max-w-[1140px] px-4">
@@ -275,14 +285,14 @@ export default function HomePage() {
           </div>
 
           <div className="mt-8">
-            <OccasionMenuTabs categories={tabCats} orderOnlineUrl={settings.orderOnlineUrl} />
+            <OccasionMenuTabs tabs={occasionTabs} />
           </div>
         </div>
       </section>
 
-      {/* Section 5: Dark Emerald #1A2D1F - DINE-IN OR TAKEAWAY / REFINED DINING OR COMFORT OF HOME */}
+      {/* Section 5: Dark Emerald #15261B - DINE-IN OR TAKEAWAY / REFINED DINING OR COMFORT OF HOME */}
       <section
-        className="relative bg-[#1A2D1F] py-16 text-white"
+        className="relative bg-[#15261B] py-16 text-white"
         style={{
           backgroundImage:
             "url(/wp-content/uploads/2025/09/png-transparent-black-background-and-smoke-smoke-effect-smoke-wisp-of-smoke-thumbnail.png)",
@@ -290,7 +300,7 @@ export default function HomePage() {
           backgroundPosition: "center",
         }}
       >
-        <div className="absolute inset-0 bg-[#1A2D1F]/90" />
+        <div className="absolute inset-0 bg-[#15261B]/82" />
         <div className="relative mx-auto max-w-[1140px] space-y-12 px-4">
           <div className="mx-auto max-w-3xl text-center">
             <p className="font-display text-sm tracking-widest text-[#FF9C00] uppercase">
@@ -322,14 +332,14 @@ export default function HomePage() {
               <div className="mt-6">
                 <Link
                   href="/about-us/"
-                  className="inline-flex rounded-full border border-[#FF9C00] px-7 py-2 text-xs text-white transition hover:bg-[#FF9C00] hover:text-[#1A2D1F] sm:text-sm"
+                  className="inline-flex rounded-full border border-[#FF9C00]/80 px-6 py-1.5 text-xs text-white transition hover:bg-[#FF9C00] hover:text-[#1A2D1F]"
                 >
                   About Us
                 </Link>
               </div>
             </div>
 
-            <div className="overflow-hidden border border-[#FF9C00] shadow-xl">
+            <div className="overflow-hidden shadow-xl">
               <img
                 src="/wp-content/uploads/2025/10/WhatsApp-Image-2025-10-27-at-9.44.11-AM.jpeg"
                 alt="Crown Indian Cuisine Windang dining space"
@@ -342,31 +352,31 @@ export default function HomePage() {
 
       {/* Section 6: Parallax Photo Banner - RESERVE A TABLE / OPEN HOURS */}
       <section
-        className="relative bg-cover bg-center py-20 text-white"
+        className="relative bg-cover bg-center bg-no-repeat px-5 py-[100px] text-white md:bg-fixed"
         style={{
           backgroundImage:
             "url(/wp-content/uploads/2025/10/WhatsApp-Image-2025-10-27-at-9.44.12-AM.jpeg)",
         }}
       >
-        <div className="absolute inset-0 bg-black/60" />
-        <div className="relative mx-auto max-w-4xl px-4 text-center">
-          <p className="font-display text-sm tracking-widest text-[#FF9C00] uppercase">
-            RESERVE A TABLE
-          </p>
-          <h2 className="font-display mt-2 text-3xl text-white uppercase sm:text-4xl">
-            OPEN HOURS
+        <div className="absolute inset-0 bg-black/[0.54]" />
+        <div className="relative mx-auto max-w-[1400px] text-center">
+          <h2 className="font-display -mb-2 text-[20px] leading-[30px] font-semibold text-[#FF9C00]">
+            Reserve a Table
           </h2>
-          <ul className="mt-4 space-y-1 text-sm text-white/95 sm:text-base">
+          <h2 className="font-display text-[34px] leading-[44px] font-normal text-white lg:text-[52px] lg:leading-[62px]">
+            Open Hours
+          </h2>
+          <ul className="mt-4 space-y-[7px] text-[18px] leading-[28px] font-normal text-white">
             <li>Monday to Sunday</li>
             <li>Lunch 11:30 AM - 3:00 PM</li>
             <li>Dinner 4:30 PM - 9:30 PM</li>
           </ul>
-          <div className="mt-7 flex flex-wrap justify-center gap-3">
+          <div className="mt-[18px] flex justify-center">
             <a
               href={settings.orderOnlineUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="rounded-full bg-[#FF9C00] px-8 py-2.5 font-nav text-base text-white transition hover:bg-[#293A2D]"
+              className="font-nav inline-block rounded-[24px] border border-[#FF9C00] bg-[#FF9C00] px-[30px] py-[10px] text-[20px] leading-[24px] font-normal text-white transition hover:border-[#293A2D] hover:bg-[#293A2D]"
             >
               Order Online
             </a>
@@ -394,23 +404,7 @@ export default function HomePage() {
               </p>
             </div>
 
-            <div className="mt-10 grid gap-8 md:grid-cols-3">
-              {page.testimonials.map((t) => (
-                <blockquote key={t.author} className="bg-white/80 p-4">
-                  <div className="flex items-center justify-between border-b border-gray-200 pb-2">
-                    <span className="font-display text-sm font-semibold tracking-wider text-[#1A2D1F] uppercase">
-                      {t.author}
-                    </span>
-                    <span className="text-sm font-bold text-[#4285F4]" aria-hidden="true">
-                      G
-                    </span>
-                  </div>
-                  <p className="mt-3 text-xs leading-relaxed text-[#333] sm:text-sm">
-                    {t.quote}
-                  </p>
-                </blockquote>
-              ))}
-            </div>
+            <TestimonialsCarousel testimonials={page.testimonials} />
           </div>
         </section>
       )}

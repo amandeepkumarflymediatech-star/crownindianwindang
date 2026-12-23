@@ -8,7 +8,7 @@ export async function GET() {
   if (!(await isAdminAuthenticated())) {
     return NextResponse.json({ error: "Unauthorized" }, { status: 401 });
   }
-  return NextResponse.json(getCmsMenu());
+  return NextResponse.json(await getCmsMenu());
 }
 
 export async function PUT(req: Request) {
@@ -16,7 +16,7 @@ export async function PUT(req: Request) {
     return NextResponse.json({ error: "Unauthorized" }, { status: 401 });
   }
   const body = (await req.json()) as { categories: CmsMenuCategory[] };
-  saveCmsMenu(body);
+  await saveCmsMenu(body);
   revalidatePath("/");
   revalidatePath("/our-menu/");
   return NextResponse.json({ ok: true, data: body });

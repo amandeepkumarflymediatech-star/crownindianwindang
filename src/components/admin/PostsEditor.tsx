@@ -2,9 +2,10 @@
 
 import dynamic from "next/dynamic";
 import { useState } from "react";
-import { Edit3, ExternalLink, Plus, Save, Search, Trash2, Upload, X } from "lucide-react";
+import { Edit3, ExternalLink, Plus, Save, Search, Trash2, X } from "lucide-react";
 import type { CmsPost } from "@/lib/cms-types";
 import { AdminPagination } from "./AdminPagination";
+import { SeoOgImageField } from "./SeoOgImageField";
 
 const BlogRichEditor = dynamic(
   () => import("./BlogRichEditor").then((m) => m.BlogRichEditor),
@@ -19,6 +20,12 @@ const BlogRichEditor = dynamic(
 );
 
 const POSTS_PER_PAGE = 6;
+const KNOWN_CATEGORIES = [
+  { slug: "indian-food", label: "Indian Food" },
+  { slug: "indian-restaurant", label: "Indian Restaurant" },
+  { slug: "catering", label: "Catering" },
+  { slug: "uncategorized", label: "Uncategorized" },
+];
 
 export function PostsEditor({
   posts,
@@ -35,7 +42,6 @@ export function PostsEditor({
   const [editing, setEditing] = useState<(Partial<CmsPost> & { originalSlug?: string }) | null>(
     null
   );
-  const [editTab, setEditTab] = useState<"content" | "seo">("content");
   const [saving, setSaving] = useState(false);
 
   const filtered = posts.filter((p) => {
@@ -57,13 +63,13 @@ export function PostsEditor({
   const visible = filtered.slice((safePage - 1) * POSTS_PER_PAGE, safePage * POSTS_PER_PAGE);
 
   function startNew() {
-    setEditTab("content");
     setEditing({
       title: "",
       slug: "",
       seoTitle: "",
       description: "",
       excerpt: "",
+      date: new Date().toISOString(),
       categories: ["indian-food"],
       tags: [],
       featuredImage: "",
@@ -71,6 +77,14 @@ export function PostsEditor({
       contentHtml: "<p>Write your article here...</p>",
       published: true,
     });
+  }
+
+  function toggleCategory(slug: string) {
+    if (!editing) return;
+    const current = editing.categories || [];
+    const exists = current.includes(slug);
+    const next = exists ? current.filter((c) => c !== slug) : [...current, slug];
+    setEditing({ ...editing, categories: next });
   }
 
   async function handleSave() {
@@ -122,42 +136,73 @@ export function PostsEditor({
     }
   }
 
-  async function uploadImage(file: File) {
-    const fd = new FormData();
-    fd.append("file", file);
-    const res = await fetch("/api/admin/upload/", { method: "POST", body: fd });
-    const data = (await res.json()) as { url?: string };
-    if (data.url && editing) {
-      setEditing({ ...editing, featuredImage: data.url });
-      onNotify("Featured image uploaded.");
-    }
-  }
-
   if (editing) {
     const isNew = !editing.originalSlug;
+    const dateInputValue = editing.date
+      ? new Date(editing.date).toISOString().slice(0, 10)
+      : new Date().toISOString().slice(0, 10);
+
     return (
-      <div className="space-y-3 rounded-2xl border border-[#ff9c00]/40 bg-white p-4 shadow-sm">
-        <div className="flex items-center justify-between">
+      <div className="space-y-4 rounded-2xl border border-[#ff9c00]/40 bg-white p-4 shadow-sm sm:p-5">
+        {/* Header Bar */}
+        <div className="flex flex-wrap items-center justify-between gap-2 border-b border-[#1a2d1f]/10 pb-3">
           <div>
-            <h2 className="font-serif-heading text-lg text-[#0f1f14] sm:text-xl">
-              {isNew ? "Create New Blog Post" : "Edit Blog Post"}
-            </h2>
+            <div className="flex flex-wrap items-center gap-2">
+              <h2 className="font-serif-heading text-lg text-[#0f1f14] sm:text-xl">
+                {isNew ? "Create New Blog Post" : "Edit Blog Post"}
+              </h2>
+              {!isNew && editing.id && (
+                <span className="rounded-full bg-[#faf7f0] px-2.5 py-0.5 text-[10px] font-semibold text-[#b86e00]">
+                  ID #{editing.id}
+                </span>
+              )}
+              <span
+                className={`rounded-full px-2.5 py-0.5 text-[10px] font-semibold ${
+                  editing.published
+                    ? "bg-emerald-100 text-emerald-800"
+                    : "bg-gray-100 text-gray-600"
+                }`}
+              >
+                {editing.published ? "Published" : "Draft"}
+              </span>
+            </div>
             {!isNew && (
-              <p className="text-[11px] text-[#525c55]">Route: /{editing.slug}/</p>
+              <p className="mt-0.5 text-[11px] text-[#525c55]">
+                Route: <span className="font-medium">/{editing.slug}/</span>
+                {editing.modified &&
+                  ` • Updated: ${new Date(editing.modified).toLocaleDateString("en-AU")}`}
+              </p>
             )}
           </div>
-          <div className="flex items-center gap-2">
+
+          <div className="flex flex-wrap items-center gap-2">
             {!isNew && editing.published && (
               <a
                 href={`/${editing.slug}/`}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-1 rounded-full border border-[#1a2d1f]/20 px-3 py-1 text-xs font-semibold text-[#0f1f14] hover:border-[#ff9c00]"
+                className="inline-flex items-center gap-1 rounded-full border border-[#1a2d1f]/20 px-3 py-1.5 text-xs font-semibold text-[#0f1f14] hover:border-[#ff9c00]"
               >
-                Live
+                View Live
                 <ExternalLink className="h-3 w-3 text-[#ff9c00]" />
               </a>
             )}
+            <button
+              type="button"
+              onClick={() => setEditing(null)}
+              className="rounded-full border border-[#1a2d1f]/20 px-3.5 py-1.5 text-xs font-semibold text-[#0f1f14]"
+            >
+              Back
+            </button>
+            <button
+              type="button"
+              disabled={saving}
+              onClick={handleSave}
+              className="inline-flex items-center gap-1.5 rounded-full bg-[#ff9c00] px-4 py-1.5 text-xs font-semibold text-[#0f1f14] hover:bg-[#e08900] disabled:opacity-60"
+            >
+              <Save className="h-3.5 w-3.5" />
+              {saving ? "Saving..." : isNew ? "Publish Post" : "Save Changes"}
+            </button>
             <button
               type="button"
               onClick={() => setEditing(null)}
@@ -169,95 +214,101 @@ export function PostsEditor({
           </div>
         </div>
 
-        {/* Sub-tabs so form never overflows vertically */}
-        <div className="flex flex-wrap gap-2 border-b border-[#1a2d1f]/10 pb-2">
-          <button
-            type="button"
-            onClick={() => setEditTab("content")}
-            className={`rounded-full px-3.5 py-1 text-xs font-semibold ${
-              editTab === "content" ? "bg-[#ff9c00] text-[#0f1f14]" : "bg-[#faf7f0] text-[#0f1f14]"
-            }`}
-          >
-            Article Content
-          </button>
-          <button
-            type="button"
-            onClick={() => setEditTab("seo")}
-            className={`rounded-full px-3.5 py-1 text-xs font-semibold ${
-              editTab === "seo" ? "bg-[#ff9c00] text-[#0f1f14]" : "bg-[#faf7f0] text-[#0f1f14]"
-            }`}
-          >
-            SEO &amp; Categories
-          </button>
+        {/* Core Article Fields (All Visible Together) */}
+        <div className="grid gap-3 sm:grid-cols-12">
+          <div className="sm:col-span-5">
+            <label className="text-xs font-semibold text-[#0f1f14]">Article Title *</label>
+            <input
+              type="text"
+              value={editing.title || ""}
+              onChange={(e) => setEditing({ ...editing, title: e.target.value })}
+              placeholder="Enter article title..."
+              className="mt-1 w-full rounded-xl border border-[#1a2d1f]/15 px-3 py-2 text-sm"
+            />
+          </div>
+          <div className="sm:col-span-4">
+            <label className="text-xs font-semibold text-[#0f1f14]">URL Slug</label>
+            <input
+              type="text"
+              value={editing.slug || ""}
+              onChange={(e) => setEditing({ ...editing, slug: e.target.value })}
+              placeholder="auto-generated-from-title"
+              className="mt-1 w-full rounded-xl border border-[#1a2d1f]/15 px-3 py-2 text-sm"
+            />
+          </div>
+          <div className="sm:col-span-3">
+            <label className="text-xs font-semibold text-[#0f1f14]">Publish Date</label>
+            <input
+              type="date"
+              value={dateInputValue}
+              onChange={(e) => {
+                if (e.target.value) {
+                  setEditing({
+                    ...editing,
+                    date: new Date(`${e.target.value}T09:00:00Z`).toISOString(),
+                  });
+                }
+              }}
+              className="mt-1 w-full rounded-xl border border-[#1a2d1f]/15 px-3 py-2 text-xs sm:text-sm"
+            />
+          </div>
         </div>
 
-        {editTab === "content" && (
-          <div className="space-y-2.5">
-            <div className="grid gap-2.5 sm:grid-cols-2">
-              <div>
-                <label className="text-xs font-semibold text-[#0f1f14]">Title *</label>
-                <input
-                  type="text"
-                  value={editing.title || ""}
-                  onChange={(e) => setEditing({ ...editing, title: e.target.value })}
-                  className="mt-1 w-full rounded-xl border border-[#1a2d1f]/15 px-3 py-1.5 text-sm"
-                />
-              </div>
-              <div>
-                <label className="text-xs font-semibold text-[#0f1f14]">URL Slug</label>
-                <input
-                  type="text"
-                  value={editing.slug || ""}
-                  onChange={(e) => setEditing({ ...editing, slug: e.target.value })}
-                  placeholder="auto-generated-from-title"
-                  className="mt-1 w-full rounded-xl border border-[#1a2d1f]/15 px-3 py-1.5 text-sm"
-                />
-              </div>
-            </div>
+        {/* Featured Image Local Upload Section + Alt + Excerpt */}
+        <div className="grid gap-3 rounded-xl border border-[#1a2d1f]/10 bg-[#faf7f0] p-3.5 lg:grid-cols-2">
+          <SeoOgImageField
+            value={editing.featuredImage || ""}
+            onChange={(url) => setEditing({ ...editing, featuredImage: url })}
+            onNotify={onNotify}
+            label="Featured / OG Image (Local Upload & Library)"
+            folder="admin"
+          />
 
+          <div className="space-y-2">
             <div>
-              <label className="text-xs font-semibold text-[#0f1f14]">Featured Image</label>
-              <div className="mt-1 flex gap-2">
-                <input
-                  type="text"
-                  value={editing.featuredImage || ""}
-                  onChange={(e) => setEditing({ ...editing, featuredImage: e.target.value })}
-                  placeholder="/wp-content/uploads/..."
-                  className="flex-1 rounded-xl border border-[#1a2d1f]/15 px-3 py-1.5 text-xs sm:text-sm"
-                />
-                <label className="inline-flex cursor-pointer items-center gap-1 rounded-xl border border-[#1a2d1f]/20 px-3 py-1.5 text-xs font-medium hover:border-[#ff9c00]">
-                  <Upload className="h-3.5 w-3.5 text-[#ff9c00]" />
-                  Upload
-                  <input
-                    type="file"
-                    accept="image/*"
-                    className="hidden"
-                    onChange={(e) => {
-                      const f = e.target.files?.[0];
-                      if (f) void uploadImage(f);
-                    }}
-                  />
-                </label>
-              </div>
+              <label className="text-xs font-semibold text-[#0f1f14]">Featured Image Alt Text</label>
+              <input
+                type="text"
+                value={editing.featuredImageAlt || ""}
+                onChange={(e) => setEditing({ ...editing, featuredImageAlt: e.target.value })}
+                placeholder="Describe featured image for accessibility & SEO..."
+                className="mt-1 w-full rounded-xl border border-[#1a2d1f]/15 bg-white px-3 py-1.5 text-xs"
+              />
             </div>
-
             <div>
-              <label className="mb-1 block text-xs font-semibold text-[#0f1f14]">
-                Article Content (CKEditor / HTML Source)
-              </label>
-              <BlogRichEditor
-                key={editing.originalSlug || "__NEW_POST__"}
-                value={editing.contentHtml || ""}
-                onChange={(html) =>
-                  setEditing((prev) => (prev ? { ...prev, contentHtml: html } : prev))
-                }
+              <label className="text-xs font-semibold text-[#0f1f14]">Excerpt Summary</label>
+              <textarea
+                rows={2}
+                value={editing.excerpt || ""}
+                onChange={(e) => setEditing({ ...editing, excerpt: e.target.value })}
+                placeholder="Short summary shown on the /blog/ listing cards..."
+                className="mt-1 w-full rounded-xl border border-[#1a2d1f]/15 bg-white px-3 py-1.5 text-xs"
               />
             </div>
           </div>
-        )}
+        </div>
 
-        {editTab === "seo" && (
-          <div className="space-y-2.5">
+        {/* Article Content (CKEditor 5) */}
+        <div>
+          <label className="mb-1 block text-xs font-semibold text-[#0f1f14]">
+            Article Content (CKEditor / HTML Source)
+          </label>
+          <BlogRichEditor
+            key={editing.originalSlug || "__NEW_POST__"}
+            value={editing.contentHtml || ""}
+            onChange={(html) =>
+              setEditing((prev) => (prev ? { ...prev, contentHtml: html } : prev))
+            }
+          />
+        </div>
+
+        {/* SEO Metadata & Categories / Tags */}
+        <div className="space-y-3 rounded-xl border border-[#ff9c00]/30 bg-[#faf7f0] p-3.5">
+          <p className="text-[11px] font-semibold tracking-wider text-[#b86e00] uppercase">
+            SEO Metadata, Categories &amp; Tags
+          </p>
+
+          <div className="grid gap-3 sm:grid-cols-2">
             <div>
               <label className="text-xs font-semibold text-[#0f1f14]">
                 SEO Title ({(editing.seoTitle || "").length} chars)
@@ -267,83 +318,87 @@ export function PostsEditor({
                 value={editing.seoTitle || ""}
                 onChange={(e) => setEditing({ ...editing, seoTitle: e.target.value })}
                 placeholder="Defaults to post title + brand name"
-                className="mt-1 w-full rounded-xl border border-[#1a2d1f]/15 px-3 py-1.5 text-sm"
+                className="mt-1 w-full rounded-xl border border-[#1a2d1f]/15 bg-white px-3 py-1.5 text-xs sm:text-sm"
               />
             </div>
             <div>
               <label className="text-xs font-semibold text-[#0f1f14]">
                 Meta Description ({(editing.description || "").length} chars)
               </label>
-              <textarea
-                rows={2}
+              <input
+                type="text"
                 value={editing.description || ""}
                 onChange={(e) => setEditing({ ...editing, description: e.target.value })}
-                className="mt-1 w-full rounded-xl border border-[#1a2d1f]/15 px-3 py-1.5 text-xs"
+                placeholder="Search snippet description..."
+                className="mt-1 w-full rounded-xl border border-[#1a2d1f]/15 bg-white px-3 py-1.5 text-xs sm:text-sm"
               />
-            </div>
-            <div>
-              <label className="text-xs font-semibold text-[#0f1f14]">Excerpt Summary</label>
-              <textarea
-                rows={2}
-                value={editing.excerpt || ""}
-                onChange={(e) => setEditing({ ...editing, excerpt: e.target.value })}
-                className="mt-1 w-full rounded-xl border border-[#1a2d1f]/15 px-3 py-1.5 text-xs"
-              />
-            </div>
-            <div className="grid gap-2.5 sm:grid-cols-3">
-              <div>
-                <label className="text-xs font-semibold text-[#0f1f14]">
-                  Categories (comma-separated slugs)
-                </label>
-                <input
-                  type="text"
-                  value={(editing.categories || []).join(", ")}
-                  onChange={(e) =>
-                    setEditing({
-                      ...editing,
-                      categories: e.target.value
-                        .split(",")
-                        .map((s) => s.trim())
-                        .filter(Boolean),
-                    })
-                  }
-                  placeholder="indian-food"
-                  className="mt-1 w-full rounded-xl border border-[#1a2d1f]/15 px-3 py-1.5 text-xs"
-                />
-              </div>
-              <div>
-                <label className="text-xs font-semibold text-[#0f1f14]">
-                  Tags (comma-separated slugs)
-                </label>
-                <input
-                  type="text"
-                  value={(editing.tags || []).join(", ")}
-                  onChange={(e) =>
-                    setEditing({
-                      ...editing,
-                      tags: e.target.value
-                        .split(",")
-                        .map((s) => s.trim())
-                        .filter(Boolean),
-                    })
-                  }
-                  className="mt-1 w-full rounded-xl border border-[#1a2d1f]/15 px-3 py-1.5 text-xs"
-                />
-              </div>
-              <div>
-                <label className="text-xs font-semibold text-[#0f1f14]">Featured Image Alt</label>
-                <input
-                  type="text"
-                  value={editing.featuredImageAlt || ""}
-                  onChange={(e) => setEditing({ ...editing, featuredImageAlt: e.target.value })}
-                  className="mt-1 w-full rounded-xl border border-[#1a2d1f]/15 px-3 py-1.5 text-xs"
-                />
-              </div>
             </div>
           </div>
-        )}
 
-        <div className="flex flex-wrap items-center justify-between gap-2 border-t border-[#1a2d1f]/10 pt-2.5">
+          <div className="grid gap-3 sm:grid-cols-2">
+            <div>
+              <label className="text-xs font-semibold text-[#0f1f14]">Categories</label>
+              <div className="mt-1 flex flex-wrap gap-1.5">
+                {KNOWN_CATEGORIES.map((cat) => {
+                  const selected = (editing.categories || []).includes(cat.slug);
+                  return (
+                    <button
+                      key={cat.slug}
+                      type="button"
+                      onClick={() => toggleCategory(cat.slug)}
+                      className={`rounded-full px-3 py-1 text-[11px] font-semibold transition ${
+                        selected
+                          ? "bg-[#0f1f14] text-white"
+                          : "border border-[#1a2d1f]/15 bg-white text-[#0f1f14]"
+                      }`}
+                    >
+                      {cat.label}
+                    </button>
+                  );
+                })}
+              </div>
+              <input
+                type="text"
+                value={(editing.categories || []).join(", ")}
+                onChange={(e) =>
+                  setEditing({
+                    ...editing,
+                    categories: e.target.value
+                      .split(",")
+                      .map((s) => s.trim())
+                      .filter(Boolean),
+                  })
+                }
+                placeholder="indian-food, catering"
+                className="mt-1.5 w-full rounded-xl border border-[#1a2d1f]/15 bg-white px-3 py-1 text-xs"
+              />
+            </div>
+
+            <div>
+              <label className="text-xs font-semibold text-[#0f1f14]">
+                Tags (comma-separated slugs)
+              </label>
+              <input
+                type="text"
+                value={(editing.tags || []).join(", ")}
+                onChange={(e) =>
+                  setEditing({
+                    ...editing,
+                    tags: e.target.value
+                      .split(",")
+                      .map((s) => s.trim())
+                      .filter(Boolean),
+                  })
+                }
+                placeholder="best-indian-restaurant, indian-food"
+                className="mt-1 w-full rounded-xl border border-[#1a2d1f]/15 bg-white px-3 py-1.5 text-xs"
+              />
+            </div>
+          </div>
+        </div>
+
+        {/* Footer Actions */}
+        <div className="flex flex-wrap items-center justify-between gap-2 border-t border-[#1a2d1f]/10 pt-3">
           <div className="flex items-center gap-3">
             <label className="inline-flex items-center gap-2 text-xs font-semibold text-[#0f1f14]">
               <input
@@ -351,16 +406,16 @@ export function PostsEditor({
                 checked={editing.published ?? true}
                 onChange={(e) => setEditing({ ...editing, published: e.target.checked })}
               />
-              Published
+              Published Live
             </label>
             {!isNew && editing.originalSlug && (
               <button
                 type="button"
                 onClick={() => handleDelete(editing.originalSlug!)}
-                className="inline-flex items-center gap-1 rounded-full border border-red-200 px-3 py-1 text-xs font-semibold text-red-600 hover:bg-red-50"
+                className="inline-flex items-center gap-1 rounded-full border border-red-200 px-3 py-1.5 text-xs font-semibold text-red-600 hover:bg-red-50"
               >
-                <Trash2 className="h-3 w-3" />
-                Delete
+                <Trash2 className="h-3.5 w-3.5" />
+                Delete Post
               </button>
             )}
           </div>
@@ -467,6 +522,7 @@ export function PostsEditor({
                   <p className="truncate text-sm font-medium text-[#0f1f14]">{post.title}</p>
                   <p className="truncate text-[11px] text-[#69727d]">
                     /{post.slug}/ • {post.published ? "Published" : "Draft"}
+                    {post.categories?.length ? ` • ${post.categories.join(", ")}` : ""}
                   </p>
                 </div>
               </div>
@@ -485,10 +541,7 @@ export function PostsEditor({
                 )}
                 <button
                   type="button"
-                  onClick={() => {
-                    setEditTab("content");
-                    setEditing({ ...post, originalSlug: post.slug });
-                  }}
+                  onClick={() => setEditing({ ...post, originalSlug: post.slug })}
                   className="inline-flex items-center gap-1 rounded-full border border-[#1a2d1f]/15 px-3 py-1 text-xs font-semibold text-[#0f1f14] hover:border-[#ff9c00]"
                 >
                   <Edit3 className="h-3 w-3" />

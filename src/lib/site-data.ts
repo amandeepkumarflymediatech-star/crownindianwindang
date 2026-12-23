@@ -2,6 +2,8 @@ import fs from "node:fs";
 import path from "node:path";
 import type { Metadata } from "next";
 import * as cheerio from "cheerio";
+import type { RowDataPacket } from "mysql2/promise";
+import { ensureMysqlPool } from "./mysql";
 
 const ROOT = path.join(process.cwd(), "content");
 export const SITE_URL = "https://crownindianwindang.com.au";
@@ -161,7 +163,35 @@ interface CmsSeoOverride {
   schemaJsonLd?: string;
 }
 
-function readCmsSeoOverride(route: string): CmsSeoOverride | undefined {
+async function readCmsSeoOverride(route: string): Promise<CmsSeoOverride | undefined> {
+  const normalized = route === "/" ? "/" : route.endsWith("/") ? route : `${route}/`;
+  try {
+    const pool = await ensureMysqlPool();
+    if (pool) {
+      const [rows] = await pool.query<RowDataPacket[]>(
+        "SELECT route, title, description, canonical, robots, og_title, og_description, og_image, og_type, schema_json_ld FROM cms_seo_records WHERE route = ? LIMIT 1",
+        [normalized]
+      );
+      if (rows.length > 0) {
+        const row = rows[0];
+        return {
+          route: row.route,
+          title: row.title || undefined,
+          description: row.description || undefined,
+          canonical: row.canonical || undefined,
+          robots: row.robots || undefined,
+          ogTitle: row.og_title || undefined,
+          ogDescription: row.og_description || undefined,
+          ogImage: row.og_image || undefined,
+          ogType: row.og_type === "article" ? "article" : "website",
+          schemaJsonLd: row.schema_json_ld || undefined,
+        };
+      }
+    }
+  } catch {
+    // Fallback to JSON below
+  }
+
   try {
     const seoPath = path.join(ROOT, "cms", "seo.json");
     if (!fs.existsSync(seoPath)) return undefined;
@@ -169,7 +199,6 @@ function readCmsSeoOverride(route: string): CmsSeoOverride | undefined {
       string,
       CmsSeoOverride
     >;
-    const normalized = route === "/" ? "/" : route.endsWith("/") ? route : `${route}/`;
     return map[normalized];
   } catch {
     return undefined;
@@ -181,12 +210,12 @@ export function getSeoForRoute(route: string): SeoEntry | undefined {
   return getSeoManifest().find((entry) => entry.route === normalized);
 }
 
-export function buildNextMetadata(
+export async function buildNextMetadata(
   route: string,
   cmsOverride?: { title?: string; description?: string; image?: string }
-): Metadata {
+): Promise<Metadata> {
   const seo = getSeoForRoute(route);
-  const cmsSeo = readCmsSeoOverride(route);
+  const cmsSeo = await readCmsSeoOverride(route);
   const normalizedRoute =
     route === "/" ? "/" : route.endsWith("/") ? route : `${route}/`;
 
@@ -229,6 +258,22 @@ export function buildNextMetadata(
     seo?.openGraph?.["og:description"] ||
     description;
 
+  const extraOther: Record<string, string> = {
+    "msapplication-TileImage": "/wp-content/uploads/2025/09/favnew.png",
+  };
+  if (seo?.openGraph?.["article:publisher"]) {
+    extraOther["article:publisher"] = seo.openGraph["article:publisher"];
+  }
+  if (seo?.openGraph?.["article:modified_time"]) {
+    extraOther["article:modified_time"] = seo.openGraph["article:modified_time"];
+  }
+  if (seo?.twitter?.["twitter:label1"]) {
+    extraOther["twitter:label1"] = seo.twitter["twitter:label1"];
+  }
+  if (seo?.twitter?.["twitter:data1"]) {
+    extraOther["twitter:data1"] = seo.twitter["twitter:data1"];
+  }
+
   return {
     title,
     description,
@@ -265,23 +310,42 @@ export function buildNextMetadata(
       ...(ogImages ? { images: ogImages.map((i) => i.url) } : {}),
     },
     icons: {
-      icon: "/wp-content/uploads/2025/09/favnew.png",
+      icon: [
+        { url: "/wp-content/uploads/2025/09/favnew.png", sizes: "32x32" },
+        { url: "/wp-content/uploads/2025/09/favnew.png", sizes: "192x192" },
+      ],
       apple: "/wp-content/uploads/2025/09/favnew.png",
     },
+    other: extraOther,
   };
 }
 
-export function getJsonLdForRoute(route: string): unknown[] {
-  const cmsSeo = readCmsSeoOverride(route);
+function stripStaticFaqSchemas(items: unknown[]): unknown[] {
+  return items.filter((item) => {
+    if (
+      item &&
+      typeof item === "object" &&
+      "@type" in item &&
+      (item as { "@type"?: string })["@type"] === "FAQPage"
+    ) {
+      return false;
+    }
+    return true;
+  });
+}
+
+export async function getJsonLdForRoute(route: string): Promise<unknown[]> {
+  const cmsSeo = await readCmsSeoOverride(route);
   if (cmsSeo?.schemaJsonLd?.trim()) {
     try {
       const parsed = JSON.parse(cmsSeo.schemaJsonLd);
-      return Array.isArray(parsed) ? parsed : [parsed];
+      const arr = Array.isArray(parsed) ? parsed : [parsed];
+      return stripStaticFaqSchemas(arr);
     } catch {
       // Fallback to manifest JSON-LD if custom schema is malformed
     }
   }
-  return getSeoForRoute(route)?.jsonLd || [];
+  return stripStaticFaqSchemas(getSeoForRoute(route)?.jsonLd || []);
 }
 
 export function getAllPosts(): PostSummary[] {

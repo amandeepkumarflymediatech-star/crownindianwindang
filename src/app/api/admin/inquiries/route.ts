@@ -7,7 +7,7 @@ export async function GET() {
   if (!(await isAdminAuthenticated())) {
     return NextResponse.json({ error: "Unauthorized" }, { status: 401 });
   }
-  return NextResponse.json({ inquiries: getCmsInquiries() });
+  return NextResponse.json({ inquiries: await getCmsInquiries() });
 }
 
 export async function PATCH(req: Request) {
@@ -21,13 +21,13 @@ export async function PATCH(req: Request) {
   if (!id || !status) {
     return NextResponse.json({ error: "Missing id or status." }, { status: 400 });
   }
-  const list = getCmsInquiries();
+  const list = await getCmsInquiries();
   const idx = list.findIndex((i) => i.id === id);
   if (idx === -1) {
     return NextResponse.json({ error: "Inquiry not found." }, { status: 404 });
   }
   list[idx].status = status;
-  saveCmsInquiries(list);
+  await saveCmsInquiries(list);
   return NextResponse.json({ ok: true, inquiry: list[idx] });
 }
 
@@ -40,7 +40,7 @@ export async function DELETE(req: Request) {
   if (!id) {
     return NextResponse.json({ error: "Missing id." }, { status: 400 });
   }
-  const list = getCmsInquiries().filter((i) => i.id !== id);
-  saveCmsInquiries(list);
+  const list = (await getCmsInquiries()).filter((i) => i.id !== id);
+  await saveCmsInquiries(list);
   return NextResponse.json({ ok: true });
 }

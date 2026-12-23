@@ -9,6 +9,7 @@ import {
   getCmsSeoMap,
   getCmsSiteSettings,
 } from "@/lib/cms-store";
+import { getMysqlStatus } from "@/lib/mysql";
 import { AdminLogin } from "@/components/admin/AdminLogin";
 import { AdminDashboard } from "@/components/admin/AdminDashboard";
 
@@ -25,7 +26,7 @@ export default async function AdminPage() {
     return <AdminLogin />;
   }
 
-  const [site, pages, menu, posts, media, inquiries, seoMap] = [
+  const [site, pages, menu, posts, media, inquiries, seoMap, mysqlStatus] = await Promise.all([
     getCmsSiteSettings(),
     getCmsPages(),
     getCmsMenu(),
@@ -33,7 +34,8 @@ export default async function AdminPage() {
     getCmsMedia(),
     getCmsInquiries(),
     getCmsSeoMap(),
-  ];
+    getMysqlStatus(),
+  ]);
 
   const seoRecords = Object.values(seoMap).sort((a, b) => a.route.localeCompare(b.route));
 
@@ -46,6 +48,7 @@ export default async function AdminPage() {
       initialMedia={media}
       initialInquiries={inquiries}
       initialSeo={seoRecords}
+      mysqlStatus={mysqlStatus}
     />
   );
 }

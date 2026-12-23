@@ -11,10 +11,8 @@ import {
 import {
   buildNextMetadata,
   getCategories,
-  getJsonLdForRoute,
   getTags,
 } from "@/lib/site-data";
-import { JsonLd } from "@/components/JsonLd";
 import { DynamicPageFaqSection } from "@/components/DynamicPageFaqSection";
 import { PageHeroBanner } from "@/components/PageHeroBanner";
 
@@ -27,7 +25,7 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { slug } = await params;
 
-  const post = getCmsPostBySlug(slug);
+  const post = await getCmsPostBySlug(slug);
   if (post) {
     return buildNextMetadata(`/${slug}/`, {
       title: post.seoTitle || post.title,
@@ -36,7 +34,7 @@ export async function generateMetadata({
     });
   }
 
-  const customPage = findCmsPageBySlug(slug);
+  const customPage = await findCmsPageBySlug(slug);
   if (customPage && !CORE_PAGE_SLUGS.has(slug)) {
     return buildNextMetadata(customPage.route || `/${slug}/`, {
       title: customPage.seoTitle || customPage.heading,
@@ -54,20 +52,17 @@ export default async function DynamicSlugPage({
   params: Promise<{ slug: string }>;
 }) {
   const { slug } = await params;
-  const post = getCmsPostBySlug(slug);
+  const post = await getCmsPostBySlug(slug);
 
   if (post) {
     const allCategories = getCategories();
     const allTags = getTags();
-    const jsonLd = getJsonLdForRoute(`/${slug}/`);
-    const related = getCmsPosts()
+    const related = (await getCmsPosts())
       .filter((p) => p.slug !== slug)
       .slice(0, 3);
 
     return (
       <>
-        <JsonLd items={jsonLd} />
-
         <article className="mx-auto max-w-4xl px-4 py-10 sm:px-6 lg:py-12">
           <nav aria-label="Breadcrumb" className="mb-5 text-xs text-[#69727d]">
             <Link href="/" className="hover:text-[#0f1f14]">
@@ -184,17 +179,13 @@ export default async function DynamicSlugPage({
   }
 
   // Fallback to custom Dynamic SEO Page from CMS
-  const customPage = findCmsPageBySlug(slug);
+  const customPage = await findCmsPageBySlug(slug);
   if (!customPage || CORE_PAGE_SLUGS.has(slug)) {
     notFound();
   }
 
-  const jsonLd = getJsonLdForRoute("/");
-
   return (
     <>
-      <JsonLd items={jsonLd} />
-
       <PageHeroBanner
         title={customPage.heading}
         subtitle={customPage.subheading || undefined}

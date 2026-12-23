@@ -23,7 +23,7 @@ export function PageHeroBanner({
             {badge}
           </p>
         )}
-        <h1 className="font-display text-3xl leading-tight text-white uppercase underline decoration-1 underline-offset-8 sm:text-[52px] sm:leading-[62px]">
+        <h1 className="font-display break-words text-3xl leading-tight text-white uppercase underline decoration-1 underline-offset-8 sm:text-[52px] sm:leading-[62px]">
           {title}
         </h1>
         {subtitle && (

@@ -4,10 +4,14 @@ import { getCategories, getTags, SITE_URL } from "@/lib/site-data";
 
 export const dynamic = "force-dynamic";
 
-export default function sitemap(): MetadataRoute.Sitemap {
-  const settings = getCmsSiteSettings();
+export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
+  const [settings, pagesMap, posts] = await Promise.all([
+    getCmsSiteSettings(),
+    getCmsPages(),
+    getCmsPosts(),
+  ]);
   const crawlers = settings.crawlers;
-  const pages = Object.values(getCmsPages());
+  const pages = Object.values(pagesMap);
   const now = new Date();
 
   const pageEntries: MetadataRoute.Sitemap = pages.map((page) => ({
@@ -17,7 +21,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: page.route === "/" ? 1 : 0.8,
   }));
 
-  const postEntries: MetadataRoute.Sitemap = getCmsPosts().map((post) => ({
+  const postEntries: MetadataRoute.Sitemap = posts.map((post) => ({
     url: `${SITE_URL}/${post.slug}/`,
     lastModified: new Date(post.modified || post.date),
     changeFrequency: "monthly",

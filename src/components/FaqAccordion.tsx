@@ -20,13 +20,13 @@ export function FaqAccordion({
 
   if (variant === "dark") {
     return (
-      <div className="space-y-2.5">
+      <div className="space-y-2">
         {items.map((item, idx) => {
           const isOpen = openIndex === idx;
           return (
             <div
               key={idx}
-              className="border border-white/25 bg-black/15 text-white transition"
+              className="border border-white/25 bg-transparent text-white transition"
             >
               <button
                 type="button"

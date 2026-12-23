@@ -11,11 +11,13 @@ export function SeoOgImageField({
   onChange,
   onNotify,
   label = "SEO OG Image (Local Upload)",
+  folder = "seo",
 }: {
   value: string;
   onChange: (url: string) => void;
   onNotify: (msg: string) => void;
   label?: string;
+  folder?: "seo" | "admin";
 }) {
   const [uploading, setUploading] = useState(false);
   const [dragging, setDragging] = useState(false);
@@ -29,15 +31,15 @@ export function SeoOgImageField({
     try {
       const fd = new FormData();
       fd.append("file", file);
-      fd.append("folder", "seo");
+      fd.append("folder", folder);
       const res = await fetch("/api/admin/upload/", { method: "POST", body: fd });
       const data = (await res.json()) as { url?: string; error?: string };
       if (!res.ok || !data.url) {
-        onNotify(data.error || "Failed to upload OG image.");
+        onNotify(data.error || "Failed to upload image.");
         return;
       }
       onChange(data.url);
-      onNotify("SEO OG image uploaded locally.");
+      onNotify("Image uploaded locally.");
     } finally {
       setUploading(false);
     }

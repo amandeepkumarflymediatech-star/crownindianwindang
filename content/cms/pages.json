@@ -148,12 +148,6 @@
         "body": "Each food item contains the real taste of Indian spices, which can make your culinary experience ten times better. Feel the taste of different Indian dishes at the best Indian restaurant in Sydney and please your tongue."
       }
     ],
-    "faqs": [
-      {
-        "question": "Do you offer takeaway on About page?",
-        "answer": "Yes, daily dinner takeaway."
-      }
-    ],
     "isCustom": false
   },
   "our-menu": {
@@ -165,22 +159,6 @@
     "seoTitle": "Our Menu - Crown Indian Cuisine Windang",
     "seoDescription": "Explore the full menu at Crown Indian Cuisine Windang: value meal boxes, tandoori appetizers, street chaat, curries, biryani, naan, desserts, and takeaway banquets.",
     "sections": [],
-    "showFaqs": false,
-    "faqTitle": "Menu Ordering FAQs",
-    "faqSubtitle": "Dietary and takeaway answers",
-    "faqVariant": "light",
-    "faqs": [
-      {
-        "active": true,
-        "question": "Are GF dishes clearly labelled?",
-        "answer": "Yes, gluten free options have GF badges."
-      },
-      {
-        "active": false,
-        "question": "Hidden draft FAQ item",
-        "answer": "Should stay hidden"
-      }
-    ],
     "isCustom": false
   },
   "offer": {

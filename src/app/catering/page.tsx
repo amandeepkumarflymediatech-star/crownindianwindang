@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import { getCmsPage } from "@/lib/cms-store";
-import { buildNextMetadata, getJsonLdForRoute } from "@/lib/site-data";
-import { JsonLd } from "@/components/JsonLd";
+import { buildNextMetadata } from "@/lib/site-data";
 import { DynamicPageFaqSection } from "@/components/DynamicPageFaqSection";
 import { InquiryForm } from "@/components/InquiryForm";
 import { PageHeroBanner } from "@/components/PageHeroBanner";
@@ -10,7 +9,7 @@ import { getPublicTurnstileConfig } from "@/lib/turnstile";
 export const dynamic = "force-dynamic";
 
 export async function generateMetadata(): Promise<Metadata> {
-  const page = getCmsPage("catering");
+  const page = await getCmsPage("catering");
   return buildNextMetadata("/catering/", {
     title: page.seoTitle,
     description: page.seoDescription,
@@ -18,17 +17,17 @@ export async function generateMetadata(): Promise<Metadata> {
   });
 }
 
-export default function CateringPage() {
-  const page = getCmsPage("catering");
-  const jsonLd = getJsonLdForRoute("/catering/");
+export default async function CateringPage() {
+  const [page, initialTurnstile] = await Promise.all([
+    getCmsPage("catering"),
+    getPublicTurnstileConfig(),
+  ]);
   const intro = page.sections[0];
   const benefits = page.benefits || [];
   const faqs = page.faqs || [];
 
   return (
     <>
-      <JsonLd items={jsonLd} />
-
       {/* Hero Banner */}
       <PageHeroBanner
         title="Catering"
@@ -79,7 +78,7 @@ export default function CateringPage() {
               formType="catering"
               includeDate
               submitLabel="Send Message"
-              initialTurnstile={getPublicTurnstileConfig()}
+              initialTurnstile={initialTurnstile}
             />
           </div>
         </div>

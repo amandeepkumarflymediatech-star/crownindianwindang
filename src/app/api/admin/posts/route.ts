@@ -36,7 +36,7 @@ export async function GET() {
   if (!(await isAdminAuthenticated())) {
     return NextResponse.json({ error: "Unauthorized" }, { status: 401 });
   }
-  return NextResponse.json({ posts: getCmsPosts(true) });
+  return NextResponse.json({ posts: await getCmsPosts(true) });
 }
 
 export async function POST(req: Request) {
@@ -48,8 +48,8 @@ export async function POST(req: Request) {
     return NextResponse.json({ error: "Post title is required." }, { status: 400 });
   }
 
-  const posts = getCmsPosts(true);
-  const pages = getCmsPages();
+  const posts = await getCmsPosts(true);
+  const pages = await getCmsPages();
   const baseSlug = slugify(body.slug?.trim() || body.title);
   let slug = baseSlug || `post-${Date.now()}`;
 
@@ -82,8 +82,8 @@ export async function POST(req: Request) {
   };
 
   posts.unshift(created);
-  saveCmsPosts(posts);
-  upsertCmsSeoRecord({
+  await saveCmsPosts(posts);
+  await upsertCmsSeoRecord({
     route: `/${created.slug}/`,
     type: "post",
     title: created.seoTitle,
@@ -106,7 +106,7 @@ export async function PUT(req: Request) {
     return NextResponse.json({ error: "Post slug is required." }, { status: 400 });
   }
 
-  const posts = getCmsPosts(true);
+  const posts = await getCmsPosts(true);
   const idx = posts.findIndex((p) => p.slug === targetSlug);
   if (idx === -1) {
     return NextResponse.json({ error: "Post not found." }, { status: 404 });
@@ -119,7 +119,7 @@ export async function PUT(req: Request) {
   }
 
   if (nextSlug !== existing.slug) {
-    const pages = getCmsPages();
+    const pages = await getCmsPages();
     if (RESERVED_ROUTE_SLUGS.has(nextSlug) || pages[nextSlug]) {
       return NextResponse.json(
         { error: `The slug "/${nextSlug}/" conflicts with a website page.` },
@@ -153,11 +153,11 @@ export async function PUT(req: Request) {
   };
 
   posts[idx] = updated;
-  saveCmsPosts(posts);
+  await saveCmsPosts(posts);
   if (existing.slug !== updated.slug) {
-    deleteCmsSeoRecord(`/${existing.slug}/`);
+    await deleteCmsSeoRecord(`/${existing.slug}/`);
   }
-  upsertCmsSeoRecord({
+  await upsertCmsSeoRecord({
     route: `/${updated.slug}/`,
     type: "post",
     title: updated.seoTitle,
@@ -181,14 +181,14 @@ export async function DELETE(req: Request) {
   if (!slug) {
     return NextResponse.json({ error: "Missing slug" }, { status: 400 });
   }
-  const posts = getCmsPosts(true);
+  const posts = await getCmsPosts(true);
   const target = posts.find((p) => p.slug === slug);
   if (!target) {
     return NextResponse.json({ error: "Post not found." }, { status: 404 });
   }
   const next = posts.filter((p) => p.slug !== slug);
-  saveCmsPosts(next);
-  deleteCmsSeoRecord(`/${slug}/`);
+  await saveCmsPosts(next);
+  await deleteCmsSeoRecord(`/${slug}/`);
   revalidatePostPaths([slug], target.categories);
   return NextResponse.json({ ok: true });
 }

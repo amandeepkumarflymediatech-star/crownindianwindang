@@ -71,6 +71,7 @@ export function AdminDashboard({
   initialMedia,
   initialInquiries,
   initialSeo,
+  mysqlStatus,
 }: {
   initialSite: SiteSettings;
   initialPages: Record<string, CmsPageContent>;
@@ -79,12 +80,13 @@ export function AdminDashboard({
   initialMedia: { offers: CmsMediaCard[]; gallery: CmsMediaCard[] };
   initialInquiries: CmsInquiry[];
   initialSeo: CmsSeoRecord[];
+  mysqlStatus?: { connected: boolean; database: string; host: string; error?: string };
 }) {
   const [tab, setTab] = useState<AdminTab>("overview");
   const [siteSubTab, setSiteSubTab] = useState<"details" | "sidebar" | "nav" | "captcha">(
     "details"
   );
-  const [seoSubTab, setSeoSubTab] = useState<"routes" | "crawlers">("routes");
+  const [seoSubTab, setSeoSubTab] = useState<"routes" | "tracking" | "crawlers">("routes");
   const [navPage, setNavPage] = useState(1);
   const [inqPage, setInqPage] = useState(1);
   const [inqFilter, setInqFilter] = useState<"all" | CmsInquiry["status"]>("all");
@@ -166,13 +168,13 @@ export function AdminDashboard({
   );
 
   const sidebarContent = (
-    <div className="flex h-full flex-col bg-[#0f1f14] text-white">
-      <div className="flex items-center justify-between border-b border-white/10 px-4 py-3.5">
+    <div className="flex h-full min-h-0 flex-col bg-[#0f1f14] text-white">
+      <div className="flex shrink-0 items-center justify-between border-b border-white/10 px-4 py-3">
         <div className="flex items-center gap-2.5">
           <img
             src="/wp-content/uploads/2025/09/whislod.png"
             alt="Crown Admin"
-            className="h-9 w-auto object-contain"
+            className="h-8 w-auto object-contain"
           />
           <div>
             <p className="text-xs font-semibold text-[#ff9c00]">Crown CMS</p>
@@ -189,7 +191,10 @@ export function AdminDashboard({
         </button>
       </div>
 
-      <nav className="flex-1 space-y-1 p-3">
+      <nav
+        aria-label="Admin sidebar navigation"
+        className="min-h-0 flex-1 space-y-1 overflow-y-auto px-3 py-2.5"
+      >
         {ADMIN_TABS.map((t) => {
           const active = tab === t.id;
           return (
@@ -208,15 +213,15 @@ export function AdminDashboard({
                     .catch(() => {});
                 }
               }}
-              className={`flex w-full items-center justify-between rounded-xl px-3.5 py-2 text-sm font-medium transition ${
+              className={`flex w-full items-center justify-between rounded-xl px-3.5 py-1.5 text-sm font-medium transition ${
                 active
                   ? "bg-[#ff9c00] font-semibold text-[#0f1f14]"
                   : "text-white/80 hover:bg-white/10 hover:text-white"
               }`}
             >
               <span className="flex items-center gap-2.5">
-                <t.icon className={`h-4 w-4 ${active ? "text-[#0f1f14]" : "text-[#ff9c00]"}`} />
-                {t.label}
+                <t.icon className={`h-4 w-4 shrink-0 ${active ? "text-[#0f1f14]" : "text-[#ff9c00]"}`} />
+                <span className="truncate">{t.label}</span>
               </span>
               {t.id === "inquiries" && newInquiryCount > 0 && (
                 <span className="rounded-full bg-red-500 px-2 py-0.5 text-[10px] font-bold text-white">
@@ -228,7 +233,7 @@ export function AdminDashboard({
         })}
       </nav>
 
-      <div className="space-y-2 border-t border-white/10 p-3">
+      <div className="shrink-0 space-y-1.5 border-t border-white/10 p-3">
         <Link
           href="/"
           className="flex w-full items-center justify-center gap-1.5 rounded-xl border border-white/20 px-3 py-2 text-xs font-semibold text-white hover:border-[#ff9c00]"
@@ -280,6 +285,20 @@ export function AdminDashboard({
           </div>
 
           <div className="flex items-center gap-3">
+            {mysqlStatus && (
+              <span
+                title={mysqlStatus.error || `${mysqlStatus.host} / ${mysqlStatus.database}`}
+                className={`hidden rounded-full px-3 py-1 text-[11px] font-semibold sm:inline-block ${
+                  mysqlStatus.connected
+                    ? "bg-emerald-50 text-emerald-800 border border-emerald-200"
+                    : "bg-amber-50 text-amber-800 border border-amber-200"
+                }`}
+              >
+                {mysqlStatus.connected
+                  ? `MySQL: ${mysqlStatus.database}`
+                  : "MySQL: Set Password in .env.local"}
+              </span>
+            )}
             {toast && (
               <span className="hidden rounded-full border border-emerald-500/30 bg-emerald-50 px-3.5 py-1 text-xs font-medium text-emerald-900 sm:inline-block">
                 {toast}
@@ -302,7 +321,7 @@ export function AdminDashboard({
           </div>
         )}
 
-        <main className="min-h-0 flex-1 overflow-hidden p-4 sm:p-5 lg:p-6">
+        <main className="min-h-0 flex-1 overflow-y-auto p-4 sm:p-5 lg:p-6">
           {/* OVERVIEW TAB */}
           {tab === "overview" && (
             <div className="space-y-5">
@@ -580,6 +599,19 @@ export function AdminDashboard({
                         }
                       />
                       Show Contact Widget in Sidebar
+                    </label>
+                    <label className="inline-flex items-center gap-2">
+                      <input
+                        type="checkbox"
+                        checked={site.enableChristmasEffect !== false}
+                        onChange={(e) =>
+                          setSite({
+                            ...site,
+                            enableChristmasEffect: e.target.checked,
+                          })
+                        }
+                      />
+                      Enable Christmas Effect (Snow, Header Lights &amp; Tree)
                     </label>
                   </div>
                 </div>
@@ -873,6 +905,17 @@ export function AdminDashboard({
                   </button>
                   <button
                     type="button"
+                    onClick={() => setSeoSubTab("tracking")}
+                    className={`rounded-full px-4 py-1.5 text-xs font-semibold transition ${
+                      seoSubTab === "tracking"
+                        ? "bg-[#0f1f14] text-white"
+                        : "border border-[#1a2d1f]/15 bg-white text-[#0f1f14]"
+                    }`}
+                  >
+                    Global Head, Footer &amp; GTM
+                  </button>
+                  <button
+                    type="button"
                     onClick={() => setSeoSubTab("crawlers")}
                     className={`rounded-full px-4 py-1.5 text-xs font-semibold transition ${
                       seoSubTab === "crawlers"
@@ -891,6 +934,247 @@ export function AdminDashboard({
                   onRecordsChange={setSeoRecords}
                   onNotify={notify}
                 />
+              )}
+
+              {seoSubTab === "tracking" && (
+                <div className="space-y-4 rounded-2xl border border-[#1a2d1f]/10 bg-white p-5 shadow-sm">
+                  <div className="flex flex-wrap items-center justify-between gap-2 border-b border-[#1a2d1f]/10 pb-3">
+                    <div>
+                      <h3 className="font-serif-heading text-lg text-[#0f1f14]">
+                        Global Header, Body, Footer Scripts &amp; GTM / Analytics
+                      </h3>
+                      <p className="text-xs text-[#525c55]">
+                        Pre-seeded with live site GA4 (G-T3E7TF6XYJ) &amp; Meta Pixel (1350421080116394). Add GTM, Search Console verification, or custom header/footer code.
+                      </p>
+                    </div>
+                    <button
+                      type="button"
+                      disabled={savingSite}
+                      onClick={saveSite}
+                      className="inline-flex items-center gap-1.5 rounded-full bg-[#ff9c00] px-5 py-2 text-xs font-semibold text-[#0f1f14] shadow-sm hover:bg-[#e08900]"
+                    >
+                      <Save className="h-3.5 w-3.5" />
+                      {savingSite ? "Saving..." : "Save Global Scripts"}
+                    </button>
+                  </div>
+
+                  <div className="grid gap-3 sm:grid-cols-3">
+                    <div>
+                      <label className="text-xs font-semibold text-[#0f1f14]">
+                        Google Tag Manager ID (GTM)
+                      </label>
+                      <input
+                        type="text"
+                        value={site.tracking?.gtmId || ""}
+                        onChange={(e) =>
+                          setSite({
+                            ...site,
+                            tracking: {
+                              gtmId: e.target.value,
+                              gaMeasurementId: site.tracking?.gaMeasurementId || "",
+                              metaPixelId: site.tracking?.metaPixelId || "",
+                              googleSiteVerification: site.tracking?.googleSiteVerification || "",
+                              bingSiteVerification: site.tracking?.bingSiteVerification || "",
+                              customHeadHtml: site.tracking?.customHeadHtml || "",
+                              customBodyStartHtml: site.tracking?.customBodyStartHtml || "",
+                              customFooterHtml: site.tracking?.customFooterHtml || "",
+                            },
+                          })
+                        }
+                        placeholder="GTM-XXXXXXX"
+                        className="mt-1 w-full rounded-xl border border-[#1a2d1f]/15 px-3 py-2 text-xs"
+                      />
+                    </div>
+                    <div>
+                      <label className="text-xs font-semibold text-[#0f1f14]">
+                        Google Analytics 4 ID (gtag.js)
+                      </label>
+                      <input
+                        type="text"
+                        value={site.tracking?.gaMeasurementId || ""}
+                        onChange={(e) =>
+                          setSite({
+                            ...site,
+                            tracking: {
+                              gtmId: site.tracking?.gtmId || "",
+                              gaMeasurementId: e.target.value,
+                              metaPixelId: site.tracking?.metaPixelId || "",
+                              googleSiteVerification: site.tracking?.googleSiteVerification || "",
+                              bingSiteVerification: site.tracking?.bingSiteVerification || "",
+                              customHeadHtml: site.tracking?.customHeadHtml || "",
+                              customBodyStartHtml: site.tracking?.customBodyStartHtml || "",
+                              customFooterHtml: site.tracking?.customFooterHtml || "",
+                            },
+                          })
+                        }
+                        placeholder="G-T3E7TF6XYJ"
+                        className="mt-1 w-full rounded-xl border border-[#1a2d1f]/15 px-3 py-2 text-xs"
+                      />
+                    </div>
+                    <div>
+                      <label className="text-xs font-semibold text-[#0f1f14]">
+                        Meta / Facebook Pixel ID
+                      </label>
+                      <input
+                        type="text"
+                        value={site.tracking?.metaPixelId || ""}
+                        onChange={(e) =>
+                          setSite({
+                            ...site,
+                            tracking: {
+                              gtmId: site.tracking?.gtmId || "",
+                              gaMeasurementId: site.tracking?.gaMeasurementId || "",
+                              metaPixelId: e.target.value,
+                              googleSiteVerification: site.tracking?.googleSiteVerification || "",
+                              bingSiteVerification: site.tracking?.bingSiteVerification || "",
+                              customHeadHtml: site.tracking?.customHeadHtml || "",
+                              customBodyStartHtml: site.tracking?.customBodyStartHtml || "",
+                              customFooterHtml: site.tracking?.customFooterHtml || "",
+                            },
+                          })
+                        }
+                        placeholder="1350421080116394"
+                        className="mt-1 w-full rounded-xl border border-[#1a2d1f]/15 px-3 py-2 text-xs"
+                      />
+                    </div>
+                  </div>
+
+                  <div className="grid gap-3 sm:grid-cols-2">
+                    <div>
+                      <label className="text-xs font-semibold text-[#0f1f14]">
+                        Google Search Console Verification Code
+                      </label>
+                      <input
+                        type="text"
+                        value={site.tracking?.googleSiteVerification || ""}
+                        onChange={(e) =>
+                          setSite({
+                            ...site,
+                            tracking: {
+                              gtmId: site.tracking?.gtmId || "",
+                              gaMeasurementId: site.tracking?.gaMeasurementId || "",
+                              metaPixelId: site.tracking?.metaPixelId || "",
+                              googleSiteVerification: e.target.value,
+                              bingSiteVerification: site.tracking?.bingSiteVerification || "",
+                              customHeadHtml: site.tracking?.customHeadHtml || "",
+                              customBodyStartHtml: site.tracking?.customBodyStartHtml || "",
+                              customFooterHtml: site.tracking?.customFooterHtml || "",
+                            },
+                          })
+                        }
+                        placeholder="google-site-verification content value"
+                        className="mt-1 w-full rounded-xl border border-[#1a2d1f]/15 px-3 py-2 text-xs"
+                      />
+                    </div>
+                    <div>
+                      <label className="text-xs font-semibold text-[#0f1f14]">
+                        Bing Webmaster Verification (msvalidate.01)
+                      </label>
+                      <input
+                        type="text"
+                        value={site.tracking?.bingSiteVerification || ""}
+                        onChange={(e) =>
+                          setSite({
+                            ...site,
+                            tracking: {
+                              gtmId: site.tracking?.gtmId || "",
+                              gaMeasurementId: site.tracking?.gaMeasurementId || "",
+                              metaPixelId: site.tracking?.metaPixelId || "",
+                              googleSiteVerification: site.tracking?.googleSiteVerification || "",
+                              bingSiteVerification: e.target.value,
+                              customHeadHtml: site.tracking?.customHeadHtml || "",
+                              customBodyStartHtml: site.tracking?.customBodyStartHtml || "",
+                              customFooterHtml: site.tracking?.customFooterHtml || "",
+                            },
+                          })
+                        }
+                        placeholder="Bing verification token"
+                        className="mt-1 w-full rounded-xl border border-[#1a2d1f]/15 px-3 py-2 text-xs"
+                      />
+                    </div>
+                  </div>
+
+                  <div className="grid gap-3 lg:grid-cols-3">
+                    <div>
+                      <label className="text-xs font-semibold text-[#0f1f14]">
+                        Global Header HTML (&lt;head&gt;)
+                      </label>
+                      <textarea
+                        rows={4}
+                        value={site.tracking?.customHeadHtml || ""}
+                        onChange={(e) =>
+                          setSite({
+                            ...site,
+                            tracking: {
+                              gtmId: site.tracking?.gtmId || "",
+                              gaMeasurementId: site.tracking?.gaMeasurementId || "",
+                              metaPixelId: site.tracking?.metaPixelId || "",
+                              googleSiteVerification: site.tracking?.googleSiteVerification || "",
+                              bingSiteVerification: site.tracking?.bingSiteVerification || "",
+                              customHeadHtml: e.target.value,
+                              customBodyStartHtml: site.tracking?.customBodyStartHtml || "",
+                              customFooterHtml: site.tracking?.customFooterHtml || "",
+                            },
+                          })
+                        }
+                        placeholder="<meta ... /> or <script>...</script>"
+                        className="mt-1 w-full rounded-xl border border-[#1a2d1f]/15 px-3 py-2 font-mono text-[11px]"
+                      />
+                    </div>
+                    <div>
+                      <label className="text-xs font-semibold text-[#0f1f14]">
+                        Global Body Start HTML (after &lt;body&gt;)
+                      </label>
+                      <textarea
+                        rows={4}
+                        value={site.tracking?.customBodyStartHtml || ""}
+                        onChange={(e) =>
+                          setSite({
+                            ...site,
+                            tracking: {
+                              gtmId: site.tracking?.gtmId || "",
+                              gaMeasurementId: site.tracking?.gaMeasurementId || "",
+                              metaPixelId: site.tracking?.metaPixelId || "",
+                              googleSiteVerification: site.tracking?.googleSiteVerification || "",
+                              bingSiteVerification: site.tracking?.bingSiteVerification || "",
+                              customHeadHtml: site.tracking?.customHeadHtml || "",
+                              customBodyStartHtml: e.target.value,
+                              customFooterHtml: site.tracking?.customFooterHtml || "",
+                            },
+                          })
+                        }
+                        placeholder="<noscript>...</noscript>"
+                        className="mt-1 w-full rounded-xl border border-[#1a2d1f]/15 px-3 py-2 font-mono text-[11px]"
+                      />
+                    </div>
+                    <div>
+                      <label className="text-xs font-semibold text-[#0f1f14]">
+                        Global Footer HTML (before &lt;/body&gt;)
+                      </label>
+                      <textarea
+                        rows={4}
+                        value={site.tracking?.customFooterHtml || ""}
+                        onChange={(e) =>
+                          setSite({
+                            ...site,
+                            tracking: {
+                              gtmId: site.tracking?.gtmId || "",
+                              gaMeasurementId: site.tracking?.gaMeasurementId || "",
+                              metaPixelId: site.tracking?.metaPixelId || "",
+                              googleSiteVerification: site.tracking?.googleSiteVerification || "",
+                              bingSiteVerification: site.tracking?.bingSiteVerification || "",
+                              customHeadHtml: site.tracking?.customHeadHtml || "",
+                              customBodyStartHtml: site.tracking?.customBodyStartHtml || "",
+                              customFooterHtml: e.target.value,
+                            },
+                          })
+                        }
+                        placeholder="<script>...</script>"
+                        className="mt-1 w-full rounded-xl border border-[#1a2d1f]/15 px-3 py-2 font-mono text-[11px]"
+                      />
+                    </div>
+                  </div>
+                </div>
               )}
 
               {seoSubTab === "crawlers" && (

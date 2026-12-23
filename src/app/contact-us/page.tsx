@@ -1,8 +1,7 @@
 import type { Metadata } from "next";
 import { Mail, MapPin, Phone } from "lucide-react";
 import { getCmsPage, getCmsSiteSettings } from "@/lib/cms-store";
-import { buildNextMetadata, getJsonLdForRoute } from "@/lib/site-data";
-import { JsonLd } from "@/components/JsonLd";
+import { buildNextMetadata } from "@/lib/site-data";
 import { DynamicPageFaqSection } from "@/components/DynamicPageFaqSection";
 import { InquiryForm } from "@/components/InquiryForm";
 import { PageHeroBanner } from "@/components/PageHeroBanner";
@@ -11,7 +10,7 @@ import { getPublicTurnstileConfig } from "@/lib/turnstile";
 export const dynamic = "force-dynamic";
 
 export async function generateMetadata(): Promise<Metadata> {
-  const page = getCmsPage("contact-us");
+  const page = await getCmsPage("contact-us");
   return buildNextMetadata("/contact-us/", {
     title: page.seoTitle,
     description: page.seoDescription,
@@ -19,10 +18,12 @@ export async function generateMetadata(): Promise<Metadata> {
   });
 }
 
-export default function ContactUsPage() {
-  const page = getCmsPage("contact-us");
-  const settings = getCmsSiteSettings();
-  const jsonLd = getJsonLdForRoute("/contact-us/");
+export default async function ContactUsPage() {
+  const [page, settings, initialTurnstile] = await Promise.all([
+    getCmsPage("contact-us"),
+    getCmsSiteSettings(),
+    getPublicTurnstileConfig(),
+  ]);
 
   const socials = [
     { label: "Facebook", href: settings.socials.facebook },
@@ -34,8 +35,6 @@ export default function ContactUsPage() {
 
   return (
     <>
-      <JsonLd items={jsonLd} />
-
       <PageHeroBanner
         title={page.heading}
         backgroundImage="/wp-content/uploads/2025/10/WhatsApp-Image-2025-10-27-at-9.44.10-AM.jpeg"
@@ -115,7 +114,7 @@ export default function ContactUsPage() {
             </div>
 
             {/* Right Column: Saffron #F99A08 Form Card */}
-            <div className="bg-[#F99A08] p-8 sm:p-10">
+            <div className="bg-[#F99A08] p-6 sm:p-10">
               <div className="mb-6">
                 <h2 className="font-display text-2xl text-white uppercase sm:text-[36px] sm:leading-[46px]">
                   Enter Your Details
@@ -127,7 +126,7 @@ export default function ContactUsPage() {
                 formType="contact"
                 submitLabel="Submit"
                 darkButton
-                initialTurnstile={getPublicTurnstileConfig()}
+                initialTurnstile={initialTurnstile}
               />
             </div>
           </div>
@@ -141,10 +140,9 @@ export default function ContactUsPage() {
             title="Crown Indian Cuisine Windang Map"
             src={settings.googleMapEmbedUrl}
             width="100%"
-            height="450"
             loading="lazy"
             referrerPolicy="no-referrer-when-downgrade"
-            className="block border-0"
+            className="block h-[280px] w-full border-0 sm:h-[380px] lg:h-[450px]"
           />
         </section>
       )}

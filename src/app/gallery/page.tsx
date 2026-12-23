@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import { getCmsMedia, getCmsPage } from "@/lib/cms-store";
-import { buildNextMetadata, getJsonLdForRoute } from "@/lib/site-data";
-import { JsonLd } from "@/components/JsonLd";
+import { buildNextMetadata } from "@/lib/site-data";
 import { DynamicPageFaqSection } from "@/components/DynamicPageFaqSection";
 import { ImageLightboxGrid } from "@/components/ImageLightboxGrid";
 import { PageHeroBanner } from "@/components/PageHeroBanner";
@@ -9,7 +8,7 @@ import { PageHeroBanner } from "@/components/PageHeroBanner";
 export const dynamic = "force-dynamic";
 
 export async function generateMetadata(): Promise<Metadata> {
-  const page = getCmsPage("gallery");
+  const page = await getCmsPage("gallery");
   return buildNextMetadata("/gallery/", {
     title: page.seoTitle,
     description: page.seoDescription,
@@ -17,10 +16,11 @@ export async function generateMetadata(): Promise<Metadata> {
   });
 }
 
-export default function GalleryPage() {
-  const page = getCmsPage("gallery");
-  const media = getCmsMedia();
-  const jsonLd = getJsonLdForRoute("/gallery/");
+export default async function GalleryPage() {
+  const [page, media] = await Promise.all([
+    getCmsPage("gallery"),
+    getCmsMedia(),
+  ]);
 
   const images = media.gallery.map((g) => ({
     src: g.image,
@@ -29,8 +29,6 @@ export default function GalleryPage() {
 
   return (
     <>
-      <JsonLd items={jsonLd} />
-
       <PageHeroBanner
         title={page.heading}
         backgroundImage="/wp-content/uploads/2025/10/WhatsApp-Image-2025-10-27-at-9.44.11-AM-1-1.jpeg"

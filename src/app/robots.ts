@@ -4,8 +4,8 @@ import { SITE_URL } from "@/lib/site-data";
 
 export const dynamic = "force-dynamic";
 
-export default function robots(): MetadataRoute.Robots {
-  const settings = getCmsSiteSettings();
+export default async function robots(): Promise<MetadataRoute.Robots> {
+  const settings = await getCmsSiteSettings();
   const crawlers = settings.crawlers;
 
   const allow = crawlers?.robotsAllow?.length ? crawlers.robotsAllow : ["/"];

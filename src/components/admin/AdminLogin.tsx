@@ -64,7 +64,7 @@ export function AdminLogin() {
               required
               value={password}
               onChange={(e) => setPassword(e.target.value)}
-              placeholder="Enter passcode (default: crown@2026)"
+              placeholder="Enter your password"
               className="mt-1.5 w-full rounded-xl border border-white/20 bg-white/10 px-4 py-3 text-sm text-white placeholder:text-white/45 focus:border-[#ff9c00] focus:outline-none"
             />
           </div>

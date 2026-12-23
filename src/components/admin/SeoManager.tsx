@@ -24,7 +24,6 @@ export function SeoManager({
   const [editing, setEditing] = useState<(Partial<CmsSeoRecord> & { originalRoute?: string }) | null>(
     null
   );
-  const [editTab, setEditTab] = useState<"meta" | "og">("meta");
   const [saving, setSaving] = useState(false);
 
   const filtered = records.filter((r) => {
@@ -43,7 +42,6 @@ export function SeoManager({
   const visible = filtered.slice((safePage - 1) * SEO_PER_PAGE, safePage * SEO_PER_PAGE);
 
   function startNew() {
-    setEditTab("meta");
     setEditing({
       route: "/",
       type: "custom",
@@ -119,14 +117,14 @@ export function SeoManager({
   if (editing) {
     const isNew = !editing.originalRoute;
     return (
-      <div className="space-y-3 rounded-2xl border border-[#ff9c00]/40 bg-white p-4 shadow-sm">
-        <div className="flex flex-wrap items-center justify-between gap-2">
+      <div className="space-y-3 rounded-2xl border border-[#ff9c00]/40 bg-white p-4 shadow-sm sm:p-5">
+        <div className="flex flex-wrap items-center justify-between gap-2 border-b border-[#1a2d1f]/10 pb-2.5">
           <div>
             <h3 className="font-serif-heading text-lg text-[#0f1f14]">
               {isNew ? "Create Route SEO Rule" : `Edit SEO: ${editing.originalRoute}`}
             </h3>
             <p className="text-[11px] text-[#525c55]">
-              Overrides title, meta description, canonical, robots, Open Graph, and JSON-LD live.
+              All metadata, local OG image upload, Open Graph, and Schema JSON-LD settings.
             </p>
           </div>
           <div className="flex items-center gap-2">
@@ -152,161 +150,135 @@ export function SeoManager({
           </div>
         </div>
 
-        <div className="flex flex-wrap gap-2 border-b border-[#1a2d1f]/10 pb-2">
-          <button
-            type="button"
-            onClick={() => setEditTab("meta")}
-            className={`rounded-full px-3.5 py-1 text-xs font-semibold ${
-              editTab === "meta" ? "bg-[#ff9c00] text-[#0f1f14]" : "bg-[#faf7f0] text-[#0f1f14]"
-            }`}
-          >
-            Meta &amp; Canonical
-          </button>
-          <button
-            type="button"
-            onClick={() => setEditTab("og")}
-            className={`rounded-full px-3.5 py-1 text-xs font-semibold ${
-              editTab === "og" ? "bg-[#ff9c00] text-[#0f1f14]" : "bg-[#faf7f0] text-[#0f1f14]"
-            }`}
-          >
-            Open Graph &amp; Schema JSON-LD
-          </button>
+        {/* Route & Meta Basics */}
+        <div className="grid gap-2.5 sm:grid-cols-3">
+          <div>
+            <label className="text-xs font-semibold">Route Path *</label>
+            <input
+              type="text"
+              value={editing.route || ""}
+              onChange={(e) => setEditing({ ...editing, route: e.target.value })}
+              placeholder="/my-page/"
+              className="mt-1 w-full rounded-xl border border-[#1a2d1f]/15 px-3 py-1.5 text-xs sm:text-sm"
+            />
+          </div>
+          <div>
+            <label className="text-xs font-semibold">Content Type</label>
+            <select
+              value={editing.type || "custom"}
+              onChange={(e) =>
+                setEditing({
+                  ...editing,
+                  type: e.target.value as CmsSeoRecord["type"],
+                })
+              }
+              className="mt-1 w-full rounded-xl border border-[#1a2d1f]/15 bg-white px-3 py-1.5 text-xs sm:text-sm"
+            >
+              <option value="page">page</option>
+              <option value="post">post</option>
+              <option value="category">category</option>
+              <option value="tag">tag</option>
+              <option value="custom">custom</option>
+            </select>
+          </div>
+          <div>
+            <label className="text-xs font-semibold">Robots Directive</label>
+            <select
+              value={
+                editing.robots?.includes("noindex")
+                  ? "noindex, nofollow"
+                  : "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+              }
+              onChange={(e) => setEditing({ ...editing, robots: e.target.value })}
+              className="mt-1 w-full rounded-xl border border-[#1a2d1f]/15 bg-white px-3 py-1.5 text-xs"
+            >
+              <option value="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+                index, follow (Recommended)
+              </option>
+              <option value="noindex, nofollow">noindex, nofollow</option>
+            </select>
+          </div>
         </div>
 
-        {editTab === "meta" && (
-          <div className="space-y-2.5">
-            <div className="grid gap-2.5 sm:grid-cols-3">
-              <div>
-                <label className="text-xs font-semibold">Route Path *</label>
-                <input
-                  type="text"
-                  value={editing.route || ""}
-                  onChange={(e) => setEditing({ ...editing, route: e.target.value })}
-                  placeholder="/my-page/"
-                  className="mt-1 w-full rounded-xl border border-[#1a2d1f]/15 px-3 py-1.5 text-xs sm:text-sm"
-                />
-              </div>
-              <div>
-                <label className="text-xs font-semibold">Content Type</label>
-                <select
-                  value={editing.type || "custom"}
-                  onChange={(e) =>
-                    setEditing({
-                      ...editing,
-                      type: e.target.value as CmsSeoRecord["type"],
-                    })
-                  }
-                  className="mt-1 w-full rounded-xl border border-[#1a2d1f]/15 bg-white px-3 py-1.5 text-xs sm:text-sm"
-                >
-                  <option value="page">page</option>
-                  <option value="post">post</option>
-                  <option value="category">category</option>
-                  <option value="tag">tag</option>
-                  <option value="custom">custom</option>
-                </select>
-              </div>
-              <div>
-                <label className="text-xs font-semibold">Robots Directive</label>
-                <select
-                  value={
-                    editing.robots?.includes("noindex")
-                      ? "noindex, nofollow"
-                      : "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
-                  }
-                  onChange={(e) => setEditing({ ...editing, robots: e.target.value })}
-                  className="mt-1 w-full rounded-xl border border-[#1a2d1f]/15 bg-white px-3 py-1.5 text-xs"
-                >
-                  <option value="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
-                    index, follow (Recommended)
-                  </option>
-                  <option value="noindex, nofollow">noindex, nofollow</option>
-                </select>
-              </div>
-            </div>
+        <div className="grid gap-2.5 sm:grid-cols-2">
+          <div>
+            <label className="text-xs font-semibold">
+              SEO Title * ({(editing.title || "").length} chars)
+            </label>
+            <input
+              type="text"
+              value={editing.title || ""}
+              onChange={(e) => setEditing({ ...editing, title: e.target.value })}
+              className="mt-1 w-full rounded-xl border border-[#1a2d1f]/15 px-3 py-1.5 text-sm"
+            />
+          </div>
+          <div>
+            <label className="text-xs font-semibold">Canonical URL</label>
+            <input
+              type="text"
+              value={editing.canonical || ""}
+              onChange={(e) => setEditing({ ...editing, canonical: e.target.value })}
+              placeholder="https://crownindianwindang.com.au/..."
+              className="mt-1 w-full rounded-xl border border-[#1a2d1f]/15 px-3 py-1.5 text-xs sm:text-sm"
+            />
+          </div>
+        </div>
 
+        <div>
+          <label className="text-xs font-semibold">
+            Meta Description ({(editing.description || "").length} chars)
+          </label>
+          <textarea
+            rows={2}
+            value={editing.description || ""}
+            onChange={(e) => setEditing({ ...editing, description: e.target.value })}
+            className="mt-1 w-full rounded-xl border border-[#1a2d1f]/15 px-3 py-1.5 text-xs"
+          />
+        </div>
+
+        {/* Always-Visible Local OG Image Upload & Open Graph Section */}
+        <div className="grid gap-3 rounded-xl border border-[#ff9c00]/30 bg-[#faf7f0] p-3 lg:grid-cols-2">
+          <SeoOgImageField
+            value={editing.ogImage || ""}
+            onChange={(url) => setEditing({ ...editing, ogImage: url })}
+            onNotify={onNotify}
+            label="SEO OG Image (Local Upload & Library)"
+            folder="seo"
+          />
+          <div className="space-y-2">
             <div>
-              <label className="text-xs font-semibold">
-                SEO Title * ({(editing.title || "").length} chars)
-              </label>
+              <label className="text-xs font-semibold">OG Title (optional override)</label>
               <input
                 type="text"
-                value={editing.title || ""}
-                onChange={(e) => setEditing({ ...editing, title: e.target.value })}
-                className="mt-1 w-full rounded-xl border border-[#1a2d1f]/15 px-3 py-1.5 text-sm"
+                value={editing.ogTitle || ""}
+                onChange={(e) => setEditing({ ...editing, ogTitle: e.target.value })}
+                className="mt-1 w-full rounded-xl border border-[#1a2d1f]/15 bg-white px-3 py-1.5 text-xs"
               />
             </div>
-
             <div>
-              <label className="text-xs font-semibold">
-                Meta Description ({(editing.description || "").length} chars)
-              </label>
+              <label className="text-xs font-semibold">OG Description</label>
               <textarea
                 rows={2}
-                value={editing.description || ""}
-                onChange={(e) => setEditing({ ...editing, description: e.target.value })}
-                className="mt-1 w-full rounded-xl border border-[#1a2d1f]/15 px-3 py-1.5 text-xs"
-              />
-            </div>
-
-            <div>
-              <label className="text-xs font-semibold">Canonical URL</label>
-              <input
-                type="text"
-                value={editing.canonical || ""}
-                onChange={(e) => setEditing({ ...editing, canonical: e.target.value })}
-                placeholder="https://crownindianwindang.com.au/..."
-                className="mt-1 w-full rounded-xl border border-[#1a2d1f]/15 px-3 py-1.5 text-xs"
+                value={editing.ogDescription || ""}
+                onChange={(e) => setEditing({ ...editing, ogDescription: e.target.value })}
+                className="mt-1 w-full rounded-xl border border-[#1a2d1f]/15 bg-white px-3 py-1.5 text-xs"
               />
             </div>
           </div>
-        )}
+        </div>
 
-        {editTab === "og" && (
-          <div className="space-y-2.5">
-            <div className="grid gap-3 lg:grid-cols-2">
-              <div className="space-y-2">
-                <div>
-                  <label className="text-xs font-semibold">OG Title (optional override)</label>
-                  <input
-                    type="text"
-                    value={editing.ogTitle || ""}
-                    onChange={(e) => setEditing({ ...editing, ogTitle: e.target.value })}
-                    className="mt-1 w-full rounded-xl border border-[#1a2d1f]/15 px-3 py-1.5 text-xs"
-                  />
-                </div>
-                <div>
-                  <label className="text-xs font-semibold">OG Description</label>
-                  <textarea
-                    rows={2}
-                    value={editing.ogDescription || ""}
-                    onChange={(e) => setEditing({ ...editing, ogDescription: e.target.value })}
-                    className="mt-1 w-full rounded-xl border border-[#1a2d1f]/15 px-3 py-1.5 text-xs"
-                  />
-                </div>
-              </div>
-
-              <SeoOgImageField
-                value={editing.ogImage || ""}
-                onChange={(url) => setEditing({ ...editing, ogImage: url })}
-                onNotify={onNotify}
-                label="SEO OG Image (Local Upload & Library)"
-              />
-            </div>
-
-            <div>
-              <label className="text-xs font-semibold">
-                Custom JSON-LD Schema (optional valid JSON array/object)
-              </label>
-              <textarea
-                rows={3}
-                value={editing.schemaJsonLd || ""}
-                onChange={(e) => setEditing({ ...editing, schemaJsonLd: e.target.value })}
-                placeholder='[{"@context":"https://schema.org","@type":"WebPage"}]'
-                className="mt-1 w-full rounded-xl border border-[#1a2d1f]/15 px-3 py-1.5 font-mono text-[11px]"
-              />
-            </div>
-          </div>
-        )}
+        <div>
+          <label className="text-xs font-semibold">
+            Custom JSON-LD Schema (optional valid JSON array/object)
+          </label>
+          <textarea
+            rows={2}
+            value={editing.schemaJsonLd || ""}
+            onChange={(e) => setEditing({ ...editing, schemaJsonLd: e.target.value })}
+            placeholder='[{"@context":"https://schema.org","@type":"WebPage"}]'
+            className="mt-1 w-full rounded-xl border border-[#1a2d1f]/15 px-3 py-1.5 font-mono text-[11px]"
+          />
+        </div>
 
         <div className="flex flex-wrap items-center justify-between gap-2 border-t border-[#1a2d1f]/10 pt-2.5">
           {!isNew && editing.originalRoute ? (
@@ -435,10 +407,7 @@ export function SeoManager({
                 </a>
                 <button
                   type="button"
-                  onClick={() => {
-                    setEditTab("meta");
-                    setEditing({ ...rec, originalRoute: rec.route });
-                  }}
+                  onClick={() => setEditing({ ...rec, originalRoute: rec.route })}
                   className="inline-flex items-center gap-1 rounded-full border border-[#1a2d1f]/15 px-3 py-1 text-xs font-semibold text-[#0f1f14] hover:border-[#ff9c00]"
                 >
                   <Edit3 className="h-3 w-3" />

@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import { getCmsMenu, getCmsPage } from "@/lib/cms-store";
-import { buildNextMetadata, getJsonLdForRoute } from "@/lib/site-data";
-import { JsonLd } from "@/components/JsonLd";
+import { buildNextMetadata } from "@/lib/site-data";
 import { DynamicPageFaqSection } from "@/components/DynamicPageFaqSection";
 import { MenuBrowser } from "@/components/MenuBrowser";
 import { PageHeroBanner } from "@/components/PageHeroBanner";
@@ -9,7 +8,7 @@ import { PageHeroBanner } from "@/components/PageHeroBanner";
 export const dynamic = "force-dynamic";
 
 export async function generateMetadata(): Promise<Metadata> {
-  const page = getCmsPage("our-menu");
+  const page = await getCmsPage("our-menu");
   return buildNextMetadata("/our-menu/", {
     title: page.seoTitle,
     description: page.seoDescription,
@@ -17,10 +16,11 @@ export async function generateMetadata(): Promise<Metadata> {
   });
 }
 
-export default function OurMenuPage() {
-  const page = getCmsPage("our-menu");
-  const menu = getCmsMenu();
-  const jsonLd = getJsonLdForRoute("/our-menu/");
+export default async function OurMenuPage() {
+  const [page, menu] = await Promise.all([
+    getCmsPage("our-menu"),
+    getCmsMenu(),
+  ]);
 
   const dealIds = new Set(["everday-value-meal-deals", "deals"]);
   const dealCategories = menu.categories.filter((c) => dealIds.has(c.id));
@@ -28,8 +28,6 @@ export default function OurMenuPage() {
 
   return (
     <>
-      <JsonLd items={jsonLd} />
-
       {/* Hero Banner matching screenshot */}
       <PageHeroBanner
         title={page.heading}

@@ -22,6 +22,7 @@ import {
 } from "lucide-react";
 import type { SiteSettings } from "@/lib/cms-types";
 import { Footer } from "./Footer";
+import { ChristmasHeaderGarland, ChristmasOverlay } from "./ChristmasEffect";
 
 function NavIcon({ name, className }: { name: string; className?: string }) {
   switch (name) {
@@ -136,7 +137,7 @@ export function SiteShell({
                 <Link
                   key={item.id}
                   href={item.href}
-                  className={`relative border-r border-[#D1D1D1] px-3.5 py-0.5 text-[14px] font-normal whitespace-nowrap transition-colors xl:px-4 ${
+                  className={`relative border-r border-[#D1D1D1] px-3.5 py-0.5 text-[14px] font-normal whitespace-nowrap transition-colors last:border-r-0 xl:px-4 ${
                     active
                       ? "text-black after:absolute after:inset-x-3.5 after:-bottom-1 after:h-0.5 after:bg-[#1A2D1F]"
                       : "text-black hover:text-[#FF9C00]"
@@ -146,14 +147,6 @@ export function SiteShell({
                 </Link>
               );
             })}
-            <a
-              href={settings.orderOnlineUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="px-3.5 py-0.5 text-[14px] font-normal whitespace-nowrap text-black transition-colors hover:text-[#FF9C00] xl:px-4"
-            >
-              Order Online
-            </a>
           </nav>
 
           {/* Right Pill Button + Sidebar Drawer Toggle */}
@@ -177,6 +170,7 @@ export function SiteShell({
             </button>
           </div>
         </div>
+        <ChristmasHeaderGarland active={settings.enableChristmasEffect !== false} />
       </header>
 
       {/* Slide-out Responsive Sidebar Drawer (mobile, tablet & desktop) */}
@@ -307,9 +301,11 @@ export function SiteShell({
       )}
 
       {/* Main Content */}
-      <main className="min-w-0 flex-1 pb-16 md:pb-0">{children}</main>
+      <main className="min-w-0 flex-1">{children}</main>
 
       <Footer settings={settings} />
+
+      {settings.enableChristmasEffect !== false && <ChristmasOverlay />}
 
       {/* Mobile Bottom Quick-Action Bar */}
       <nav

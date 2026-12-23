@@ -8,7 +8,7 @@ export async function GET() {
   if (!(await isAdminAuthenticated())) {
     return NextResponse.json({ error: "Unauthorized" }, { status: 401 });
   }
-  return NextResponse.json(getCmsSiteSettings());
+  return NextResponse.json(await getCmsSiteSettings());
 }
 
 export async function PUT(req: Request) {
@@ -16,7 +16,7 @@ export async function PUT(req: Request) {
     return NextResponse.json({ error: "Unauthorized" }, { status: 401 });
   }
   const body = (await req.json()) as SiteSettings;
-  saveCmsSiteSettings(body);
+  await saveCmsSiteSettings(body);
   revalidatePath("/", "layout");
   revalidatePath("/contact-us/");
   revalidatePath("/book-a-table/");

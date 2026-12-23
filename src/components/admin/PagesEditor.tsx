@@ -8,7 +8,6 @@ import {
   Save,
   Search,
   Trash2,
-  Upload,
   X,
 } from "lucide-react";
 import type { CmsPageContent } from "@/lib/cms-types";
@@ -184,17 +183,6 @@ export function PagesEditor({
     onNotify(`Deleted SEO page "/${slug}/".`);
   }
 
-  async function uploadHeroImage(file: File) {
-    const fd = new FormData();
-    fd.append("file", file);
-    const res = await fetch("/api/admin/upload/", { method: "POST", body: fd });
-    const data = (await res.json()) as { url?: string };
-    if (data.url && draft) {
-      setDraft({ ...draft, heroImage: data.url });
-      onNotify("Hero banner uploaded.");
-    }
-  }
-
   if (draft && editingSlug) {
     const isNew = editingSlug === "__NEW__";
     const isCore = !isNew && CORE_SLUGS.has(editingSlug);
@@ -314,39 +302,19 @@ export function PagesEditor({
               <div>
                 <label className="text-xs font-semibold text-[#0f1f14]">Subheading / Intro</label>
                 <textarea
-                  rows={2}
+                  rows={3}
                   value={draft.subheading}
                   onChange={(e) => setDraft({ ...draft, subheading: e.target.value })}
                   className="mt-1 w-full rounded-xl border border-[#1a2d1f]/15 px-3 py-1.5 text-xs"
                 />
               </div>
-              <div>
-                <label className="text-xs font-semibold text-[#0f1f14]">
-                  Hero Banner Image (Custom Pages)
-                </label>
-                <div className="mt-1 flex gap-2">
-                  <input
-                    type="text"
-                    value={draft.heroImage || ""}
-                    onChange={(e) => setDraft({ ...draft, heroImage: e.target.value })}
-                    placeholder="/wp-content/uploads/..."
-                    className="flex-1 rounded-xl border border-[#1a2d1f]/15 px-3 py-1.5 text-xs"
-                  />
-                  <label className="inline-flex cursor-pointer items-center gap-1 rounded-xl border border-[#1a2d1f]/20 px-3 py-1.5 text-xs font-medium hover:border-[#ff9c00]">
-                    <Upload className="h-3.5 w-3.5 text-[#ff9c00]" />
-                    Upload
-                    <input
-                      type="file"
-                      accept="image/*"
-                      className="hidden"
-                      onChange={(e) => {
-                        const f = e.target.files?.[0];
-                        if (f) void uploadHeroImage(f);
-                      }}
-                    />
-                  </label>
-                </div>
-              </div>
+              <SeoOgImageField
+                value={draft.heroImage || ""}
+                onChange={(url) => setDraft({ ...draft, heroImage: url })}
+                onNotify={onNotify}
+                label="Hero Banner Image (Local Upload & Library)"
+                folder="admin"
+              />
             </div>
 
             <div className="space-y-2 rounded-xl border border-[#ff9c00]/30 bg-[#faf7f0] p-3">

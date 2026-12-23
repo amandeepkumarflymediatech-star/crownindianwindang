@@ -7,13 +7,16 @@ import {
 } from "./cms-store";
 import { getCategories, SITE_URL } from "./site-data";
 
-export function generateLlmsTxt(): string {
-  const settings = getCmsSiteSettings();
-  const pages = Object.values(getCmsPages());
-  const menu = getCmsMenu();
-  const posts = getCmsPosts();
+export async function generateLlmsTxt(): Promise<string> {
+  const [settings, pagesMap, menu, posts, media] = await Promise.all([
+    getCmsSiteSettings(),
+    getCmsPages(),
+    getCmsMenu(),
+    getCmsPosts(),
+    getCmsMedia(),
+  ]);
+  const pages = Object.values(pagesMap);
   const categories = getCategories();
-  const media = getCmsMedia();
   const crawlers = settings.crawlers!;
 
   const totalDishes = menu.categories.reduce((sum, c) => sum + c.items.length, 0);

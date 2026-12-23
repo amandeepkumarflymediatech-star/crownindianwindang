@@ -10,8 +10,8 @@ export interface ServerTurnstileConfig extends PublicTurnstileConfig {
   secretKey: string;
 }
 
-export function getTurnstileConfig(): ServerTurnstileConfig {
-  const settings = getCmsSiteSettings();
+export async function getTurnstileConfig(): Promise<ServerTurnstileConfig> {
+  const settings = await getCmsSiteSettings();
   const cms = settings.turnstile;
 
   const siteKey =
@@ -37,8 +37,8 @@ export function getTurnstileConfig(): ServerTurnstileConfig {
   };
 }
 
-export function getPublicTurnstileConfig(): PublicTurnstileConfig {
-  const { enabled, siteKey, theme } = getTurnstileConfig();
+export async function getPublicTurnstileConfig(): Promise<PublicTurnstileConfig> {
+  const { enabled, siteKey, theme } = await getTurnstileConfig();
   return { enabled, siteKey, theme };
 }
 
@@ -46,7 +46,7 @@ export async function verifyTurnstileToken(
   token: string,
   remoteIp?: string
 ): Promise<{ ok: boolean; errorCodes?: string[] }> {
-  const { enabled, secretKey } = getTurnstileConfig();
+  const { enabled, secretKey } = await getTurnstileConfig();
   if (!enabled) {
     return { ok: true };
   }

@@ -1,5 +1,6 @@
 import { NextResponse } from "next/server";
 import { addCmsInquiry } from "@/lib/cms-store";
+import { sendInquiryEmails } from "@/lib/mailer";
 import {
   getPublicTurnstileConfig,
   getTurnstileConfig,
@@ -19,7 +20,7 @@ interface InquiryPayload {
 }
 
 export async function GET() {
-  return NextResponse.json(getPublicTurnstileConfig(), {
+  return NextResponse.json(await getPublicTurnstileConfig(), {
     headers: { "Cache-Control": "no-store, max-age=0" },
   });
 }
@@ -38,7 +39,7 @@ export async function POST(req: Request) {
       );
     }
 
-    const turnstile = getTurnstileConfig();
+    const turnstile = await getTurnstileConfig();
     if (turnstile.enabled) {
       const token = body.turnstileToken?.trim() || "";
       if (!token) {
@@ -67,14 +68,32 @@ export async function POST(req: Request) {
     }
 
     const formType = body.formType || "contact";
-    addCmsInquiry({
+    const cleanDate = body.date?.trim() || "";
+    const cleanMessage = body.message?.trim() || "";
+
+    await addCmsInquiry({
       formType,
       name,
       email,
       phone,
-      date: body.date?.trim() || "",
-      message: body.message?.trim() || "",
+      date: cleanDate,
+      message: cleanMessage,
     });
+
+    let emailSent = false;
+    try {
+      const mailResult = await sendInquiryEmails({
+        formType,
+        name,
+        email,
+        phone,
+        date: cleanDate,
+        message: cleanMessage,
+      });
+      emailSent = mailResult.sent;
+    } catch (mailErr) {
+      console.error("[api/inquiry] Nodemailer error:", mailErr);
+    }
 
     const webhookUrl = process.env.INQUIRY_WEBHOOK_URL;
     if (webhookUrl) {
@@ -86,8 +105,8 @@ export async function POST(req: Request) {
           name,
           email,
           phone,
-          date: body.date?.trim() || "",
-          message: body.message?.trim() || "",
+          date: cleanDate,
+          message: cleanMessage,
           submittedAt: new Date().toISOString(),
         }),
       });
@@ -95,6 +114,7 @@ export async function POST(req: Request) {
 
     return NextResponse.json({
       ok: true,
+      emailSent,
       message:
         formType === "book-a-table"
           ? "Thank you! Your table reservation request has been received. For immediate confirmation, please call 0242183242."

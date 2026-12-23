@@ -1,14 +1,13 @@
 import type { Metadata } from "next";
 import { getCmsPage } from "@/lib/cms-store";
-import { buildNextMetadata, getJsonLdForRoute } from "@/lib/site-data";
-import { JsonLd } from "@/components/JsonLd";
+import { buildNextMetadata } from "@/lib/site-data";
 import { DynamicPageFaqSection } from "@/components/DynamicPageFaqSection";
 import { PageHeroBanner } from "@/components/PageHeroBanner";
 
 export const dynamic = "force-dynamic";
 
 export async function generateMetadata(): Promise<Metadata> {
-  const page = getCmsPage("about-us");
+  const page = await getCmsPage("about-us");
   return buildNextMetadata("/about-us/", {
     title: page.seoTitle,
     description: page.seoDescription,
@@ -16,9 +15,8 @@ export async function generateMetadata(): Promise<Metadata> {
   });
 }
 
-export default function AboutUsPage() {
-  const page = getCmsPage("about-us");
-  const jsonLd = getJsonLdForRoute("/about-us/");
+export default async function AboutUsPage() {
+  const page = await getCmsPage("about-us");
 
   const s1 = page.sections[0];
   const s2 = page.sections[1];
@@ -31,8 +29,6 @@ export default function AboutUsPage() {
 
   return (
     <>
-      <JsonLd items={jsonLd} />
-
       {/* Section 1: Left-aligned Underlined ABOUT US Hero Banner */}
       <PageHeroBanner
         title={page.heading}
