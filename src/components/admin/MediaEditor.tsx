@@ -60,9 +60,9 @@ export function MediaEditor({
     const fd = new FormData();
     fd.append("file", file);
     const res = await fetch("/api/admin/upload/", { method: "POST", body: fd });
-    const data = (await res.json()) as { url?: string };
-    if (!data.url) {
-      onNotify("Upload failed.");
+    const data = (await res.json()) as { url?: string; error?: string };
+    if (!res.ok || !data.url) {
+      onNotify(data.error || "Upload failed.");
       return;
     }
     const item: CmsMediaCard = {

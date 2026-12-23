@@ -10,7 +10,7 @@ export function SeoOgImageField({
   value,
   onChange,
   onNotify,
-  label = "SEO OG Image (Local Upload)",
+  label = "SEO OG Image",
   folder = "seo",
 }: {
   value: string;
@@ -39,7 +39,11 @@ export function SeoOgImageField({
         return;
       }
       onChange(data.url);
-      onNotify("Image uploaded locally.");
+      onNotify(
+        (data as { storage?: string }).storage === "sftp"
+          ? "Image uploaded to WHM storage."
+          : "Image uploaded."
+      );
     } finally {
       setUploading(false);
     }
@@ -152,7 +156,7 @@ export function SeoOgImageField({
               className="inline-flex items-center gap-1 rounded-full border border-[#1a2d1f]/20 bg-[#faf7f0] px-3 py-1 text-[11px] font-semibold text-[#0f1f14] hover:border-[#ff9c00]"
             >
               <FolderOpen className="h-3 w-3 text-[#ff9c00]" />
-              Local Library
+              Media Library
             </button>
           </div>
         </div>
@@ -165,10 +169,10 @@ export function SeoOgImageField({
             <div className="flex items-center justify-between">
               <div>
                 <h3 className="font-serif-heading text-lg text-[#0f1f14]">
-                  Select Local SEO OG Image ({libraryImages.length})
+                  Select Image ({libraryImages.length})
                 </h3>
                 <p className="text-[11px] text-[#525c55]">
-                  Click any local image from `/wp-content/uploads/` or upload a new file.
+                  Click any image from your media library or upload a new file.
                 </p>
               </div>
               <button

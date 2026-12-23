@@ -101,7 +101,11 @@ export function toLocalAsset(rawUrl?: string | null): string {
     url = "https://" + spMatch[1];
   }
   if (url.startsWith(SITE_URL + "/wp-content/")) {
-    return url.slice(SITE_URL.length);
+    url = url.slice(SITE_URL.length);
+  }
+  const cdnBase = process.env.ASSET_CDN_BASE_URL?.trim().replace(/\/+$/, "");
+  if (cdnBase && url.startsWith("/wp-content/")) {
+    return `${cdnBase}${url}`;
   }
   if (url.startsWith("/wp-content/")) {
     return url;

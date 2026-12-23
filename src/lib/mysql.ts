@@ -1,4 +1,4 @@
-import mysql, { type Pool } from "mysql2/promise";
+import mysql, { type Pool, type SslOptions } from "mysql2/promise";
 
 export interface MysqlConnectionConfig {
   host: string;
@@ -6,6 +6,8 @@ export interface MysqlConnectionConfig {
   user: string;
   password: string;
   database: string;
+  ssl?: SslOptions;
+  connectTimeout: number;
 }
 
 declare global {
@@ -15,17 +17,38 @@ declare global {
   var __crownMysqlLastError: string | undefined;
 }
 
+function resolveSslConfig(urlSslParam?: string | null): SslOptions | undefined {
+  const envSsl = (process.env.MYSQL_SSL || urlSslParam || "").trim().toLowerCase();
+  if (!envSsl || envSsl === "false" || envSsl === "0" || envSsl === "disable" || envSsl === "disabled") {
+    return undefined;
+  }
+  const rejectUnauthorized =
+    envSsl === "insecure" ||
+    envSsl === "skip-verify" ||
+    process.env.MYSQL_SSL_REJECT_UNAUTHORIZED === "false"
+      ? false
+      : true;
+  return { rejectUnauthorized };
+}
+
 export function getMysqlConfig(): MysqlConnectionConfig {
+  const timeout = Number(process.env.MYSQL_CONNECT_TIMEOUT || "10000") || 10000;
   const urlStr = process.env.DATABASE_URL?.trim();
   if (urlStr && urlStr.startsWith("mysql://")) {
     try {
       const parsed = new URL(urlStr);
+      const sslParam =
+        parsed.searchParams.get("ssl") ||
+        parsed.searchParams.get("ssl-mode") ||
+        parsed.searchParams.get("sslmode");
       return {
         host: parsed.hostname || "127.0.0.1",
         port: Number(parsed.port || "3306"),
         user: decodeURIComponent(parsed.username || "root"),
         password: decodeURIComponent(parsed.password || ""),
         database: parsed.pathname.replace(/^\/+/, "") || "crown_indian_windang",
+        ssl: resolveSslConfig(sslParam),
+        connectTimeout: timeout,
       };
     } catch {
       // Fallback to discrete MYSQL_* vars below
@@ -38,6 +61,8 @@ export function getMysqlConfig(): MysqlConnectionConfig {
     user: process.env.MYSQL_USER?.trim() || "root",
     password: process.env.MYSQL_PASSWORD ?? "",
     database: process.env.MYSQL_DATABASE?.trim() || "crown_indian_windang",
+    ssl: resolveSslConfig(),
+    connectTimeout: timeout,
   };
 }
 
@@ -123,6 +148,23 @@ const CREATE_TABLES_SQL = [
   ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci`,
 ];
 
+function createConfiguredPool(cfg: MysqlConnectionConfig): Pool {
+  return mysql.createPool({
+    host: cfg.host,
+    port: cfg.port,
+    user: cfg.user,
+    password: cfg.password,
+    database: cfg.database,
+    ssl: cfg.ssl,
+    waitForConnections: true,
+    connectionLimit: 10,
+    queueLimit: 0,
+    connectTimeout: cfg.connectTimeout,
+    enableKeepAlive: true,
+    keepAliveInitialDelay: 10000,
+  });
+}
+
 async function initMysqlSchema(): Promise<boolean> {
   if (process.env.MYSQL_ENABLED === "false") {
     globalThis.__crownMysqlLastError = "Disabled via MYSQL_ENABLED=false";
@@ -131,31 +173,38 @@ async function initMysqlSchema(): Promise<boolean> {
 
   const cfg = getMysqlConfig();
   try {
-    // Ensure database exists first
-    const bootstrap = await mysql.createConnection({
-      host: cfg.host,
-      port: cfg.port,
-      user: cfg.user,
-      password: cfg.password,
-      connectTimeout: 3000,
-    });
-    await bootstrap.query(
-      `CREATE DATABASE IF NOT EXISTS \`${cfg.database.replace(/`/g, "")}\` CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci`
-    );
-    await bootstrap.end();
-
     if (!globalThis.__crownMysqlPool) {
-      globalThis.__crownMysqlPool = mysql.createPool({
-        host: cfg.host,
-        port: cfg.port,
-        user: cfg.user,
-        password: cfg.password,
-        database: cfg.database,
-        waitForConnections: true,
-        connectionLimit: 10,
-        queueLimit: 0,
-        connectTimeout: 3000,
-      });
+      globalThis.__crownMysqlPool = createConfiguredPool(cfg);
+    }
+
+    try {
+      await globalThis.__crownMysqlPool.query("SELECT 1");
+    } catch (connErr) {
+      const code = (connErr as { code?: string; errno?: number })?.code;
+      const errno = (connErr as { errno?: number })?.errno;
+      // Only try CREATE DATABASE if the database does not exist yet (local dev).
+      // WHM/cPanel databases are pre-created and DB users rarely have CREATE DATABASE privileges.
+      if (code === "ER_BAD_DB_ERROR" || errno === 1049) {
+        await globalThis.__crownMysqlPool.end().catch(() => {});
+        globalThis.__crownMysqlPool = undefined;
+
+        const bootstrap = await mysql.createConnection({
+          host: cfg.host,
+          port: cfg.port,
+          user: cfg.user,
+          password: cfg.password,
+          ssl: cfg.ssl,
+          connectTimeout: cfg.connectTimeout,
+        });
+        await bootstrap.query(
+          `CREATE DATABASE IF NOT EXISTS \`${cfg.database.replace(/`/g, "")}\` CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci`
+        );
+        await bootstrap.end();
+
+        globalThis.__crownMysqlPool = createConfiguredPool(cfg);
+      } else {
+        throw connErr;
+      }
     }
 
     for (const stmt of CREATE_TABLES_SQL) {
@@ -170,6 +219,10 @@ async function initMysqlSchema(): Promise<boolean> {
     globalThis.__crownMysqlReady = false;
     globalThis.__crownMysqlLastError = msg;
     globalThis.__crownMysqlInitPromise = undefined;
+    if (globalThis.__crownMysqlPool) {
+      await globalThis.__crownMysqlPool.end().catch(() => {});
+      globalThis.__crownMysqlPool = undefined;
+    }
     return false;
   }
 }

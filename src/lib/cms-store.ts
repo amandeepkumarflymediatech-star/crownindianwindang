@@ -39,20 +39,31 @@ function ensureCmsDir() {
 }
 
 function readJsonFallback<T>(filename: string, seedFn: () => T): T {
-  ensureCmsDir();
   const fullPath = path.join(CMS_DIR, filename);
   if (!fs.existsSync(fullPath)) {
     const initial = seedFn();
-    fs.writeFileSync(fullPath, JSON.stringify(initial, null, 2), "utf8");
+    try {
+      ensureCmsDir();
+      fs.writeFileSync(fullPath, JSON.stringify(initial, null, 2), "utf8");
+    } catch {
+      // Ignore write failures on read-only filesystems (e.g. serverless with external MySQL)
+    }
     return initial;
   }
   return JSON.parse(fs.readFileSync(fullPath, "utf8")) as T;
 }
 
 function writeJsonFallback<T>(filename: string, data: T): void {
-  ensureCmsDir();
-  const fullPath = path.join(CMS_DIR, filename);
-  fs.writeFileSync(fullPath, JSON.stringify(data, null, 2), "utf8");
+  try {
+    ensureCmsDir();
+    const fullPath = path.join(CMS_DIR, filename);
+    fs.writeFileSync(fullPath, JSON.stringify(data, null, 2), "utf8");
+  } catch (err) {
+    // Allow read-only filesystems when MySQL is the primary persistence backend
+    if (!globalThis.__crownMysqlReady) {
+      throw err;
+    }
+  }
 }
 
 export const DEFAULT_TURNSTILE_SETTINGS: TurnstileSettings = {

@@ -72,6 +72,7 @@ export function AdminDashboard({
   initialInquiries,
   initialSeo,
   mysqlStatus,
+  storageStatus,
 }: {
   initialSite: SiteSettings;
   initialPages: Record<string, CmsPageContent>;
@@ -81,6 +82,14 @@ export function AdminDashboard({
   initialInquiries: CmsInquiry[];
   initialSeo: CmsSeoRecord[];
   mysqlStatus?: { connected: boolean; database: string; host: string; error?: string };
+  storageStatus?: {
+    mode: "sftp" | "local";
+    connected: boolean;
+    host?: string;
+    remoteDir?: string;
+    publicBaseUrl?: string;
+    error?: string;
+  };
 }) {
   const [tab, setTab] = useState<AdminTab>("overview");
   const [siteSubTab, setSiteSubTab] = useState<"details" | "sidebar" | "nav" | "captcha">(
@@ -296,7 +305,30 @@ export function AdminDashboard({
               >
                 {mysqlStatus.connected
                   ? `MySQL: ${mysqlStatus.database}`
-                  : "MySQL: Set Password in .env.local"}
+                  : "MySQL: Fallback JSON"}
+              </span>
+            )}
+            {storageStatus && (
+              <span
+                title={
+                  storageStatus.error ||
+                  (storageStatus.mode === "sftp"
+                    ? `${storageStatus.host}:${storageStatus.remoteDir} → ${storageStatus.publicBaseUrl}`
+                    : "Local public/wp-content/uploads/")
+                }
+                className={`hidden rounded-full px-3 py-1 text-[11px] font-semibold sm:inline-block ${
+                  storageStatus.mode === "sftp"
+                    ? storageStatus.connected
+                      ? "bg-emerald-50 text-emerald-800 border border-emerald-200"
+                      : "bg-red-50 text-red-800 border border-red-200"
+                    : "bg-slate-100 text-slate-700 border border-slate-200"
+                }`}
+              >
+                {storageStatus.mode === "sftp"
+                  ? storageStatus.connected
+                    ? `Storage: WHM SFTP`
+                    : `Storage: SFTP Error`
+                  : "Storage: Local"}
               </span>
             )}
             {toast && (
