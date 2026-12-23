@@ -256,10 +256,11 @@ export default async function HomePage() {
 
       {/* Section 4: Textured Background fg.png - IDEAL CHOICE FOR ALL OCCASIONS! */}
       <section
-        className="bg-white bg-cover bg-center py-14 sm:py-16"
+        className="relative overflow-hidden bg-white bg-cover bg-center py-14 sm:py-16"
         style={{ backgroundImage: "url(/wp-content/uploads/2025/09/fg.png)" }}
       >
-        <div className="mx-auto max-w-[1140px] px-4">
+        <div className="absolute inset-0 bg-white/98" aria-hidden="true" />
+        <div className="relative mx-auto max-w-[1140px] px-4">
           <div className="mx-auto max-w-2xl text-center">
             <h2 className="font-display text-2xl tracking-wide text-[#1A2D1F] uppercase sm:text-3xl">
               IDEAL CHOICE FOR ALL OCCASIONS!
