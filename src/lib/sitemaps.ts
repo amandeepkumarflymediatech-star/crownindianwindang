@@ -1,13 +1,10 @@
 import {
-  getCmsMedia,
-  getCmsMenu,
   getCmsPages,
   getCmsPosts,
   getCmsSeoMap,
   getCmsSiteSettings,
 } from "./cms-store";
-import { FEATURED_TRADITIONAL_DISHES, HERO_BANNERS, OCCASION_MENU_TABS } from "./home-data";
-import { getCategories, getSiteUrl, getTags, toLocalAsset } from "./site-data";
+import { getCategories, getSiteUrl, getTags } from "./site-data";
 
 const LIVE_PAGE_LASTMOD: Record<string, string> = {
   "/": "2026-12-11T11:21:30+00:00",
@@ -64,51 +61,19 @@ function maxIsoDate(dates: Array<string | undefined | null>, fallback?: string):
   return best || formatIsoUtc();
 }
 
-function toAbsoluteSiteUrl(raw?: string | null, siteUrl = getSiteUrl()): string {
-  if (!raw) return "";
-  const cleaned = toLocalAsset(raw).trim();
-  if (!cleaned) return "";
-  if (/^https?:\/\//i.test(cleaned)) return cleaned;
-  return `${siteUrl}${cleaned.startsWith("/") ? "" : "/"}${cleaned}`;
-}
-
-function extractImagesFromHtml(html?: string | null, siteUrl = getSiteUrl()): string[] {
-  if (!html) return [];
-  const urls: string[] = [];
-  const regex = /<img[^>]+src=["']([^"']+)["']/gi;
-  let match: RegExpExecArray | null;
-  while ((match = regex.exec(html)) !== null) {
-    const abs = toAbsoluteSiteUrl(match[1], siteUrl);
-    if (abs) urls.push(abs);
-  }
-  return urls;
-}
-
 function extractSchemaModified(schemaJsonLd?: string): string | undefined {
   if (!schemaJsonLd) return undefined;
   const m = schemaJsonLd.match(/"dateModified"\s*:\s*"([^"]+)"/);
   return m?.[1];
 }
 
-function dedupeUrls(urls: string[]): string[] {
-  const seen = new Set<string>();
-  const result: string[] = [];
-  for (const u of urls) {
-    if (!u || seen.has(u)) continue;
-    seen.add(u);
-    result.push(u);
-  }
-  return result;
-}
-
 const URLSET_HEADER = `<?xml version="1.0" encoding="UTF-8"?>
 <?xml-stylesheet type="text/xsl" href="/sitemap.xsl"?>
-<urlset xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9 http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd http://www.google.com/schemas/sitemap-image/1.1 http://www.google.com/schemas/sitemap-image/1.1/sitemap-image.xsd" xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">`;
+<urlset xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9 http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd" xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">`;
 
 interface SitemapUrlEntry {
   loc: string;
   lastmod?: string;
-  images?: string[];
 }
 
 function renderUrlset(entries: SitemapUrlEntry[]): string {
@@ -116,9 +81,6 @@ function renderUrlset(entries: SitemapUrlEntry[]): string {
     const lines = [`\t<url>`, `\t\t<loc>${escapeXml(entry.loc)}</loc>`];
     if (entry.lastmod) {
       lines.push(`\t\t<lastmod>${escapeXml(entry.lastmod)}</lastmod>`);
-    }
-    for (const img of entry.images || []) {
-      lines.push(`\t\t<image:image>`, `\t\t\t<image:loc>${escapeXml(img)}</image:loc>`, `\t\t</image:image>`);
     }
     lines.push(`\t</url>`);
     return lines.join("\n");
@@ -132,12 +94,7 @@ ${rows.join("\n")}
 }
 
 async function buildPageEntries(siteUrl = getSiteUrl()): Promise<SitemapUrlEntry[]> {
-  const [pagesMap, seoMap, menu, media] = await Promise.all([
-    getCmsPages(),
-    getCmsSeoMap(),
-    getCmsMenu(),
-    getCmsMedia(),
-  ]);
+  const [pagesMap, seoMap] = await Promise.all([getCmsPages(), getCmsSeoMap()]);
 
   const pageOrder = [
     "home",
@@ -168,64 +125,19 @@ async function buildPageEntries(siteUrl = getSiteUrl()): Promise<SitemapUrlEntry
       LIVE_PAGE_LASTMOD[route],
     ]);
 
-    const imgs: string[] = [];
-    if (page.ogImage) imgs.push(toAbsoluteSiteUrl(page.ogImage, siteUrl));
-    if (seoRecord?.ogImage) imgs.push(toAbsoluteSiteUrl(seoRecord.ogImage, siteUrl));
-
-    if (route === "/") {
-      for (const b of page.heroBanners || HERO_BANNERS) {
-        if (b.src) imgs.push(toAbsoluteSiteUrl(b.src, siteUrl));
-      }
-      for (const card of FEATURED_TRADITIONAL_DISHES) {
-        if (card.image) imgs.push(toAbsoluteSiteUrl(card.image, siteUrl));
-      }
-      for (const tab of OCCASION_MENU_TABS) {
-        for (const item of tab.items) {
-          if (item.image) imgs.push(toAbsoluteSiteUrl(item.image, siteUrl));
-        }
-      }
-      for (const g of media.gallery.slice(0, 6)) {
-        if (g.image) imgs.push(toAbsoluteSiteUrl(g.image, siteUrl));
-      }
-    } else if (route === "/our-menu/") {
-      for (const cat of menu.categories) {
-        for (const item of cat.items) {
-          if (item.image) imgs.push(toAbsoluteSiteUrl(item.image, siteUrl));
-        }
-      }
-    } else if (route === "/offer/") {
-      for (const o of media.offers.filter((item) => item.active !== false)) {
-        if (o.image) imgs.push(toAbsoluteSiteUrl(o.image, siteUrl));
-      }
-    } else if (route === "/gallery/") {
-      for (const g of media.gallery) {
-        if (g.image) imgs.push(toAbsoluteSiteUrl(g.image, siteUrl));
-      }
-    } else if (page.heroImage) {
-      imgs.push(toAbsoluteSiteUrl(page.heroImage, siteUrl));
-    }
-
     return {
       loc: `${siteUrl}${route}`,
       lastmod,
-      images: dedupeUrls(imgs),
     };
   });
 }
 
 async function buildPostEntries(siteUrl = getSiteUrl()): Promise<SitemapUrlEntry[]> {
   const posts = await getCmsPosts();
-  return posts.map((post) => {
-    const imgs = dedupeUrls([
-      ...(post.featuredImage ? [toAbsoluteSiteUrl(post.featuredImage, siteUrl)] : []),
-      ...extractImagesFromHtml(post.contentHtml, siteUrl),
-    ]);
-    return {
-      loc: `${siteUrl}/${post.slug}/`,
-      lastmod: formatIsoUtc(post.modified || post.date),
-      images: imgs,
-    };
-  });
+  return posts.map((post) => ({
+    loc: `${siteUrl}/${post.slug}/`,
+    lastmod: formatIsoUtc(post.modified || post.date),
+  }));
 }
 
 async function buildCategoryEntries(siteUrl = getSiteUrl()): Promise<SitemapUrlEntry[]> {
@@ -350,7 +262,6 @@ export function generateSitemapXsl(): string {
   return `<?xml version="1.0" encoding="UTF-8"?>
 <xsl:stylesheet version="2.0"
   xmlns:html="http://www.w3.org/TR/REC-html40"
-  xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
   xmlns:sitemap="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xsl="http://www.w3.org/1999/XSL/Transform">
   <xsl:output method="html" version="1.0" encoding="UTF-8" indent="yes"/>
@@ -373,7 +284,6 @@ export function generateSitemapXsl(): string {
           tr:hover td { background: #fffaf0; }
           a { color: #1a2d1f; text-decoration: none; }
           a:hover { color: #ff9c00; text-decoration: underline; }
-          .badge { display: inline-block; background: #ff9c00; color: #0f1f14; font-weight: 700; font-size: 11px; padding: 2px 8px; border-radius: 999px; }
         </style>
       </head>
       <body>
@@ -414,7 +324,6 @@ export function generateSitemapXsl(): string {
               <thead>
                 <tr>
                   <th>URL</th>
-                  <th>Images</th>
                   <th>Last Modified</th>
                 </tr>
               </thead>
@@ -424,11 +333,6 @@ export function generateSitemapXsl(): string {
                     <td>
                       <xsl:variable name="itemURL"><xsl:value-of select="sitemap:loc"/></xsl:variable>
                       <a href="{$itemURL}"><xsl:value-of select="sitemap:loc"/></a>
-                    </td>
-                    <td>
-                      <xsl:if test="count(image:image) &gt; 0">
-                        <span class="badge"><xsl:value-of select="count(image:image)"/></span>
-                      </xsl:if>
                     </td>
                     <td><xsl:value-of select="sitemap:lastmod"/></td>
                   </tr>
