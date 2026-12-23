@@ -58,16 +58,21 @@ export function SiteShell({
 }) {
   const pathname = usePathname();
   const [drawerOpen, setDrawerOpen] = useState(false);
+  const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
 
   const isAdmin = pathname.startsWith("/admin");
 
   useEffect(() => {
     setDrawerOpen(false);
+    setMobileMenuOpen(false);
   }, [pathname]);
 
   useEffect(() => {
     function onKeyDown(e: KeyboardEvent) {
-      if (e.key === "Escape") setDrawerOpen(false);
+      if (e.key === "Escape") {
+        setDrawerOpen(false);
+        setMobileMenuOpen(false);
+      }
     }
     window.addEventListener("keydown", onKeyDown);
     return () => window.removeEventListener("keydown", onKeyDown);
@@ -94,14 +99,14 @@ export function SiteShell({
 
   return (
     <div className="flex min-h-screen flex-col bg-white">
-      {/* Top Saffron Bar (#FF9C00) */}
-      <div className="hidden bg-[#FF9C00] text-black lg:block">
-        <div className="mx-auto flex max-w-7xl items-center justify-between px-6 py-1 font-nav text-[13px]">
-          <div>
+      {/* Top Saffron Bar (#FF9C00) — Desktop >= 1025px matching live Elementor */}
+      <div className="hidden bg-[#FF9C00] text-black min-[1025px]:block">
+        <div className="mx-auto flex max-w-[1400px] items-center justify-between px-5 py-1 font-nav text-[13px] xl:px-6">
+          <div className="whitespace-nowrap">
             <strong>Monday to Sunday</strong> &nbsp;&nbsp;04:00 PM 09:00 PM
           </div>
-          <div className="flex items-center gap-1.5">
-            <MapPin className="h-3.5 w-3.5 text-[#1A2D1F]" />
+          <div className="flex items-center gap-1.5 whitespace-nowrap">
+            <MapPin className="h-3.5 w-3.5 shrink-0 text-[#1A2D1F]" />
             <span>{settings.address}</span>
           </div>
         </div>
@@ -109,37 +114,30 @@ export function SiteShell({
 
       {/* Main White Header Navbar */}
       <header className="sticky top-0 z-40 border-b border-[#FF9C00]/35 bg-white">
-        <div className="mx-auto flex max-w-7xl items-center justify-between gap-3 px-4 py-1.5 sm:px-6">
-          {/* Logo on Left (clean, no extra desktop button cluttering logo) */}
-          <div className="flex items-center gap-2">
-            <button
-              type="button"
-              onClick={() => setDrawerOpen(true)}
-              aria-label="Open navigation menu"
-              className="inline-flex items-center justify-center rounded-lg border border-[#1A2D1F]/20 p-2 text-[#1A2D1F] transition hover:border-[#FF9C00] lg:hidden"
-            >
-              <Menu className="h-5 w-5" />
-            </button>
-            <Link href="/" className="shrink-0">
-              <img
-                src={settings.logoDark}
-                alt={settings.brandName}
-                className="h-12 w-auto object-contain sm:h-16"
-              />
-            </Link>
-          </div>
+        <div className="mx-auto flex max-w-[1400px] items-center justify-between gap-2 px-5 py-2 md:px-7 min-[1025px]:px-5 min-[1025px]:py-1.5 xl:gap-4 xl:px-6">
+          {/* Logo on Left (responsive sizing for mobile, iPad, and desktop) */}
+          <Link href="/" className="shrink-0" onClick={() => setMobileMenuOpen(false)}>
+            <img
+              src={settings.logoDark}
+              alt={settings.brandName}
+              className="h-14 w-auto object-contain md:h-16 min-[1025px]:h-14 xl:h-16"
+            />
+          </Link>
 
-          {/* Center Horizontal Nav Links with subtle dividers matching live site */}
-          <nav aria-label="Main navigation" className="hidden items-center lg:flex">
+          {/* Center Horizontal Nav Links with subtle dividers matching live site (Desktop >= 1025px) */}
+          <nav
+            aria-label="Main navigation"
+            className="hidden min-w-0 items-center justify-center min-[1025px]:flex"
+          >
             {fullDesktopNav.map((item) => {
               const active = isActive(item.href);
               return (
                 <Link
                   key={item.id}
                   href={item.href}
-                  className={`relative border-r border-[#D1D1D1] px-3.5 py-0.5 text-[14px] font-normal whitespace-nowrap transition-colors last:border-r-0 xl:px-4 ${
+                  className={`relative border-r border-[#D1D1D1] px-2.5 py-0.5 text-[13px] font-normal whitespace-nowrap transition-colors last:border-r-0 min-[1180px]:px-3.5 min-[1180px]:text-[14px] 2xl:px-4 ${
                     active
-                      ? "text-black after:absolute after:inset-x-3.5 after:-bottom-1 after:h-0.5 after:bg-[#1A2D1F]"
+                      ? "text-black after:absolute after:inset-x-2.5 after:-bottom-1 after:h-0.5 after:bg-[#1A2D1F] min-[1180px]:after:inset-x-3.5"
                       : "text-black hover:text-[#FF9C00]"
                   }`}
                 >
@@ -149,13 +147,23 @@ export function SiteShell({
             })}
           </nav>
 
-          {/* Right Pill Button + Sidebar Drawer Toggle */}
-          <div className="flex items-center gap-2">
+          {/* Right Pill Button + Quick Sidebar (Desktop >= 1025px) & Elementor Burger Toggle (Mobile + iPad <= 1024px) */}
+          <div className="ml-auto flex shrink-0 items-center gap-2 min-[1025px]:ml-0">
+            <button
+              type="button"
+              onClick={() => setMobileMenuOpen((prev) => !prev)}
+              aria-label={mobileMenuOpen ? "Close navigation menu" : "Open navigation menu"}
+              aria-expanded={mobileMenuOpen}
+              className="inline-flex items-center justify-center rounded-[3px] bg-black/5 p-2 text-black transition hover:text-[#FF9C00] min-[1025px]:hidden"
+            >
+              {mobileMenuOpen ? <X className="h-7 w-7" /> : <Menu className="h-7 w-7" />}
+            </button>
+
             <a
               href={settings.orderOnlineUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="rounded-full border border-[#FF9C00] bg-[#1A2D1F] px-5 py-2 text-xs font-normal whitespace-nowrap text-white transition hover:border-black hover:bg-black sm:px-7 sm:py-2.5 sm:text-[15px]"
+              className="hidden rounded-full border border-[#FF9C00] bg-[#1A2D1F] px-5 py-2 text-[14px] font-normal whitespace-nowrap text-white transition hover:border-black hover:bg-black min-[1025px]:inline-flex xl:px-7 xl:py-2.5 xl:text-[15px]"
             >
               Order Online
             </a>
@@ -164,13 +172,49 @@ export function SiteShell({
               onClick={() => setDrawerOpen(true)}
               aria-label="Open sidebar"
               title="Quick Sidebar"
-              className="hidden items-center justify-center rounded-full border border-[#1A2D1F]/20 p-2 text-[#1A2D1F] transition hover:border-[#FF9C00] hover:text-[#FF9C00] lg:inline-flex"
+              className="hidden items-center justify-center rounded-full border border-[#1A2D1F]/20 p-2 text-[#1A2D1F] transition hover:border-[#FF9C00] hover:text-[#FF9C00] min-[1025px]:inline-flex"
             >
               <PanelLeft className="h-4 w-4" />
             </button>
           </div>
         </div>
         <ChristmasHeaderGarland active={settings.enableChristmasEffect !== false} />
+
+        {/* Full-Width Centered White Dropdown Menu on Mobile & iPad (<= 1024px) matching live Elementor menu */}
+        {mobileMenuOpen && (
+          <>
+            <div
+              className="fixed inset-0 -z-10 bg-black/25 min-[1025px]:hidden"
+              onClick={() => setMobileMenuOpen(false)}
+              aria-hidden="true"
+            />
+            <nav
+              aria-label="Mobile and tablet navigation"
+              className="absolute inset-x-0 top-full z-50 max-h-[calc(100vh-80px)] overflow-y-auto border-t border-[#FF9C00]/35 bg-white shadow-xl min-[1025px]:hidden"
+            >
+              <ul className="flex flex-col">
+                {fullDesktopNav.map((item) => {
+                  const active = isActive(item.href);
+                  return (
+                    <li key={item.id}>
+                      <Link
+                        href={item.href}
+                        onClick={() => setMobileMenuOpen(false)}
+                        className={`flex w-full items-center justify-center px-5 py-3 text-center text-[15px] font-normal leading-[28px] transition-colors ${
+                          active
+                            ? "bg-[#1A2D1F] text-[#FF9C00]"
+                            : "bg-white text-black hover:bg-[#1A2D1F] hover:text-[#FF9C00]"
+                        }`}
+                      >
+                        {item.label}
+                      </Link>
+                    </li>
+                  );
+                })}
+              </ul>
+            </nav>
+          </>
+        )}
       </header>
 
       {/* Slide-out Responsive Sidebar Drawer (mobile, tablet & desktop) */}
@@ -306,56 +350,6 @@ export function SiteShell({
       <Footer settings={settings} />
 
       {settings.enableChristmasEffect !== false && <ChristmasOverlay />}
-
-      {/* Mobile Bottom Quick-Action Bar */}
-      <nav
-        aria-label="Mobile quick actions"
-        className="fixed inset-x-0 bottom-0 z-40 grid grid-cols-5 border-t border-white/10 bg-[#1A2D1F]/95 px-1 py-1.5 text-[11px] font-medium text-white backdrop-blur md:hidden"
-      >
-        <Link
-          href="/"
-          className={`flex flex-col items-center gap-0.5 rounded-lg py-1 ${
-            pathname === "/" ? "text-[#FF9C00]" : "text-white/80"
-          }`}
-        >
-          <Home className="h-4 w-4" />
-          <span>Home</span>
-        </Link>
-        <Link
-          href="/our-menu/"
-          className={`flex flex-col items-center gap-0.5 rounded-lg py-1 ${
-            pathname.startsWith("/our-menu") ? "text-[#FF9C00]" : "text-white/80"
-          }`}
-        >
-          <Utensils className="h-4 w-4" />
-          <span>Menu</span>
-        </Link>
-        <Link
-          href="/book-a-table/"
-          className={`flex flex-col items-center gap-0.5 rounded-lg py-1 ${
-            pathname.startsWith("/book-a-table") ? "text-[#FF9C00]" : "text-white/80"
-          }`}
-        >
-          <Calendar className="h-4 w-4" />
-          <span>Book</span>
-        </Link>
-        <a
-          href={settings.orderOnlineUrl}
-          target="_blank"
-          rel="noopener noreferrer"
-          className="flex flex-col items-center gap-0.5 rounded-lg py-1 text-[#FF9C00]"
-        >
-          <Sparkles className="h-4 w-4" />
-          <span>Order</span>
-        </a>
-        <a
-          href={`tel:${settings.phone}`}
-          className="flex flex-col items-center gap-0.5 rounded-lg py-1 text-white/80"
-        >
-          <Phone className="h-4 w-4" />
-          <span>Call</span>
-        </a>
-      </nav>
     </div>
   );
 }

@@ -33,7 +33,7 @@ export function Footer({ settings }: { settings: SiteSettings }) {
     >
       <div className="absolute inset-0 bg-[#1A2D1F]/85" />
 
-      <div className="relative mx-auto grid max-w-7xl gap-10 px-4 py-14 sm:px-6 md:grid-cols-2 lg:grid-cols-4">
+      <div className="relative mx-auto grid max-w-[1400px] grid-cols-1 gap-8 px-5 py-12 sm:px-8 md:grid-cols-2 md:gap-10 min-[1025px]:grid-cols-[1.25fr_0.75fr_1.05fr_1.15fr] min-[1025px]:gap-7 xl:gap-10 xl:px-6 xl:py-14">
         {/* Column 1: Logo + Description + Socials + Google Map (exact screenshot layout) */}
         <div>
           <Link href="/" className="inline-block">
@@ -85,26 +85,26 @@ export function Footer({ settings }: { settings: SiteSettings }) {
           </div>
 
           {settings.googleMapEmbedUrl && (
-            <div className="mt-5 overflow-hidden rounded-lg border border-white/25 shadow-md">
+            <div className="mt-5 max-w-sm overflow-hidden rounded-lg border border-white/25 shadow-md md:max-w-none">
               <iframe
                 title="Crown Indian Cuisine Windang Map"
                 src={settings.googleMapEmbedUrl}
                 width="100%"
-                height="150"
+                height="160"
                 loading="lazy"
                 referrerPolicy="no-referrer-when-downgrade"
-                className="border-0"
+                className="block w-full border-0"
               />
             </div>
           )}
         </div>
 
         {/* Column 2: Quick Links */}
-        <div className="lg:text-center">
-          <h2 className="font-display text-[22px] tracking-wide text-white uppercase">
+        <div className="min-[1025px]:text-center">
+          <h2 className="font-display text-xl tracking-wide text-white uppercase xl:text-[22px]">
             Quick Links
           </h2>
-          <ul className="mt-5 space-y-2.5 text-[15px] text-white/90">
+          <ul className="mt-4 space-y-2.5 text-[15px] text-white/90 xl:mt-5">
             {quickLinks.map((link) => (
               <li key={link.label}>
                 {link.external ? (
@@ -127,11 +127,11 @@ export function Footer({ settings }: { settings: SiteSettings }) {
         </div>
 
         {/* Column 3: Contact Us */}
-        <div>
-          <h2 className="font-display text-[22px] tracking-wide text-white uppercase">
+        <div className="min-w-0">
+          <h2 className="font-display text-xl tracking-wide text-white uppercase xl:text-[22px]">
             Contact Us
           </h2>
-          <ul className="mt-5 space-y-3.5 text-[15px] text-white/90">
+          <ul className="mt-4 space-y-3.5 text-[14px] text-white/90 xl:mt-5 xl:text-[15px]">
             <li>
               <a href={`tel:${settings.phone}`} className="inline-flex items-center gap-2.5 hover:text-[#FF9C00]">
                 <Phone className="h-4 w-4 shrink-0 text-white" />
@@ -155,15 +155,15 @@ export function Footer({ settings }: { settings: SiteSettings }) {
         </div>
 
         {/* Column 4: Timings */}
-        <div>
-          <h2 className="font-display text-[22px] tracking-wide text-white uppercase">
+        <div className="min-w-0">
+          <h2 className="font-display text-xl tracking-wide text-white uppercase xl:text-[22px]">
             Timings
           </h2>
-          <ul className="mt-5 space-y-2 text-xs text-white/90 sm:text-[14px]">
+          <ul className="mt-4 space-y-2 text-[13px] text-white/90 xl:mt-5 xl:text-[14px]">
             {footerTimings.map((t) => (
-              <li key={t.day} className="flex items-start gap-2 sm:items-center">
-                <Clock className="mt-0.5 h-3.5 w-3.5 shrink-0 text-white sm:mt-0" />
-                <span className="break-words">
+              <li key={t.day} className="flex items-center gap-2 whitespace-nowrap">
+                <Clock className="h-3.5 w-3.5 shrink-0 text-white" />
+                <span>
                   {t.day}........ {t.hours}
                 </span>
               </li>
@@ -173,12 +173,12 @@ export function Footer({ settings }: { settings: SiteSettings }) {
       </div>
 
       {/* Bottom Copyright */}
-      <div className="relative border-t border-[#3B3B3B] px-4 py-4 pb-20 text-center text-[14px] font-medium text-white md:pb-4">
+      <div className="relative border-t border-[#3B3B3B] px-5 py-4 text-center text-[13px] font-medium text-white sm:text-[14px]">
         {settings.footer.copyright}
       </div>
 
-      {/* Floating Bottom-Left Action Pills matching live screenshot */}
-      <div className="fixed bottom-4 left-4 z-30 hidden flex-col gap-2 md:flex">
+      {/* Floating Bottom-Left Action Pills matching live desktop screenshot */}
+      <div className="fixed bottom-4 left-4 z-30 hidden flex-col gap-2 min-[1025px]:flex">
         <a
           href={`tel:${settings.phone}`}
           className="rounded-full bg-[#FF9C00] px-4 py-1.5 text-center text-xs font-medium text-white shadow-md transition hover:bg-[#e08900]"

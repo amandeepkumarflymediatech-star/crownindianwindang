@@ -47,7 +47,6 @@ export default async function HomePage() {
   const desktopHero = banners[0]?.src || "/wp-content/uploads/2026/07/20-web.jpg-1.jpeg";
   const desktopHeroAlt =
     banners[0]?.alt || "Crown Indian Cuisine Windang - Authentic Indian Food";
-  const mobileBanners = banners.slice(1);
 
   const refined = page.sections.find((s) => s.id === "refined-dining");
   const whyChoose = page.sections.find((s) => s.id === "why-choose-us");
@@ -59,26 +58,14 @@ export default async function HomePage() {
 
   return (
     <>
-      {/* Section 1: Centered Hero Flyer on White Background (matching live screenshot) */}
-      <section className="bg-white pt-4 pb-6">
-        <div className="mx-auto max-w-[1140px] px-4">
-          <div className="hidden md:block">
-            <img
-              src={desktopHero}
-              alt={desktopHeroAlt}
-              className="mx-auto h-auto w-full object-contain"
-            />
-          </div>
-          <div className="space-y-3 md:hidden">
-            {(mobileBanners.length > 0 ? mobileBanners : banners).map((b, i) => (
-              <img
-                key={b.src + i}
-                src={b.src}
-                alt={b.alt}
-                className="h-auto w-full rounded-xl object-cover"
-              />
-            ))}
-          </div>
+      {/* Section 1: Centered Hero Flyer on White Background matching live desktop & mobile */}
+      <section className="bg-white pt-3 pb-5 sm:pt-4 sm:pb-6">
+        <div className="mx-auto max-w-[1140px] px-3 sm:px-4">
+          <img
+            src={desktopHero}
+            alt={desktopHeroAlt}
+            className="mx-auto h-auto w-full object-contain"
+          />
         </div>
       </section>
 
