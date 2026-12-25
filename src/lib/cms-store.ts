@@ -23,6 +23,7 @@ import {
   getPostBySlug,
   getSeoForRoute,
   getSeoManifest,
+  getSiteUrl,
   ORDER_ONLINE_URL,
   rewriteHtmlContent,
   toLocalAsset,
@@ -517,6 +518,7 @@ export const RESERVED_ROUTE_SLUGS = new Set([
   "llms.text",
   "_next",
   "order-online",
+  "update",
   ...CORE_PAGE_SLUGS,
 ]);
 
@@ -1107,6 +1109,98 @@ export async function saveCmsInquiries(list: CmsInquiry[]): Promise<void> {
       conn.release();
     }
   }
+}
+
+function to24HourTime(time12h: string): string {
+  const m = time12h.trim().match(/^(\d{1,2}):(\d{2})\s*(AM|PM)$/i);
+  if (!m) return "";
+  let h = Number(m[1]);
+  const min = m[2];
+  const mer = m[3].toUpperCase();
+  if (mer === "AM" && h === 12) h = 0;
+  if (mer === "PM" && h < 12) h += 12;
+  return `${String(h).padStart(2, "0")}:${min}`;
+}
+
+export async function getDynamicRestaurantJsonLd(): Promise<Record<string, unknown>> {
+  const [settings, menu] = await Promise.all([getCmsSiteSettings(), getCmsMenu()]);
+  const siteUrl = getSiteUrl();
+  const sameAs = [
+    settings.socials.facebook,
+    settings.socials.instagram,
+    settings.socials.twitter,
+    settings.socials.pinterest,
+    settings.socials.youtube,
+  ].filter((u) => Boolean(u && u.trim()));
+
+  const openingHoursSpecification: Array<Record<string, unknown>> = [];
+  for (const row of settings.hours.weekly || []) {
+    const day = row.day?.trim();
+    if (!day) continue;
+    const windows = (row.hours || "").split(",");
+    for (const win of windows) {
+      const parts = win.split(/[–-]/).map((s) => to24HourTime(s));
+      if (parts.length === 2 && parts[0] && parts[1]) {
+        openingHoursSpecification.push({
+          "@type": "OpeningHoursSpecification",
+          dayOfWeek: day,
+          opens: parts[0],
+          closes: parts[1],
+        });
+      }
+    }
+  }
+
+  return {
+    "@context": "https://schema.org",
+    "@type": "Restaurant",
+    "@id": `${siteUrl}/#restaurant`,
+    name: settings.brandName,
+    url: `${siteUrl}/`,
+    telephone: settings.phone,
+    email: settings.email,
+    image: `${siteUrl}${toLocalAsset(settings.logoLight) || "/wp-content/uploads/2025/09/whislod.png"}`,
+    priceRange: "$$",
+    servesCuisine: ["Indian", "North Indian", "South Indian"],
+    acceptsReservations: "True",
+    address: {
+      "@type": "PostalAddress",
+      streetAddress: "4/239 Windang Road",
+      addressLocality: "Windang",
+      addressRegion: "NSW",
+      postalCode: "2528",
+      addressCountry: "AU",
+    },
+    geo: {
+      "@type": "GeoCoordinates",
+      latitude: -34.5326605,
+      longitude: 150.8691403,
+    },
+    openingHoursSpecification,
+    hasMenu: {
+      "@type": "Menu",
+      url: `${siteUrl}/our-menu/`,
+      hasMenuSection: menu.categories.slice(0, 8).map((cat) => ({
+        "@type": "MenuSection",
+        name: cat.title,
+        hasMenuItem: cat.items.slice(0, 6).map((item) => ({
+          "@type": "MenuItem",
+          name: item.name,
+          ...(item.description ? { description: item.description } : {}),
+          ...(item.price
+            ? {
+                offers: {
+                  "@type": "Offer",
+                  price: item.price.replace(/[^0-9.]/g, ""),
+                  priceCurrency: "AUD",
+                },
+              }
+            : {}),
+        })),
+      })),
+    },
+    ...(sameAs.length > 0 ? { sameAs } : {}),
+  };
 }
 
 // --- Dynamic FAQ Schema ---

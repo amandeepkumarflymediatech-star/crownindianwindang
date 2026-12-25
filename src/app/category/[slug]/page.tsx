@@ -3,6 +3,7 @@ import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 import { getCmsPosts } from "@/lib/cms-store";
 import { buildNextMetadata, getCategories } from "@/lib/site-data";
+import { SmartImage } from "@/components/SmartImage";
 
 export const dynamic = "force-dynamic";
 
@@ -14,9 +15,19 @@ export async function generateMetadata({
   const { slug } = await params;
   const cat = getCategories().find((c) => c.slug === slug);
   if (!cat) return {};
-  return buildNextMetadata(`/category/${slug}/`, {
+  const metadata = await buildNextMetadata(`/category/${slug}/`, {
     description: `Browse articles in ${cat.name} from Crown Indian Cuisine Windang.`,
   });
+  if (slug === "uncategorized") {
+    return {
+      ...metadata,
+      robots: {
+        index: false,
+        follow: true,
+      },
+    };
+  }
+  return metadata;
 }
 
 export default async function CategoryArchivePage({
@@ -48,11 +59,13 @@ export default async function CategoryArchivePage({
               className="overflow-hidden rounded-2xl border border-[#1a2d1f]/10 bg-white shadow-sm"
             >
               {post.featuredImage && (
-                <Link href={`/${post.slug}/`} className="block aspect-[16/9] overflow-hidden">
-                  <img
+                <Link href={`/${post.slug}/`} className="relative block aspect-[16/9] overflow-hidden">
+                  <SmartImage
                     src={post.featuredImage}
                     alt={post.featuredImageAlt || post.title}
-                    className="h-full w-full object-cover"
+                    fill
+                    sizes="(max-width: 640px) 100vw, 400px"
+                    className="object-cover"
                   />
                 </Link>
               )}

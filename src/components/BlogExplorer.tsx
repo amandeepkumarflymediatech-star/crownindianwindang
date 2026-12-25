@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { useState } from "react";
 import type { CmsPost } from "@/lib/cms-types";
+import { SmartImage } from "./SmartImage";
 
 const PAGE_SIZE = 6;
 
@@ -34,13 +35,14 @@ export function BlogExplorer({ posts }: { posts: CmsPost[] }) {
               {post.featuredImage && (
                 <Link
                   href={`/${post.slug}/`}
-                  className="block aspect-[16/9] overflow-hidden bg-[#1a2d1f]/5"
+                  className="relative block aspect-[16/9] overflow-hidden bg-[#1a2d1f]/5"
                 >
-                  <img
+                  <SmartImage
                     src={post.featuredImage}
                     alt={post.featuredImageAlt || post.title}
-                    loading="lazy"
-                    className="h-full w-full object-cover transition duration-500 "
+                    fill
+                    sizes="(max-width: 768px) 100vw, 760px"
+                    className="object-cover transition duration-500"
                   />
                 </Link>
               )}

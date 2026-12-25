@@ -15,6 +15,8 @@ interface InquiryPayload {
   email?: string;
   phone?: string;
   date?: string;
+  time?: string;
+  guests?: string;
   message?: string;
   turnstileToken?: string;
 }
@@ -69,7 +71,15 @@ export async function POST(req: Request) {
 
     const formType = body.formType || "contact";
     const cleanDate = body.date?.trim() || "";
-    const cleanMessage = body.message?.trim() || "";
+    const cleanTime = body.time?.trim() || "";
+    const cleanGuests = body.guests?.trim() || "";
+    const rawMessage = body.message?.trim() || "";
+
+    const metaParts = [
+      cleanGuests ? `Guests: ${cleanGuests}` : "",
+      cleanTime ? `Time: ${cleanTime}` : "",
+    ].filter(Boolean);
+    const cleanMessage = [metaParts.join(" | "), rawMessage].filter(Boolean).join("\n");
 
     await addCmsInquiry({
       formType,
@@ -88,7 +98,9 @@ export async function POST(req: Request) {
         email,
         phone,
         date: cleanDate,
-        message: cleanMessage,
+        time: cleanTime,
+        guests: cleanGuests,
+        message: rawMessage || cleanMessage,
       });
       emailSent = mailResult.sent;
     } catch (mailErr) {
@@ -106,6 +118,8 @@ export async function POST(req: Request) {
           email,
           phone,
           date: cleanDate,
+          time: cleanTime,
+          guests: cleanGuests,
           message: cleanMessage,
           submittedAt: new Date().toISOString(),
         }),

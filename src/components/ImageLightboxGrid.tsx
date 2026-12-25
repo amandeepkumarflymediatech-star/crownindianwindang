@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import { ChevronLeft, ChevronRight, X } from "lucide-react";
+import { SmartImage } from "./SmartImage";
 
 export interface GalleryImageItem {
   src: string;
@@ -36,19 +37,24 @@ export function ImageLightboxGrid({
             }`}
           >
             {aspect === "auto" ? (
-              <img
+              <SmartImage
                 src={img.src}
                 alt={img.alt}
-                loading="lazy"
+                width={800}
+                height={1000}
+                sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
                 className="block h-auto w-full object-contain transition duration-500 group-hover:scale-[1.02]"
               />
             ) : (
-              <div className={`${aspect === "square" ? "aspect-square" : "aspect-[4/3]"} w-full overflow-hidden`}>
-                <img
+              <div
+                className={`relative ${aspect === "square" ? "aspect-square" : "aspect-[4/3]"} w-full overflow-hidden`}
+              >
+                <SmartImage
                   src={img.src}
                   alt={img.alt}
-                  loading="lazy"
-                  className="h-full w-full object-cover transition duration-500 group-hover:scale-105"
+                  fill
+                  sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
+                  className="object-cover transition duration-500 group-hover:scale-105"
                 />
               </div>
             )}

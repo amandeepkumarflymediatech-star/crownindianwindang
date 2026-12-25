@@ -1,4 +1,5 @@
 import type { CmsMenuCategory } from "@/lib/cms-types";
+import { SmartImage } from "./SmartImage";
 
 export function MenuBrowser({ categories }: { categories: CmsMenuCategory[] }) {
   return (
@@ -30,12 +31,13 @@ export function MenuBrowser({ categories }: { categories: CmsMenuCategory[] }) {
                     }`}
                   >
                     {hasImage && (
-                      <div className="h-14 w-14 shrink-0 overflow-hidden rounded-full bg-[#1A2D1F]/5 sm:h-16 sm:w-16">
-                        <img
+                      <div className="relative h-14 w-14 shrink-0 overflow-hidden rounded-full bg-[#1A2D1F]/5 sm:h-16 sm:w-16">
+                        <SmartImage
                           src={item.image}
                           alt={item.alt || item.name}
-                          loading="lazy"
-                          className="h-full w-full object-cover"
+                          fill
+                          sizes="64px"
+                          className="object-cover"
                         />
                       </div>
                     )}

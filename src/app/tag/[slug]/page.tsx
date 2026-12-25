@@ -3,6 +3,7 @@ import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 import { getCmsPosts } from "@/lib/cms-store";
 import { buildNextMetadata, getTags } from "@/lib/site-data";
+import { SmartImage } from "@/components/SmartImage";
 
 export const dynamic = "force-dynamic";
 
@@ -48,11 +49,13 @@ export default async function TagArchivePage({
               className="overflow-hidden rounded-2xl border border-[#1a2d1f]/10 bg-white shadow-sm"
             >
               {post.featuredImage && (
-                <Link href={`/${post.slug}/`} className="block aspect-[16/9] overflow-hidden">
-                  <img
+                <Link href={`/${post.slug}/`} className="relative block aspect-[16/9] overflow-hidden">
+                  <SmartImage
                     src={post.featuredImage}
                     alt={post.featuredImageAlt || post.title}
-                    className="h-full w-full object-cover"
+                    fill
+                    sizes="(max-width: 640px) 100vw, 400px"
+                    className="object-cover"
                   />
                 </Link>
               )}

@@ -3,6 +3,7 @@ import { getCmsPage } from "@/lib/cms-store";
 import { buildNextMetadata } from "@/lib/site-data";
 import { DynamicPageFaqSection } from "@/components/DynamicPageFaqSection";
 import { PageHeroBanner } from "@/components/PageHeroBanner";
+import { SmartImage } from "@/components/SmartImage";
 
 export const dynamic = "force-dynamic";
 
@@ -60,11 +61,13 @@ export default async function AboutUsPage() {
 
           {/* 2-Column Image + ABOUT US Story */}
           <div className="mt-12 grid items-center gap-8 lg:grid-cols-2 lg:gap-12">
-            <div className="overflow-hidden border border-[#FF9C00] shadow-xl">
-              <img
+            <div className="relative h-[380px] overflow-hidden border border-[#FF9C00] shadow-xl sm:h-[500px]">
+              <SmartImage
                 src="/wp-content/uploads/2025/10/WhatsApp-Image-2025-10-27-at-9.44.14-AM-1.jpeg"
                 alt="Authentic Indian dish served at Crown Indian Cuisine Windang"
-                className="h-[380px] w-full object-cover sm:h-[500px]"
+                fill
+                sizes="(max-width: 1024px) 100vw, 540px"
+                className="object-cover"
               />
             </div>
 

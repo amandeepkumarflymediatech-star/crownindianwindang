@@ -144,22 +144,28 @@ async function buildCategoryEntries(siteUrl = getSiteUrl()): Promise<SitemapUrlE
   const [posts, seoMap] = await Promise.all([getCmsPosts(), getCmsSeoMap()]);
   const categories = getCategories();
 
-  return categories.map((cat) => {
-    const catPosts = posts.filter((p) => p.categories.includes(cat.slug));
-    const route = `/category/${cat.slug}/`;
-    const lastmod = maxIsoDate(
-      [
-        seoMap[route]?.updatedAt,
-        ...catPosts.map((p) => p.modified || p.date),
-        LIVE_CATEGORY_LASTMOD[cat.slug],
-      ],
-      LIVE_CATEGORY_LASTMOD[cat.slug]
-    );
-    return {
-      loc: `${siteUrl}${route}`,
-      lastmod,
-    };
-  });
+  return categories
+    .filter((cat) => {
+      if (cat.slug === "uncategorized") return false;
+      const robots = seoMap[`/category/${cat.slug}/`]?.robots || "";
+      return !robots.includes("noindex");
+    })
+    .map((cat) => {
+      const catPosts = posts.filter((p) => p.categories.includes(cat.slug));
+      const route = `/category/${cat.slug}/`;
+      const lastmod = maxIsoDate(
+        [
+          seoMap[route]?.updatedAt,
+          ...catPosts.map((p) => p.modified || p.date),
+          LIVE_CATEGORY_LASTMOD[cat.slug],
+        ],
+        LIVE_CATEGORY_LASTMOD[cat.slug]
+      );
+      return {
+        loc: `${siteUrl}${route}`,
+        lastmod,
+      };
+    });
 }
 
 async function buildTagEntries(siteUrl = getSiteUrl()): Promise<SitemapUrlEntry[]> {

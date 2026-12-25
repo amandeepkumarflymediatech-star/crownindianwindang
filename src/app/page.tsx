@@ -5,6 +5,8 @@ import { buildNextMetadata } from "@/lib/site-data";
 import { FEATURED_TRADITIONAL_DISHES, OCCASION_MENU_TABS } from "@/lib/home-data";
 import { DynamicPageFaqSection } from "@/components/DynamicPageFaqSection";
 import { OccasionMenuTabs, TestimonialsCarousel } from "@/components/HomeShowcase";
+import { HomeVideoCard } from "@/components/HomeVideoCard";
+import { SmartImage } from "@/components/SmartImage";
 
 export const dynamic = "force-dynamic";
 
@@ -61,11 +63,23 @@ export default async function HomePage() {
       {/* Section 1: Centered Hero Flyer on White Background matching live desktop & mobile */}
       <section className="bg-white pt-3 pb-5 sm:pt-4 sm:pb-6">
         <div className="mx-auto max-w-[1140px] px-3 sm:px-4">
-          <img
-            src={desktopHero}
-            alt={desktopHeroAlt}
-            className="mx-auto h-auto w-full object-contain"
-          />
+          <a
+            href={settings.orderOnlineUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Order Online - 20% Off Takeaway Orders at Crown Indian Cuisine Windang"
+            className="block transition hover:opacity-95"
+          >
+            <SmartImage
+              src={desktopHero}
+              alt={desktopHeroAlt}
+              width={1600}
+              height={800}
+              priority
+              sizes="(max-width: 1140px) 100vw, 1140px"
+              className="mx-auto h-auto w-full object-contain"
+            />
+          </a>
         </div>
       </section>
 
@@ -91,12 +105,13 @@ export default async function HomePage() {
                 key={dish.name}
                 className="flex flex-col overflow-hidden bg-[#1A2D1F] text-center text-white shadow-sm"
               >
-                <div className="aspect-[4/3] overflow-hidden">
-                  <img
+                <div className="relative aspect-[4/3] overflow-hidden">
+                  <SmartImage
                     src={dish.image}
                     alt={dish.alt}
-                    loading="lazy"
-                    className="h-full w-full object-cover"
+                    fill
+                    sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw"
+                    className="object-cover"
                   />
                 </div>
                 <div className="flex flex-1 flex-col justify-between p-4">
@@ -116,20 +131,24 @@ export default async function HomePage() {
             ))}
 
             {/* Tile 4: Tall Interior Photo */}
-            <div className="overflow-hidden shadow-sm">
-              <img
+            <div className="relative min-h-[280px] overflow-hidden shadow-sm">
+              <SmartImage
                 src="/wp-content/uploads/2025/10/WhatsApp-Image-2025-10-27-at-9.44.14-AM.jpeg"
                 alt="Crown Indian Cuisine Windang restaurant interior"
-                className="h-full min-h-[280px] w-full object-cover"
+                fill
+                sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw"
+                className="object-cover"
               />
             </div>
 
             {/* Tile 5: Tall Interior Photo */}
-            <div className="overflow-hidden shadow-sm">
-              <img
+            <div className="relative min-h-[280px] overflow-hidden shadow-sm">
+              <SmartImage
                 src="/wp-content/uploads/2025/10/WhatsApp-Image-2025-10-27-at-9.44.13-AM.jpeg"
                 alt="Crown Indian Cuisine Windang dining area"
-                className="h-full min-h-[280px] w-full object-cover"
+                fill
+                sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw"
+                className="object-cover"
               />
             </div>
 
@@ -138,12 +157,13 @@ export default async function HomePage() {
                 key={dish.name}
                 className="flex flex-col overflow-hidden bg-[#1A2D1F] text-center text-white shadow-sm"
               >
-                <div className="aspect-[4/3] overflow-hidden">
-                  <img
+                <div className="relative aspect-[4/3] overflow-hidden">
+                  <SmartImage
                     src={dish.image}
                     alt={dish.alt}
-                    loading="lazy"
-                    className="h-full w-full object-cover"
+                    fill
+                    sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw"
+                    className="object-cover"
                   />
                 </div>
                 <div className="flex flex-1 flex-col justify-between p-4">
@@ -209,27 +229,20 @@ export default async function HomePage() {
               </div>
             </div>
 
-            <div className="overflow-hidden shadow-xl">
-              <img
+            <div className="relative h-72 overflow-hidden shadow-xl sm:h-96">
+              <SmartImage
                 src="/wp-content/uploads/2025/10/s3.jpg"
                 alt="Traditional Indian culinary heritage at Crown Indian Cuisine Windang"
-                className="h-72 w-full object-cover sm:h-96"
+                fill
+                sizes="(max-width: 1024px) 100vw, 570px"
+                className="object-cover"
               />
             </div>
           </div>
 
-          {/* Row 2: Cooking Video (left) + INDIAN CUISINE MADE PERFECT IN WOLLONGONG! (right) */}
+          {/* Row 2: On-demand Kitchen Highlight + INDIAN CUISINE MADE PERFECT IN WOLLONGONG! */}
           <div className="grid items-center gap-10 lg:grid-cols-2">
-            <div className="overflow-hidden shadow-xl">
-              <video
-                src="/wp-content/uploads/2025/09/6786779_Highdef_Digital_Animation_1280x720-1.mp4"
-                autoPlay
-                muted
-                loop
-                playsInline
-                className="h-72 w-full object-cover sm:h-96"
-              />
-            </div>
+            <HomeVideoCard />
 
             <div
               className="bg-contain bg-center bg-no-repeat p-2 sm:p-4"
@@ -327,11 +340,13 @@ export default async function HomePage() {
               </div>
             </div>
 
-            <div className="overflow-hidden shadow-xl">
-              <img
+            <div className="relative h-72 overflow-hidden shadow-xl sm:h-96">
+              <SmartImage
                 src="/wp-content/uploads/2025/10/WhatsApp-Image-2025-10-27-at-9.44.11-AM.jpeg"
                 alt="Crown Indian Cuisine Windang dining space"
-                className="h-72 w-full object-cover sm:h-96"
+                fill
+                sizes="(max-width: 1024px) 100vw, 570px"
+                className="object-cover"
               />
             </div>
           </div>
@@ -364,7 +379,7 @@ export default async function HomePage() {
               href={settings.orderOnlineUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="font-nav inline-block rounded-[24px] border border-[#FF9C00] bg-[#FF9C00] px-[30px] py-[10px] text-[20px] leading-[24px] font-normal text-white transition hover:border-[#293A2D] hover:bg-[#293A2D]"
+              className="font-nav inline-block rounded-[24px] border border-[#FF9C00] bg-[#FF9C00] px-[30px] py-[10px] text-[20px] leading-[24px] font-semibold text-[#1A2D1F] transition hover:border-[#293A2D] hover:bg-[#293A2D] hover:text-white"
             >
               Order Online
             </a>

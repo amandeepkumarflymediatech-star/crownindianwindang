@@ -23,6 +23,7 @@ import {
 import type { SiteSettings } from "@/lib/cms-types";
 import { Footer } from "./Footer";
 import { ChristmasHeaderGarland, ChristmasOverlay } from "./ChristmasEffect";
+import { SmartImage } from "./SmartImage";
 
 function NavIcon({ name, className }: { name: string; className?: string }) {
   switch (name) {
@@ -117,9 +118,13 @@ export function SiteShell({
         <div className="mx-auto flex max-w-[1400px] items-center justify-between gap-2 px-5 py-2 md:px-7 min-[1025px]:px-5 min-[1025px]:py-1.5 xl:gap-4 xl:px-6">
           {/* Logo on Left (responsive sizing for mobile, iPad, and desktop) */}
           <Link href="/" className="shrink-0" onClick={() => setMobileMenuOpen(false)}>
-            <img
+            <SmartImage
               src={settings.logoDark}
               alt={settings.brandName}
+              width={280}
+              height={160}
+              priority
+              sizes="160px"
               className="h-14 w-auto object-contain md:h-16 min-[1025px]:h-14 xl:h-16"
             />
           </Link>
@@ -227,9 +232,12 @@ export function SiteShell({
           <aside className="relative z-10 flex h-full w-80 max-w-[85vw] flex-col bg-[#1A2D1F] text-white shadow-2xl">
             <div className="flex items-center justify-between border-b border-white/10 px-4 py-4">
               <Link href="/" onClick={() => setDrawerOpen(false)}>
-                <img
+                <SmartImage
                   src={settings.logoLight}
                   alt={settings.brandName}
+                  width={180}
+                  height={103}
+                  sizes="140px"
                   className="h-12 w-auto object-contain"
                 />
               </Link>

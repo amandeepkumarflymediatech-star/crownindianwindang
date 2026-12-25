@@ -7,6 +7,8 @@ export interface InquiryEmailPayload {
   email: string;
   phone: string;
   date?: string;
+  time?: string;
+  guests?: string;
   message?: string;
 }
 
@@ -69,6 +71,8 @@ export async function sendInquiryEmails(
     `Email: ${payload.email}`,
     `Phone: ${payload.phone}`,
     ...(payload.date ? [`Preferred Date: ${payload.date}`] : []),
+    ...(payload.time ? [`Preferred Time: ${payload.time}`] : []),
+    ...(payload.guests ? [`Guests: ${payload.guests}`] : []),
     `Message: ${payload.message || "(No additional message)"}`,
   ].join("\n");
 
@@ -86,6 +90,16 @@ export async function sendInquiryEmails(
           ${
             payload.date
               ? `<tr><td style="padding:8px 0;font-weight:bold;">Preferred Date:</td><td style="padding:8px 0;">${escapeHtml(payload.date)}</td></tr>`
+              : ""
+          }
+          ${
+            payload.time
+              ? `<tr><td style="padding:8px 0;font-weight:bold;">Preferred Time:</td><td style="padding:8px 0;">${escapeHtml(payload.time)}</td></tr>`
+              : ""
+          }
+          ${
+            payload.guests
+              ? `<tr><td style="padding:8px 0;font-weight:bold;">Guests:</td><td style="padding:8px 0;">${escapeHtml(payload.guests)}</td></tr>`
               : ""
           }
         </table>

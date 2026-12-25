@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { Clock, Mail, MapPin, Phone } from "lucide-react";
 import type { SiteSettings } from "@/lib/cms-types";
+import { SmartImage } from "./SmartImage";
 
 export function Footer({ settings }: { settings: SiteSettings }) {
   const quickLinks = [
@@ -37,11 +38,12 @@ export function Footer({ settings }: { settings: SiteSettings }) {
         {/* Column 1: Logo + Description + Socials + Google Map (exact screenshot layout) */}
         <div>
           <Link href="/" className="inline-block">
-            <img
+            <SmartImage
               src={settings.logoLight}
               alt={settings.brandName}
               width={180}
               height={103}
+              sizes="180px"
               className="h-20 w-auto object-contain"
             />
           </Link>
@@ -55,9 +57,11 @@ export function Footer({ settings }: { settings: SiteSettings }) {
                 target="_blank"
                 rel="noopener noreferrer"
                 className="flex h-8 w-8 items-center justify-center rounded-full bg-white text-[#1A2D1F] transition hover:bg-[#FF9C00]"
-                aria-label="Facebook"
+                aria-label="Crown Indian Cuisine on Facebook"
               >
-                f
+                <svg className="h-4 w-4 fill-current" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M13.5 9H16V6h-2.5C11.57 6 10 7.57 10 9.5V11H8v3h2v7h3v-7h2.4l.6-3H13V9.5c0-.28.22-.5.5-.5z" />
+                </svg>
               </a>
             )}
             {settings.socials.instagram && (
@@ -66,9 +70,19 @@ export function Footer({ settings }: { settings: SiteSettings }) {
                 target="_blank"
                 rel="noopener noreferrer"
                 className="flex h-8 w-8 items-center justify-center rounded-full bg-white text-[#1A2D1F] transition hover:bg-[#FF9C00]"
-                aria-label="Instagram"
+                aria-label="Crown Indian Cuisine on Instagram"
               >
-                in
+                <svg
+                  className="h-4 w-4 stroke-current"
+                  fill="none"
+                  strokeWidth="2"
+                  viewBox="0 0 24 24"
+                  aria-hidden="true"
+                >
+                  <rect x="3" y="3" width="18" height="18" rx="5" ry="5" />
+                  <circle cx="12" cy="12" r="4" />
+                  <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none" />
+                </svg>
               </a>
             )}
             {settings.socials.youtube && (
@@ -77,9 +91,11 @@ export function Footer({ settings }: { settings: SiteSettings }) {
                 target="_blank"
                 rel="noopener noreferrer"
                 className="flex h-8 w-8 items-center justify-center rounded-full bg-white text-[#1A2D1F] transition hover:bg-[#FF9C00]"
-                aria-label="YouTube"
+                aria-label="Crown Indian Cuisine on YouTube"
               >
-                ▶
+                <svg className="h-4 w-4 fill-current" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M21.6 7.2a2.7 2.7 0 0 0-1.9-1.9C18 4.8 12 4.8 12 4.8s-6 0-7.7.5a2.7 2.7 0 0 0-1.9 1.9C2 8.9 2 12 2 12s0 3.1.4 4.8a2.7 2.7 0 0 0 1.9 1.9c1.7.5 7.7.5 7.7.5s6 0 7.7-.5a2.7 2.7 0 0 0 1.9-1.9c.4-1.7.4-4.8.4-4.8s0-3.1-.4-4.8zM10 15.2V8.8L15.6 12 10 15.2z" />
+                </svg>
               </a>
             )}
           </div>
@@ -181,7 +197,7 @@ export function Footer({ settings }: { settings: SiteSettings }) {
       <div className="fixed bottom-4 left-4 z-30 hidden flex-col gap-2 min-[1025px]:flex">
         <a
           href={`tel:${settings.phone}`}
-          className="rounded-full bg-[#FF9C00] px-4 py-1.5 text-center text-xs font-medium text-white shadow-md transition hover:bg-[#e08900]"
+          className="rounded-full bg-[#FF9C00] px-4 py-1.5 text-center text-xs font-semibold text-[#1A2D1F] shadow-md transition hover:bg-[#e08900]"
         >
           Call Now
         </a>
@@ -189,13 +205,13 @@ export function Footer({ settings }: { settings: SiteSettings }) {
           href={settings.orderOnlineUrl}
           target="_blank"
           rel="noopener noreferrer"
-          className="rounded-full bg-[#FF9C00] px-4 py-1.5 text-center text-xs font-medium text-white shadow-md transition hover:bg-[#e08900]"
+          className="rounded-full bg-[#FF9C00] px-4 py-1.5 text-center text-xs font-semibold text-[#1A2D1F] shadow-md transition hover:bg-[#e08900]"
         >
           Order Online
         </a>
         <Link
           href="/book-a-table/"
-          className="rounded-full bg-[#FF9C00] px-4 py-1.5 text-center text-xs font-medium text-white shadow-md transition hover:bg-[#e08900]"
+          className="rounded-full bg-[#FF9C00] px-4 py-1.5 text-center text-xs font-semibold text-[#1A2D1F] shadow-md transition hover:bg-[#e08900]"
         >
           Book A Table
         </Link>

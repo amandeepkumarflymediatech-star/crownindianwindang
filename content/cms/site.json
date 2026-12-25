@@ -167,5 +167,6 @@
     "customHeadHtml": "",
     "customBodyStartHtml": "",
     "customFooterHtml": ""
-  }
+  },
+  "enableChristmasEffect": true
 }

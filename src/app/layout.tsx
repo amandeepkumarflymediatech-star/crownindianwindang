@@ -9,7 +9,11 @@ import {
   GlobalFooterScripts,
   GlobalHeadScripts,
 } from "@/components/GlobalScripts";
-import { getCmsSiteSettings, getDynamicFaqJsonLdForRoute } from "@/lib/cms-store";
+import {
+  getCmsSiteSettings,
+  getDynamicFaqJsonLdForRoute,
+  getDynamicRestaurantJsonLd,
+} from "@/lib/cms-store";
 import { getJsonLdForRoute, SITE_URL } from "@/lib/site-data";
 
 const cinzel = Cinzel_Decorative({
@@ -75,6 +79,7 @@ export default async function RootLayout({
   const headSchemas: unknown[] = [];
   if (!isAdminOrApi) {
     headSchemas.push(...(await getJsonLdForRoute(pathname)));
+    headSchemas.push(await getDynamicRestaurantJsonLd());
     const faqSchema = await getDynamicFaqJsonLdForRoute(pathname);
     if (faqSchema) {
       headSchemas.push(faqSchema);

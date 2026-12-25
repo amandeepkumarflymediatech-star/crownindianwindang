@@ -4,6 +4,7 @@ import { useState } from "react";
 import Link from "next/link";
 import { ChevronLeft, ChevronRight } from "lucide-react";
 import type { DishCardItem } from "@/lib/home-data";
+import { SmartImage } from "./SmartImage";
 
 export interface OccasionTabGroup {
   id: string;
@@ -49,12 +50,13 @@ export function OccasionMenuTabs({ tabs }: { tabs: OccasionTabGroup[] }) {
             className="flex items-center gap-4 rounded-xl border border-[#1A2D1F]/20 bg-white/95 px-4 py-3.5 shadow-2xs transition hover:border-[#FF9C00]/60"
           >
             {item.image && (
-              <div className="h-16 w-16 shrink-0 overflow-hidden rounded-full bg-[#1A2D1F]/5 sm:h-[72px] sm:w-[72px]">
-                <img
+              <div className="relative h-16 w-16 shrink-0 overflow-hidden rounded-full bg-[#1A2D1F]/5 sm:h-[72px] sm:w-[72px]">
+                <SmartImage
                   src={item.image}
                   alt={item.alt || item.name}
-                  loading="lazy"
-                  className="h-full w-full object-cover"
+                  fill
+                  sizes="72px"
+                  className="object-cover"
                 />
               </div>
             )}
@@ -84,7 +86,7 @@ export function OccasionMenuTabs({ tabs }: { tabs: OccasionTabGroup[] }) {
       <div className="mt-8 flex justify-center">
         <Link
           href="/our-menu/"
-          className="rounded-full bg-[#FF9C00] px-7 py-2.5 text-xs font-medium text-white shadow-xs transition hover:bg-[#e08900] sm:text-sm"
+          className="rounded-full bg-[#FF9C00] px-7 py-2.5 text-xs font-semibold text-[#1A2D1F] shadow-xs transition hover:bg-[#e08900] sm:text-sm"
         >
           Explore Our Menu
         </Link>

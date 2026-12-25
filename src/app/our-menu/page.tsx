@@ -4,6 +4,7 @@ import { buildNextMetadata } from "@/lib/site-data";
 import { DynamicPageFaqSection } from "@/components/DynamicPageFaqSection";
 import { MenuBrowser } from "@/components/MenuBrowser";
 import { PageHeroBanner } from "@/components/PageHeroBanner";
+import { SmartImage } from "@/components/SmartImage";
 
 export const dynamic = "force-dynamic";
 
@@ -48,11 +49,13 @@ export default async function OurMenuPage() {
                     {cat.items.map((item) => (
                       <article key={item.id} className="text-center">
                         {item.image && (
-                          <div className="aspect-[5/4] overflow-hidden border border-[#1A2D1F]/10 bg-white shadow-xs">
-                            <img
+                          <div className="relative aspect-[5/4] overflow-hidden border border-[#1A2D1F]/10 bg-white shadow-xs">
+                            <SmartImage
                               src={item.image}
                               alt={item.alt || item.name}
-                              className="h-full w-full object-cover"
+                              fill
+                              sizes="(max-width: 640px) 100vw, 270px"
+                              className="object-cover"
                             />
                           </div>
                         )}

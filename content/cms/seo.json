@@ -839,7 +839,7 @@
     "title": "Uncategorized Archives - Crown Indian Cuisine Windang",
     "description": "",
     "canonical": "https://crownindianwindang.com.au/category/uncategorized/",
-    "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+    "robots": "noindex, follow",
     "ogTitle": "Uncategorized Archives - Crown Indian Cuisine Windang",
     "ogDescription": "",
     "ogImage": "",

@@ -15,6 +15,7 @@ import {
 } from "@/lib/site-data";
 import { DynamicPageFaqSection } from "@/components/DynamicPageFaqSection";
 import { PageHeroBanner } from "@/components/PageHeroBanner";
+import { SmartImage } from "@/components/SmartImage";
 
 export const dynamic = "force-dynamic";
 
@@ -126,9 +127,13 @@ export default async function DynamicSlugPage({
 
           {post.featuredImage && (
             <div className="mt-7 overflow-hidden rounded-3xl border border-[#1a2d1f]/10 shadow-sm">
-              <img
+              <SmartImage
                 src={post.featuredImage}
                 alt={post.featuredImageAlt || post.title}
+                width={1200}
+                height={675}
+                priority
+                sizes="(max-width: 896px) 100vw, 896px"
                 className="h-auto w-full object-cover"
               />
             </div>
@@ -171,11 +176,13 @@ export default async function DynamicSlugPage({
                   className="overflow-hidden rounded-2xl border border-[#1a2d1f]/10 bg-white shadow-sm"
                 >
                   {p.featuredImage && (
-                    <Link href={`/${p.slug}/`} className="block aspect-[16/9] overflow-hidden">
-                      <img
+                    <Link href={`/${p.slug}/`} className="relative block aspect-[16/9] overflow-hidden">
+                      <SmartImage
                         src={p.featuredImage}
                         alt={p.featuredImageAlt || p.title}
-                        className="h-full w-full object-cover"
+                        fill
+                        sizes="(max-width: 640px) 100vw, 360px"
+                        className="object-cover"
                       />
                     </Link>
                   )}

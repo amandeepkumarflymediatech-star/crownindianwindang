@@ -25,9 +25,12 @@ export function InquiryForm({
   const [email, setEmail] = useState("");
   const [phone, setPhone] = useState("");
   const [date, setDate] = useState("");
+  const [time, setTime] = useState("6:30 PM");
+  const [guests, setGuests] = useState("2");
   const [message, setMessage] = useState("");
   const [status, setStatus] = useState<"idle" | "submitting" | "success" | "error">("idle");
   const [feedback, setFeedback] = useState("");
+  const [turnstileFailed, setTurnstileFailed] = useState(false);
 
   const [turnstile, setTurnstile] = useState<PublicTurnstileConfig | null>(
     initialTurnstile ?? null
@@ -79,6 +82,8 @@ export function InquiryForm({
           email,
           phone,
           date,
+          ...(formType === "book-a-table" ? { time, guests } : {}),
+          ...(formType === "catering" ? { guests } : {}),
           message,
           turnstileToken: captchaActive ? turnstileToken : undefined,
         }),
@@ -111,6 +116,8 @@ export function InquiryForm({
       setEmail("");
       setPhone("");
       setDate("");
+      setTime("6:30 PM");
+      setGuests("2");
       setMessage("");
     } catch {
       if (captchaActive) {
@@ -184,6 +191,76 @@ export function InquiryForm({
         )}
       </div>
 
+      {formType === "book-a-table" && (
+        <div className="grid gap-4 sm:grid-cols-2">
+          <div>
+            <label className={`mb-1 block text-xs font-medium ${darkSurface ? "text-white/80" : "text-[#525c55]"}`}>
+              Preferred Time *
+            </label>
+            <select
+              name="time"
+              required
+              value={time}
+              onChange={(e) => setTime(e.target.value)}
+              aria-label="Preferred Time"
+              className={inputClass}
+            >
+              <option value="12:00 PM">12:00 PM (Lunch)</option>
+              <option value="12:30 PM">12:30 PM (Lunch)</option>
+              <option value="1:00 PM">1:00 PM (Lunch)</option>
+              <option value="1:30 PM">1:30 PM (Lunch)</option>
+              <option value="4:30 PM">4:30 PM (Dinner)</option>
+              <option value="5:00 PM">5:00 PM (Dinner)</option>
+              <option value="5:30 PM">5:30 PM (Dinner)</option>
+              <option value="6:00 PM">6:00 PM (Dinner)</option>
+              <option value="6:30 PM">6:30 PM (Dinner)</option>
+              <option value="7:00 PM">7:00 PM (Dinner)</option>
+              <option value="7:30 PM">7:30 PM (Dinner)</option>
+              <option value="8:00 PM">8:00 PM (Dinner)</option>
+              <option value="8:30 PM">8:30 PM (Dinner)</option>
+            </select>
+          </div>
+          <div>
+            <label className={`mb-1 block text-xs font-medium ${darkSurface ? "text-white/80" : "text-[#525c55]"}`}>
+              Number of Guests *
+            </label>
+            <select
+              name="guests"
+              required
+              value={guests}
+              onChange={(e) => setGuests(e.target.value)}
+              aria-label="Number of Guests"
+              className={inputClass}
+            >
+              {["1", "2", "3", "4", "5", "6", "7", "8", "9", "10", "12", "15", "20+"].map((n) => (
+                <option key={n} value={n}>
+                  {n} {n === "1" ? "Guest" : "Guests"}
+                </option>
+              ))}
+            </select>
+          </div>
+        </div>
+      )}
+
+      {formType === "catering" && (
+        <div>
+          <label className={`mb-1 block text-xs font-medium ${darkSurface ? "text-white/80" : "text-[#525c55]"}`}>
+            Estimated Guest Count
+          </label>
+          <input
+            type="number"
+            min={10}
+            max={1000}
+            name="guests"
+            value={guests}
+            onChange={(e) => setGuests(e.target.value)}
+            placeholder="Estimated number of guests (e.g. 50)"
+            aria-label="Estimated Guest Count"
+            className={inputClass}
+          />
+        </div>
+      )}
+
       <textarea
         name="message"
         rows={4}
@@ -191,9 +268,9 @@ export function InquiryForm({
         onChange={(e) => setMessage(e.target.value)}
         placeholder={
           formType === "book-a-table"
-            ? "Party size, preferred time, or special requests..."
+            ? "Dietary notes, highchair needed, or special occasion requests..."
             : formType === "catering"
-            ? "Tell us about your event, guest count, and preferred dishes..."
+            ? "Tell us about your event venue and preferred dishes..."
             : "Type your message here..."
         }
         aria-label="Message"
@@ -208,6 +285,7 @@ export function InquiryForm({
             resetNonce={resetNonce}
             onVerify={(token) => {
               setTurnstileToken(token);
+              setTurnstileFailed(false);
               if (status === "error") {
                 setStatus("idle");
                 setFeedback("");
@@ -216,8 +294,9 @@ export function InquiryForm({
             onExpire={() => setTurnstileToken("")}
             onError={() => {
               setTurnstileToken("");
+              setTurnstileFailed(true);
               setStatus("error");
-              setFeedback("Turnstile widget failed to load. Please refresh or call 0242183242.");
+              setFeedback("Turnstile verification could not load.");
             }}
           />
           <p
@@ -229,6 +308,17 @@ export function InquiryForm({
             Protected by Cloudflare Turnstile
           </p>
         </div>
+      )}
+
+      {formType === "book-a-table" && (
+        <p className={`text-xs ${darkSurface ? "text-white/75" : "text-[#525c55]"}`}>
+          Table requests are reviewed promptly by our team. For bookings within 2 hours or same-day
+          changes, please call{" "}
+          <a href="tel:0242183242" className="font-semibold text-[#b86e00] underline">
+            0242183242
+          </a>
+          .
+        </p>
       )}
 
       <button
@@ -253,7 +343,17 @@ export function InquiryForm({
 
       {status === "error" && (
         <div className="rounded-xl border border-red-400/40 bg-red-500/10 p-3.5 text-sm text-red-700">
-          {feedback}
+          {turnstileFailed ? (
+            <>
+              Security check failed to load. Please refresh the page or call{" "}
+              <a href="tel:0242183242" className="font-semibold underline">
+                0242183242
+              </a>
+              .
+            </>
+          ) : (
+            feedback
+          )}
         </div>
       )}
     </form>
