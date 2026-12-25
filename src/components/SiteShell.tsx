@@ -102,9 +102,9 @@ export function SiteShell({
     <div className="flex min-h-screen flex-col bg-white">
       {/* Top Saffron Bar (#FF9C00) — Desktop >= 1025px matching live Elementor */}
       <div className="hidden bg-[#FF9C00] text-black min-[1025px]:block">
-        <div className="mx-auto flex max-w-[1400px] items-center justify-between px-5 py-1 font-nav text-[13px] xl:px-6">
-          <div className="whitespace-nowrap">
-            <strong>Monday to Sunday</strong> &nbsp;&nbsp;04:00 PM 09:00 PM
+        <div className="mx-auto flex max-w-[1400px] items-center justify-between gap-4 px-5 py-1 font-nav text-[13px] xl:px-6">
+          <div className="truncate">
+            <strong>Open Hours:</strong> &nbsp;{settings.hours.dailySummary}
           </div>
           <div className="flex items-center gap-1.5 whitespace-nowrap">
             <MapPin className="h-3.5 w-3.5 shrink-0 text-[#1A2D1F]" />

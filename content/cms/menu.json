@@ -2,11 +2,11 @@
   "categories": [
     {
       "id": "everday-value-meal-deals",
-      "title": "Everday Value Meal & DEALS",
+      "title": "Everyday Value Meal & Deals",
       "items": [
         {
           "id": "everday-value-meal-deals-1",
-          "name": "Ist Deal",
+          "name": "1st Deal",
           "price": "$15.99",
           "description": "Veg meal box $15.99 Half Curry (Choice of Curry) Half Rice Box 1 Plain Naan Paneer Butter Masala or Dal Makhani",
           "dietary": [],
@@ -58,7 +58,7 @@
     },
     {
       "id": "appetizers-vegetarian",
-      "title": "Appetizers ( Vegetarian)",
+      "title": "Appetizers (Vegetarian)",
       "items": [
         {
           "id": "appetizers-vegetarian-1",
@@ -115,7 +115,7 @@
           "id": "appetizers-vegetarian-5",
           "name": "Assorted veg platter",
           "price": "$28.90",
-          "description": "Samosa, gadbad bajiya and aloo tikki (2pcs each).",
+          "description": "Samosa, gadbad bhajiya and aloo tikki (2pcs each).",
           "dietary": [],
           "image": "/wp-content/uploads/2025/09/potato-patties.jpg",
           "alt": "Crispy Indian fried aloo tiki with spices and herbs.",
@@ -126,7 +126,7 @@
     },
     {
       "id": "indian-street-chaat-from-chandni-chowk-to-crown-street",
-      "title": "Indian street chaat from chandni chowk to crown street",
+      "title": "Indian Street Chaat — Chandni Chowk to Windang",
       "items": [
         {
           "id": "indian-street-chaat-from-chandni-chowk-to-crown-street-1",
@@ -143,7 +143,7 @@
           "id": "indian-street-chaat-from-chandni-chowk-to-crown-street-2",
           "name": "Papdi Chaat",
           "price": "$15.90",
-          "description": "Homemade crispy crackers loaded with sweet yoghurt, tamrind and mint sauce",
+          "description": "Homemade crispy crackers loaded with sweet yoghurt, tamarind and mint sauce",
           "dietary": [],
           "image": "/wp-content/uploads/2025/09/Papdi-Chaat.jpg",
           "alt": "Savory Indian golgappa street food with spicy flavor and vibrant toppings.",
@@ -154,7 +154,7 @@
           "id": "indian-street-chaat-from-chandni-chowk-to-crown-street-3",
           "name": "Samosa Chaat",
           "price": "$15.90",
-          "description": "Crispy samosa serve with assorted sweet, spicy, and tangy chutneys",
+          "description": "Crispy samosa served with assorted sweet, spicy, and tangy chutneys",
           "dietary": [],
           "image": "/wp-content/uploads/2025/09/Samosa-Chaat.jpg",
           "alt": "Crispy Indian samosas garnished with fresh herbs and colorful vegetables, perfect for Windang Indian cuisine.",
@@ -165,7 +165,7 @@
           "id": "indian-street-chaat-from-chandni-chowk-to-crown-street-4",
           "name": "Pani Puri",
           "price": "$10.90",
-          "description": "Puffed fried semolina crisp filled with boiled potatoes, chick peas and serve with tamrind, mint water.",
+          "description": "Puffed fried semolina crisp filled with boiled potatoes, chick peas and served with tamarind, mint water.",
           "dietary": [],
           "image": "/wp-content/uploads/2025/09/Pani-Puri.jpg",
           "alt": "Crispy Indian vegetarian appetizers on green plate, delicious Indian cuisine at Crown Indian Windang.",
@@ -176,7 +176,7 @@
           "id": "indian-street-chaat-from-chandni-chowk-to-crown-street-5",
           "name": "Dahi Puri",
           "price": "$11.90",
-          "description": "Puffed fried semolina crisp filled with boiled potatoes, chick peas and serve with tamrind.",
+          "description": "Puffed fried semolina crisp filled with boiled potatoes, chick peas and served with tamarind.",
           "dietary": [],
           "image": "/wp-content/uploads/2025/09/Dahi-Puri.jpg",
           "alt": "Creamy Indian dessert with ice cream, garnished with spices and mint leaves.",
@@ -187,7 +187,7 @@
     },
     {
       "id": "appetizers-non-vegetarian",
-      "title": "Appetizers ( Non-Vegetarian)",
+      "title": "Appetizers (Non-Vegetarian)",
       "items": [
         {
           "id": "appetizers-non-vegetarian-1",
@@ -289,7 +289,7 @@
           "id": "appetizers-non-vegetarian-9",
           "name": "Mix platter",
           "price": "$37.90",
-          "description": "Chicken tikka, fish pakora, samosa and bajiya (2pcs each)",
+          "description": "Chicken tikka, fish pakora, samosa and bhajiya (2pcs each)",
           "dietary": [],
           "image": "/wp-content/uploads/2025/09/Mix-platte.jpg",
           "alt": "Succulent Indian grilled meats and vegetables platter with fresh salad, perfect for authentic Indian cuisine Windang.",
@@ -620,7 +620,7 @@
           "id": "non-veg-mains-13",
           "name": "Lamb Korma (GF, N)",
           "price": "$25.90",
-          "description": "Lamb cooked in mild creamy cashunut gravy.",
+          "description": "Lamb cooked in mild creamy cashew nut gravy.",
           "dietary": [
             "GF",
             "N"
@@ -680,9 +680,9 @@
         },
         {
           "id": "non-veg-mains-18",
-          "name": "Lamb madras",
+          "name": "Lamb Madras",
           "price": "$25.90",
-          "description": "Chicken cooked in rich tomato-based sauce enriched with coconut cream.",
+          "description": "Tender lamb slow-cooked in a rich tomato and spiced coconut cream sauce.",
           "dietary": [],
           "image": "/wp-content/uploads/2025/09/Lamb-madras.jpg",
           "alt": "Juicy Indian lamb curry with vegetables served in a hot skillet.",
@@ -1105,7 +1105,7 @@
           "id": "banquets-takeaway-1",
           "name": "Home alone",
           "price": "$27.90",
-          "description": "2 pieces of starter to choose from samosa, gadbad bajiya, chicken tikka and seekh kebab 1 box(500ml) of curry, 1 box rice and 1 plain naan.",
+          "description": "2 pieces of starter to choose from samosa, gadbad bhajiya, chicken tikka and seekh kebab 1 box(500ml) of curry, 1 box rice and 1 plain naan.",
           "dietary": [],
           "image": "/wp-content/uploads/2025/09/veg.jpg",
           "alt": "Spicy Indian chickpea curry, vegetable dish, rice, naan, and samosas on traditional plate at Crown Indian Cuisine Windang.",
@@ -1116,7 +1116,7 @@
           "id": "banquets-takeaway-2",
           "name": "Couple party",
           "price": "$44.90",
-          "description": "2 pieces of starter to choose from samosa, gadbad bajiya, chicken tikka and seekh kebab 2 box(500ml) of curry, 2 box rice and 1 plain naan or garlic naan.",
+          "description": "2 pieces of starter to choose from samosa, gadbad bhajiya, chicken tikka and seekh kebab 2 box(500ml) of curry, 2 box rice and 1 plain naan or garlic naan.",
           "dietary": [],
           "image": "/wp-content/uploads/2025/09/New-Project-1.png",
           "alt": "Crispy samosas with Indian spices and chutney for authentic Indian cuisine Windang.",
@@ -1127,7 +1127,7 @@
           "id": "banquets-takeaway-3",
           "name": "Jumbo party",
           "price": "$68.90",
-          "description": "4 pieces of starter to choose from samosa, gadbad bajiya, chicken tikka and seekh kebab 3 box(500ml) of curry, 3 box rice and 2 plain naan or garlic naan and serve of papadams",
+          "description": "4 pieces of starter to choose from samosa, gadbad bhajiya, chicken tikka and seekh kebab 3 box(500ml) of curry, 3 box rice and 2 plain naan or garlic naan and a serve of papadams",
           "dietary": [],
           "image": "/wp-content/uploads/2025/09/New-Project.png",
           "alt": "Crispy Indian samosas with green chutney and drinks, authentic Indian cuisine in Windang.",
@@ -1138,7 +1138,7 @@
           "id": "banquets-takeaway-4",
           "name": "Family party",
           "price": "$99.90",
-          "description": "6 pieces of starter to choose from samosa, gadbad bajiya, chicken tikka and seekh kebab 4 box(500ml) of curry, 4 box rice and 3 plain naan or garlic naan and serve of papadams",
+          "description": "6 pieces of starter to choose from samosa, gadbad bhajiya, chicken tikka and seekh kebab 4 box(500ml) of curry, 4 box rice and 3 plain naan or garlic naan and a serve of papadams",
           "dietary": [],
           "image": "/wp-content/uploads/2025/09/NewProject.jpeg",
           "alt": "Golden fried samosas served with Indian spices and crispy exterior. Perfect appetizer at Crown Indian Cuisine Windang.",

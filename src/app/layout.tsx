@@ -46,11 +46,11 @@ const poppins = Poppins({
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: "Best Indian Restaurant in Windang | Indian Food Sydney - Crown Indian Cuisine Windang",
+    default: "Indian Restaurant in Windang | Crown Indian Cuisine",
     template: "%s",
   },
   description:
-    "Book your table at Crown Indian Cuisine, if you're looking for the best Indian restaurant in Windang. Call now!",
+    "Book a table or order takeaway at Crown Indian Cuisine in Windang, NSW. Authentic curries, tandoori & biryani near Warilla & Lake Illawarra.",
   icons: {
     icon: "/wp-content/uploads/2025/09/favnew.png",
     apple: "/wp-content/uploads/2025/09/favnew.png",

@@ -37,16 +37,19 @@ export default async function CateringPage() {
       {/* Top Cream Intro Band (#FFFAF3) */}
       <section className="bg-[#FFFAF3] py-12 sm:py-14">
         <div className="mx-auto max-w-[1140px] px-5 text-center">
-          <h2 className="font-display text-2xl leading-snug text-black uppercase sm:text-[36px] sm:leading-[46px]">
-            {intro?.heading || "Relish Indian Flavours at Your Event with Crown Indian Cuisine!"}
+          <span className="inline-block rounded-full bg-[#FF9C00]/20 px-4 py-1 text-xs font-semibold tracking-wider text-[#b86e00] uppercase">
+            Catering Packages From Around $50 Per Person
+          </span>
+          <h2 className="font-display mt-3 text-2xl leading-snug text-black uppercase sm:text-[36px] sm:leading-[46px]">
+            {intro?.heading || "Relish Indian Flavours at Your Event in Windang & Illawarra!"}
           </h2>
           <p className="mx-auto mt-4 max-w-4xl text-sm leading-[28px] text-black sm:text-base">
             {intro?.body}
           </p>
           <p className="mx-auto mt-4 max-w-4xl text-sm leading-[28px] text-black sm:text-base">
-            From weddings to receptions to corporate events – Crown Indian Cuisine can become your
-            trusted partner for catering any event. Choose the best Indian catering in Sydney and
-            allow your guests to be thoroughly satisfied with the food today!
+            From intimate family birthdays and weddings to corporate lunches across Windang,
+            Warilla, Lake Illawarra, Port Kembla, and Shellharbour—our chefs prepare bespoke
+            vegetarian (V), vegan, gluten-free (GF), and tandoori spreads fresh for your event.
           </p>
         </div>
       </section>
@@ -59,9 +62,8 @@ export default async function CateringPage() {
               Why Choose Crown Indian Cuisine?
             </h2>
             <p className="mt-4 text-sm leading-[28px] text-black sm:text-base">
-              Crown Indian Cuisine thoroughly offers catering services for a variety of events in an
-              extensive manner. Once the menu is decided, the rest is upon us, and you do not need
-              to worry!
+              We cater events of all sizes with generous portions, dietary flexibility, and reliable
+              delivery or setup. Once your menu is finalized, our kitchen handles every detail.
             </p>
             <p className="mt-4 text-sm font-semibold text-black sm:text-base">
               Crown Indian Cuisine makes sure that you can have:

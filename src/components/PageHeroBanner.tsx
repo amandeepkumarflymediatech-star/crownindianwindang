@@ -1,3 +1,5 @@
+import { SmartImage } from "./SmartImage";
+
 export function PageHeroBanner({
   title,
   subtitle,
@@ -12,10 +14,15 @@ export function PageHeroBanner({
   children?: React.ReactNode;
 }) {
   return (
-    <section
-      className="relative overflow-hidden bg-[#1a2d1f] bg-cover bg-center py-20 text-white sm:py-32"
-      style={{ backgroundImage: `url(${backgroundImage})` }}
-    >
+    <section className="relative overflow-hidden bg-[#1a2d1f] py-20 text-white sm:py-32">
+      <SmartImage
+        src={backgroundImage}
+        alt={title}
+        fill
+        priority
+        sizes="100vw"
+        className="object-cover object-center"
+      />
       <div className="absolute inset-0 bg-black/50" />
       <div className="relative mx-auto max-w-[1140px] px-5 text-left">
         {badge && (

@@ -6,7 +6,8 @@
     "dev": "next dev --turbopack",
     "build": "next build",
     "start": "next start",
-    "lint": "next lint"
+    "lint": "next lint",
+    "sync-cms": "node scripts/sync-cms-to-mysql.mjs"
   },
   "dependencies": {
     "@ckeditor/ckeditor5-react": "^12.0.0",

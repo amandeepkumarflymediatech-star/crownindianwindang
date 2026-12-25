@@ -1,12 +1,17 @@
 "use client";
 
 import { useState } from "react";
+import Link from "next/link";
 import { ChevronLeft, ChevronRight, X } from "lucide-react";
 import { SmartImage } from "./SmartImage";
 
 export interface GalleryImageItem {
   src: string;
   alt: string;
+  title?: string;
+  caption?: string;
+  ctaLabel?: string;
+  ctaHref?: string;
 }
 
 export function ImageLightboxGrid({
@@ -27,39 +32,86 @@ export function ImageLightboxGrid({
   return (
     <>
       <div className={`grid ${gap} ${columns}`}>
-        {images.map((img, i) => (
-          <button
-            key={img.src + i}
-            type="button"
-            onClick={() => setActiveIndex(i)}
-            className={`group relative overflow-hidden border border-[#1A2D1F]/10 bg-white shadow-xs transition hover:-translate-y-0.5 hover:shadow-md ${
-              rounded ? "rounded-2xl" : ""
-            }`}
-          >
-            {aspect === "auto" ? (
-              <SmartImage
-                src={img.src}
-                alt={img.alt}
-                width={800}
-                height={1000}
-                sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
-                className="block h-auto w-full object-contain transition duration-500 group-hover:scale-[1.02]"
-              />
-            ) : (
-              <div
-                className={`relative ${aspect === "square" ? "aspect-square" : "aspect-[4/3]"} w-full overflow-hidden`}
+        {images.map((img, i) => {
+          const hasDetails = Boolean(img.title || img.caption || img.ctaHref);
+          return (
+            <div
+              key={img.src + i}
+              className={`group flex flex-col overflow-hidden border border-[#1A2D1F]/12 bg-white shadow-xs transition hover:-translate-y-0.5 hover:shadow-md ${
+                rounded ? "rounded-2xl" : "rounded-xl"
+              }`}
+            >
+              <button
+                type="button"
+                onClick={() => setActiveIndex(i)}
+                className="relative w-full overflow-hidden bg-white text-left"
+                aria-label={`Preview ${img.title || img.alt}`}
               >
-                <SmartImage
-                  src={img.src}
-                  alt={img.alt}
-                  fill
-                  sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
-                  className="object-cover transition duration-500 group-hover:scale-105"
-                />
-              </div>
-            )}
-          </button>
-        ))}
+                {aspect === "auto" ? (
+                  <SmartImage
+                    src={img.src}
+                    alt={img.alt}
+                    width={800}
+                    height={1000}
+                    sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
+                    className="block h-auto w-full object-contain transition duration-500 group-hover:scale-[1.02]"
+                  />
+                ) : (
+                  <div
+                    className={`relative ${aspect === "square" ? "aspect-square" : "aspect-[4/3]"} w-full overflow-hidden`}
+                  >
+                    <SmartImage
+                      src={img.src}
+                      alt={img.alt}
+                      fill
+                      sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
+                      className="object-cover transition duration-500 group-hover:scale-105"
+                    />
+                  </div>
+                )}
+              </button>
+
+              {hasDetails && (
+                <div className="flex flex-1 flex-col justify-between border-t border-[#1A2D1F]/10 p-4">
+                  <div>
+                    {img.title && (
+                      <h2 className="font-serif-heading text-lg font-semibold text-[#1A2D1F]">
+                        {img.title}
+                      </h2>
+                    )}
+                    {img.caption && (
+                      <p className="mt-1.5 text-xs leading-relaxed text-[#54595F] sm:text-[13px]">
+                        {img.caption}
+                      </p>
+                    )}
+                  </div>
+
+                  {img.ctaHref && (
+                    <div className="mt-4">
+                      {img.ctaHref.startsWith("http") ? (
+                        <a
+                          href={img.ctaHref}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="inline-flex w-full items-center justify-center rounded-full bg-[#FF9C00] px-4 py-2 text-xs font-semibold text-[#1A2D1F] transition hover:bg-[#e08900]"
+                        >
+                          {img.ctaLabel || "Order Online"}
+                        </a>
+                      ) : (
+                        <Link
+                          href={img.ctaHref}
+                          className="inline-flex w-full items-center justify-center rounded-full bg-[#1A2D1F] px-4 py-2 text-xs font-semibold text-white transition hover:bg-black"
+                        >
+                          {img.ctaLabel || "View Details"}
+                        </Link>
+                      )}
+                    </div>
+                  )}
+                </div>
+              )}
+            </div>
+          );
+        })}
       </div>
 
       {activeIndex !== null && (

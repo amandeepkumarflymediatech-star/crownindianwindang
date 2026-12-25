@@ -10,9 +10,9 @@
   "logoLight": "/wp-content/uploads/2025/09/whislod.png",
   "favicon": "/wp-content/uploads/2025/09/favnew.png",
   "hours": {
-    "dailySummary": "Monday to Sunday: 4:00 PM – 9:00 PM",
-    "lunchHours": "11:30 AM – 3:00 PM (Fri–Sun 12:00 PM – 2:30 PM)",
-    "dinnerHours": "4:00 PM – 9:30 PM",
+    "dailySummary": "Mon–Thu 4:00 PM – 9:00 PM | Fri–Sun 12:00 PM – 2:30 PM & 4:00 PM – 9:30 PM",
+    "lunchHours": "Fri–Sun: 12:00 PM – 2:30 PM",
+    "dinnerHours": "Mon–Thu: 4:00 PM – 9:00 PM | Fri–Sun: 4:00 PM – 9:30 PM",
     "weekly": [
       {
         "day": "Monday",

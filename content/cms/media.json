@@ -2,45 +2,51 @@
   "offers": [
     {
       "id": "offer-1",
-      "title": "Special Offer 1",
+      "title": "20% Off Takeaway Orders",
       "image": "/wp-content/uploads/2026/07/WhatsApp-Image-2026-07-22-at-7.56.13-AM.jpeg",
-      "alt": "Crown Indian Cuisine Windang Special Offer 1",
-      "active": true
+      "alt": "20% off online takeaway orders on Indian curries, biryani, and naan at Crown Indian Cuisine Windang",
+      "active": true,
+      "caption": "Enjoy 20% off your favourite Indian curries, biryani, tandoori grills & naan on eligible online takeaway orders."
     },
     {
       "id": "offer-2",
-      "title": "Special Offer 2",
+      "title": "Dinner Thali — Just $20",
       "image": "/wp-content/uploads/2026/04/WhatsApp-Image-2026-04-10-at-5.46.47-PM-1.jpeg",
-      "alt": "Crown Indian Cuisine Windang Special Offer 2",
-      "active": true
+      "alt": "Crown Indian Cuisine Windang Dinner Thali for $20 dine-in only from 5 PM to 9 PM daily",
+      "active": true,
+      "caption": "Includes 3 curries, fresh naan, rice, salad & raita. Dine-in only from 5:00 PM to 9:00 PM daily."
     },
     {
       "id": "offer-3",
-      "title": "Special Offer 3",
+      "title": "Home Alone Takeaway Deal — $27.90",
       "image": "/wp-content/uploads/2026/03/WhatsApp-Image-2026-03-19-at-3.31.30-PM-1.jpeg",
-      "alt": "Crown Indian Cuisine Windang Special Offer 3",
-      "active": true
+      "alt": "Special Home Alone Indian takeaway meal deal for $27.90 at Crown Indian Cuisine Windang",
+      "active": true,
+      "caption": "2 pieces of starters (Samosa, Gadbad Bhajiya, Chicken Tikka or Seekh Kebab), 1 × 500ml curry, 1 rice & 1 plain naan."
     },
     {
       "id": "offer-4",
-      "title": "Special Offer 4",
+      "title": "Jumbo Party Takeaway Deal — $68.90",
       "image": "/wp-content/uploads/2026/03/WhatsApp-Image-2026-03-19-at-3.31.30-PM.jpeg",
-      "alt": "Crown Indian Cuisine Windang Special Offer 4",
-      "active": true
+      "alt": "Jumbo Party takeaway banquet deal for $68.90 at Crown Indian Cuisine Windang",
+      "active": true,
+      "caption": "4 pieces of starters, 3 × 500ml curries, 3 boxes of rice, 2 plain or garlic naan & a serve of papadams."
     },
     {
       "id": "offer-5",
-      "title": "Special Offer 5",
+      "title": "Family Party Takeaway Deal — $99.90",
       "image": "/wp-content/uploads/2026/03/WhatsApp-Image-2026-03-19-at-3.31.31-PM-1.jpeg",
-      "alt": "Crown Indian Cuisine Windang Special Offer 5",
-      "active": true
+      "alt": "Family Party takeaway banquet deal for $99.90 at Crown Indian Cuisine Windang",
+      "active": true,
+      "caption": "6 pieces of starters, 4 × 500ml curries, 4 boxes of rice, 3 plain or garlic naan & a serve of papadams."
     },
     {
       "id": "offer-6",
-      "title": "Special Offer 6",
+      "title": "Couple Party Takeaway Deal — $44.90",
       "image": "/wp-content/uploads/2026/03/WhatsApp-Image-2026-03-19-at-3.31.31-PM.jpeg",
-      "alt": "Crown Indian Cuisine Windang Special Offer 6",
-      "active": true
+      "alt": "Couple Party takeaway meal deal for $44.90 at Crown Indian Cuisine Windang",
+      "active": true,
+      "caption": "Menu price $44.90 (banner typo corrected from $68.90): 2 pieces of starters, 2 × 500ml curries, 2 boxes of rice & 1 plain or garlic naan."
     }
   ],
   "gallery": [

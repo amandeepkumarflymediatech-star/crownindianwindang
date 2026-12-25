@@ -329,10 +329,11 @@ body {
   }
 
   #xmas-tree-toggle {
-    width: 70px;
-    height: 98px;
-    right: 10px;
-    bottom: 62px;
+    width: 48px;
+    height: 68px;
+    right: 8px;
+    bottom: 12px;
+    opacity: 0.88;
   }
 }
 

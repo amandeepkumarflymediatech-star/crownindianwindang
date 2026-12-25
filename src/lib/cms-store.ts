@@ -111,9 +111,9 @@ function seedSiteSettings(): SiteSettings {
     logoLight: "/wp-content/uploads/2025/09/whislod.png",
     favicon: "/wp-content/uploads/2025/09/favnew.png",
     hours: {
-      dailySummary: "Monday to Sunday: 4:00 PM – 9:00 PM",
-      lunchHours: "11:30 AM – 3:00 PM (Fri–Sun 12:00 PM – 2:30 PM)",
-      dinnerHours: "4:00 PM – 9:30 PM",
+      dailySummary: "Mon–Thu 4:00 PM – 9:00 PM | Fri–Sun 12:00 PM – 2:30 PM & 4:00 PM – 9:30 PM",
+      lunchHours: "Fri–Sun: 12:00 PM – 2:30 PM",
+      dinnerHours: "Mon–Thu: 4:00 PM – 9:00 PM | Fri–Sun: 4:00 PM – 9:30 PM",
       weekly: [
         { day: "Monday", hours: "4:00 PM – 9:00 PM" },
         { day: "Tuesday", hours: "4:00 PM – 9:00 PM" },
@@ -215,32 +215,32 @@ function seedPages(): Record<string, CmsPageContent> {
       badge: "Crown Indian Cuisine • Windang, Wollongong",
       heading: "Best Indian Restaurant in Windang, Wollongong",
       subheading:
-        "If you are looking to experience the best Indian food in Wollongong while respecting traditional Indian preparation techniques, Crown Indian Cuisine is the way to go!",
-      seoTitle: homeSeo?.title || "Best Indian Restaurant in Windang | Indian Food Sydney - Crown Indian Cuisine Windang",
+        "Serving freshly ground Indian spices, tandoori grills, slow-simmered curries & takeaway across Windang, Warilla, Lake Illawarra, Port Kembla, and Shellharbour.",
+      seoTitle: homeSeo?.title || "Indian Restaurant in Windang | Crown Indian Cuisine",
       seoDescription:
         homeSeo?.description ||
-        "Book your table at Crown Indian Cuisine, if you're looking for the best Indian restaurant in Windang. Call now!",
+        "Book a table or order takeaway at Crown Indian Cuisine in Windang, NSW. Authentic curries, tandoori & biryani near Warilla & Lake Illawarra.",
       heroBanners: HERO_BANNERS,
       sections: [
         {
           id: "refined-dining",
           heading: "Experience Refined Indian Dining",
-          body: "Crown Indian Cuisine thoroughly refines Indian dining in an essential manner. From celebrating the culture to empowering every Indian living Down Under with a taste of Indian cuisine, Crown Indian Cuisine stands at the forefront of redefining the meals.",
+          body: "Located at 4/239 Windang Road near Lake Illawarra, Crown Indian Cuisine welcomes families, couples, and group celebrations with freshly cooked North and South Indian dishes prepared daily.",
         },
         {
           id: "why-choose-us",
           heading: "Why Choose Us",
-          body: "Crown Indian Cuisine thoroughly offers a variety of options to all our patrons. From delectable North Indian meals to making certain that you are able to relish the flavours of South India, everything is available through our restaurant. Our team of expert chefs makes certain that you are able to relish each and every dish available through our menu in an extensive manner.",
+          body: "Our chefs grind whole spices in-house, roast marinated meats and paneer in a traditional clay tandoor, and tailor every curry from mild to extra hot—with vegetarian (V), vegan, and gluten-free (GF) choices across our menu.",
         },
         {
           id: "wollongong-perfection",
-          heading: "Indian Cuisine Made Perfect in Wollongong!",
-          body: "Being able to find truly authentic Indian meals can be difficult, especially since most restaurants claim that they can offer them. At Crown Indian Cuisine, you do not have to try your luck, for we are known to have and serve delicious meals with cohesive flavours to all our customers.",
+          heading: "Indian Cuisine Made Perfect in Windang!",
+          body: "Whether you dine in along Windang Road with convenient local parking or order piping-hot takeaway to Warilla, Lake Illawarra, Port Kembla, or Shellharbour, every dish is cooked fresh to order.",
         },
         {
           id: "dine-in-takeaway",
           heading: "Refined Dining or Comfort of Home",
-          body: "Whether you want to dine in or enjoy your meals from the comfort of your home, there is no need to worry! At Crown Indian Cuisine, you can relish the flavours of your favourite dishes by either dining in or ordering your meal for takeaway – the choice is simply yours.",
+          body: "Join us inside our warm lakeside dining room on Windang Road or place an online takeaway order in minutes—complete with family banquet packs, $20 Dine-In Dinner Thali specials, and 20% off eligible online takeaway orders.",
         },
       ],
       testimonials: TESTIMONIALS,
@@ -252,25 +252,25 @@ function seedPages(): Record<string, CmsPageContent> {
       badge: "",
       heading: "About Us",
       subheading: "",
-      seoTitle: aboutSeo?.title || "Best Indian Restaurant in Sydney | Indian Food NSW- Crown Indian Cuisine Windang",
+      seoTitle: aboutSeo?.title || "About Crown Indian Cuisine, Windang NSW",
       seoDescription:
         aboutSeo?.description ||
-        "Find the best Indian restaurant in Sydney, where Crown Indian Cuisine provides the traditional Indian food. Call now to book your table.",
+        "Discover our lakeside Indian restaurant at 4/239 Windang Road, Windang. Freshly ground spices and traditional North & South Indian dishes.",
       sections: [
         {
           id: "story-1",
           heading: "Savoring the Flavours, Bringing Contentment",
-          body: "At Crown Indian Cuisine, we ensure that you experience the true flavours of authentic spices that satiate your taste buds. We make sure that each dish contains the delectable taste that not only satisfies your hunger but also meets your cravings. Our skilled chefs put in every little effort to make certain that all your cravings get fulfilled here by consuming palatable dishes that are prepared with the inclusion of fresh ingredients. Our goal is to meet your cravings in a satisfactory manner through our delicious and appetising dishes. With such a clear goal, we ensure that you leave our table with happiness and contentment on your face.",
+          body: "At Crown Indian Cuisine on Windang Road, every dish starts with fresh produce, whole toasted spices, and patient slow cooking—delivering rich aroma, comforting texture, and memorable hospitality for Illawarra locals and visitors alike.",
         },
         {
           id: "story-2",
           heading: "About Us",
-          body: "At Crown Indian Cuisine, you are warmly welcome to taste the scrumptious food items, which can enhance your mood. The addition of traditional spices in Indian food in NSW makes you feel like you are on cloud nine. Each food item contains a heavenly taste that ultimately contributes to your great and unforgettable dining experience with your loved ones.\n\nIndian food contains the true essence of cultural importance, which is reflected in each food item. Moreover, the tangy and spicy flavour of Indian spices is the real show stopper, which can satiate your taste buds in a thorough manner. We serve the true Indian flavours on your table based on your preferences. Samosa chat, aloo chat, and chicken seekh pao are all served with the inclusion of true Indian spices, adding to your special and memorable meal.\n\nAt Crown Indian Cuisine, we understand individual taste preferences, so we delve into creating each dish accordingly. Our chefs indulge in the practice of creating each food item creatively in order to meet the demands and tastes of customers. Along with this, we also follow the strict rules regarding the preparation of each food item, as customers’ hygiene is the first priority for us. Considering this, we ensure that each food item is being prepared under proper hygiene so that customers can relish having their favourite Indian food item.\n\nWe offer an array of options while serving Indian food on your table at a budget-friendly cost.",
+          body: "Crown Indian Cuisine brings authentic North and South Indian hospitality to Windang, NSW, just minutes from Lake Illawarra Beach, Warilla, Port Kembla, and Shellharbour.\n\nFrom crispy street-style Samosa Chaat and smoky clay-oven Tandoori Tikka to silky Butter Chicken, coastal Fish Curry, and saffron Biryani, every order is spiced fresh to your table's preference—mild for families and children, or bold and fiery for spice lovers.\n\nStrict kitchen hygiene, clear Vegetarian (V) and Gluten Free (GF) labelling, generous portions, and honest takeaway deals ensure guests leave with warm memories and great value every visit.",
         },
         {
           id: "story-3",
           heading: "Hand-pick the best ethnic Indian dishes",
-          body: "Each food item contains the real taste of Indian spices, which can make your culinary experience ten times better. Feel the taste of different Indian dishes at the best Indian restaurant in Sydney and please your tongue.",
+          body: "Taste freshly baked garlic naan, tender tandoori skewers, and classic regional curries right here in Windang—available for relaxed lakeside dine-in, online takeaway, and local event catering.",
         },
       ],
     },

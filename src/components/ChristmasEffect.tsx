@@ -113,10 +113,22 @@ export function ChristmasOverlay() {
       frameId = requestAnimationFrame(animate);
     }
 
+    let timerId: ReturnType<typeof setTimeout> | null = null;
+    let lastDraw = 0;
+
+    function throttledAnimate(now: number) {
+      if (!running) return;
+      if (now - lastDraw >= 33) {
+        lastDraw = now;
+        draw();
+      }
+      frameId = requestAnimationFrame(throttledAnimate);
+    }
+
     function start() {
       if (running || reducedMotion) return;
       running = true;
-      animate();
+      frameId = requestAnimationFrame(throttledAnimate);
     }
 
     function stop() {
@@ -133,12 +145,15 @@ export function ChristmasOverlay() {
     if (reducedMotion) {
       draw();
     } else {
-      start();
+      timerId = setTimeout(() => {
+        start();
+      }, 450);
       window.addEventListener("resize", resize, { passive: true });
       document.addEventListener("visibilitychange", onVisibility);
     }
 
     return () => {
+      if (timerId) clearTimeout(timerId);
       stop();
       window.removeEventListener("resize", resize);
       document.removeEventListener("visibilitychange", onVisibility);

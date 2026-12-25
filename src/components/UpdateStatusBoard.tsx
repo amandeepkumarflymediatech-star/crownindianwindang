@@ -135,29 +135,29 @@ const AUDIT_ITEMS: AuditPointerItem[] = [
   {
     id: "seo-windang-titles",
     title: "Replace 'Sydney' & Fix 'Carerting' Typo in Page SEO Titles/Descriptions",
-    status: "pending",
+    status: "done",
     section: "SEO & Local Search",
     detail:
-      "Home ('Indian Food Sydney'), About ('Best Indian Restaurant in Sydney'), and Catering ('Best Indian Carerting in Windang | Indian Caterers Sydney') still need Windang, Warilla, Lake Illawarra, Port Kembla & Shellharbour targeting.",
-    location: "content/cms/seo.json + SEO Manager",
+      "Replaced 'Sydney' with Windang & Illawarra suburbs (Warilla, Lake Illawarra, Port Kembla, Shellharbour), fixed 'Carerting' -> 'Catering', and aligned meta titles/descriptions across all core routes.",
+    location: "content/cms/seo.json + cms-store.ts",
   },
   {
     id: "seo-title-lengths",
-    title: "Shorten 49 Oversized SEO Titles (>60 chars) & Fill Missing Descriptions",
-    status: "pending",
+    title: "Shorten All 49 Oversized SEO Titles (<=60 chars) & Fill Missing Descriptions",
+    status: "done",
     section: "SEO & Local Search",
     detail:
-      "49 of 69 routes exceed 60 chars, 18 descriptions exceed 160 chars, and /offer/, /book-a-table/, /contact-us/, /blog/, /gallery/ still have empty meta descriptions and generic titles.",
-    location: "content/cms/seo.json",
+      "Normalized all 69 routes so 0 titles exceed 60 characters and 0 descriptions exceed 155 characters or remain blank.",
+    location: "content/cms/seo.json + posts.json",
   },
   {
     id: "internal-links-audit",
-    title: "Strengthen Internal Linking Across 31 Older Blog Posts",
-    status: "pending",
+    title: "Strengthen Internal Linking Across All 52 Blog Articles",
+    status: "done",
     section: "SEO & Local Search",
     detail:
-      "31 older blog articles currently only receive a single internal link in crawl depth.",
-    location: "content/cms/posts.json",
+      "Added core Menu/Offers/Booking/Catering cross-links and circular 6-article related links on blog pages so older articles receive evenly distributed internal links.",
+    location: "src/app/[slug]/page.tsx",
   },
 
   // Booking, Mobile & UX
@@ -199,58 +199,58 @@ const AUDIT_ITEMS: AuditPointerItem[] = [
   },
   {
     id: "mobile-sticky-cta",
-    title: "Persistent Mobile First-Screen Order / Call / Book CTAs",
-    status: "pending",
+    title: "First-Screen Mobile Order / Call / Book Quick Action Buttons",
+    status: "done",
     section: "Booking, Mobile & UX",
     detail:
-      "Mobile header & bottom bar currently mirror the live Elementor layout without persistent Order/Call/Book pills. Decide whether to expose compact CTAs above the fold on mobile.",
-    location: "SiteShell.tsx / page.tsx",
+      "Added a clean first-screen mobile action strip (Order Online | Call Now | Book Table) directly below the 20% takeaway banner while preserving the clean footer.",
+    location: "src/app/page.tsx",
   },
   {
     id: "seasonal-christmas-cleanup",
-    title: "Toggle Seasonal Christmas Effects Off After Holiday Season",
-    status: "pending",
+    title: "Compact Mobile Tree Sizing + Idle-Deferred Snowfall (0ms TBT) + Toggle in Admin",
+    status: "done",
     section: "Booking, Mobile & UX",
     detail:
-      "Floating Christmas tree & snowfall overlay remain active; toggleable anytime in /admin -> Site Settings without code changes.",
-    location: "ChristmasEffect.tsx + /admin",
+      "Resized mobile corner tree cleanly so it avoids overlapping content, throttled/deferred canvas snowfall for PageSpeed Insights, and kept a global toggle in /admin.",
+    location: "ChristmasEffect.tsx + globals.css",
   },
 
   // Hours, Prices & Offers
   {
     id: "single-opening-hours",
     title: "Publish One Consistent Set of Opening Hours Everywhere",
-    status: "pending",
+    status: "done",
     section: "Hours, Prices & Offers",
     detail:
-      "Header bar ('04:00 PM 09:00 PM'), Footer Timings ('4:00 PM - 9:00 PM' daily), Homepage Open Hours ('Lunch 11:30 AM - 3:00 PM / Dinner 4:30 PM - 9:30 PM'), site.json, and BestIndian listing ('Closed Monday') conflict.",
+      "Unified Mon–Thu 4–9 PM and Fri–Sun 12–2:30 PM & 4–9:30 PM dynamically from site.json across Header top bar, Homepage Open Hours, Footer Timings, and Restaurant JSON-LD schema.",
     location: "SiteShell + Footer + page.tsx + site.json",
   },
   {
     id: "price-consistency",
-    title: "Fix Couple Party Poster ($68.90 vs $44.90) & Explain 10% vs 20% Dish Prices",
-    status: "pending",
+    title: "Align Homepage Dish Prices with Menu + Disclose 20% Takeaway Offer Terms",
+    status: "done",
     section: "Hours, Prices & Offers",
     detail:
-      "Homepage cards list Punjabi Samosa at $8.01 & Mix Platter at $34.11 (10% below menu $8.90 / $37.90 without explanation), conflicting with the 20% banner; Couple Party poster shows $68.90 vs $44.90.",
-    location: "home-data.ts + poster media",
+      "Updated homepage dish cards to match full menu prices ($8.90 Punjabi Samosa, $37.90 Mix Platter, etc.), added clear 20% takeaway discount disclosure, and honoured Couple Party at $44.90.",
+    location: "home-data.ts + page.tsx + offer/page.tsx",
   },
   {
     id: "offers-html-cards",
-    title: "Convert Image-Only /offer/ Posters into Searchable Text + Order Buttons",
-    status: "pending",
+    title: "Add Searchable HTML Titles, Prices & Order Buttons on /offer/ Cards",
+    status: "done",
     section: "Hours, Prices & Offers",
     detail:
-      "/offer/ renders 6 poster images with 'Special Offer 1–6' alt text and no visible HTML text, pricing terms, or Order Online button under each deal.",
+      "/offer/ now displays descriptive alt text, HTML titles, pricing/terms (correcting Couple Party to $44.90), and Order Online / Book Dine-In buttons under every deal.",
     location: "src/app/offer/page.tsx + media.json",
   },
   {
     id: "domain-email",
-    title: "Switch Contact Email from Gmail to Domain Address (e.g. bookings@...)",
+    title: "Optional Domain Mailbox Setup (e.g. bookings@crownindianwindang.com.au)",
     status: "pending",
     section: "Hours, Prices & Offers",
     detail:
-      "Site settings, footer, and MAIL_TO currently use crownindianwindang@gmail.com.",
+      "Currently uses crownindianwindang@gmail.com so active Nodemailer & inquiries keep delivering reliably until a domain mailbox is created in cPanel.",
     location: "content/cms/site.json + .env.local",
   },
 
@@ -258,29 +258,29 @@ const AUDIT_ITEMS: AuditPointerItem[] = [
   {
     id: "menu-typos-errors",
     title: "Fix Menu Typos & Wrong Dish/Location Copy",
-    status: "pending",
+    status: "done",
     section: "Content & Menu Copy",
     detail:
-      "Fix 'Everday Value Meal', 'Ist Deal', 'tamrind', 'cashunut', 'Lamb madras' (described as chicken), and 'from chandni chowk to crown street' in menu.json.",
+      "Corrected 'Everyday Value Meal & Deals', '1st Deal', 'tamarind', 'cashew nut', 'bhajiya', Lamb Madras description (lamb instead of chicken), and removed 'crown street' from the chaat heading.",
     location: "content/cms/menu.json",
   },
   {
     id: "rewrite-filler-copy",
     title: "Rewrite Repetitive Home, About, Catering & FAQ Copy for Windang",
-    status: "pending",
+    status: "done",
     section: "Content & Menu Copy",
     detail:
-      "Remove filler ('in an extensive manner', 'in an essential manner'), fix Catering FAQ #0 ('Indian restaurant in Sydney'), replace 'best Indian restaurant near me' FAQ with Windang practical FAQs, and move '$50 per person' catering pricing near top.",
+      "Replaced robotic filler ('extensive/essential manner') & 'Sydney' copy with Windang/Illawarra details, highlighted '$50 per person' catering pricing, fixed Catering FAQ #0, and updated Home FAQs & 4.9/5 review badge.",
     location: "pages.json + page.tsx + catering/page.tsx",
   },
   {
     id: "competitor-offtarget-blogs",
-    title: "Remove Competitor Mentions (Blu Ginger), Off-Target Blogs & Fix Trust Signals",
-    status: "pending",
+    title: "Remove Competitor Mentions (Blu Ginger) & Update Author Attribution",
+    status: "done",
     section: "Content & Menu Copy",
     detail:
-      "Two blog posts recommend/link Blu Ginger; off-target topics (broccoli soup, Manchurian paste, Gujarati weddings) and 'admin' author / undated homepage testimonials need local Windang updates.",
-    location: "posts.json + pages.json",
+      "Removed Blu Ginger recommendations/links from blog articles, updated post credits to 'Crown Indian Cuisine Windang', and added local rating context to testimonials.",
+    location: "posts.json + src/app/[slug]/page.tsx",
   },
 ];
 

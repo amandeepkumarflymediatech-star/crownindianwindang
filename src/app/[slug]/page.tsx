@@ -58,9 +58,28 @@ export default async function DynamicSlugPage({
   if (post) {
     const allCategories = getCategories();
     const allTags = getTags();
-    const related = (await getCmsPosts())
-      .filter((p) => p.slug !== slug)
-      .slice(0, 3);
+    const allPosts = await getCmsPosts();
+    const currentIndex = Math.max(0, allPosts.findIndex((p) => p.slug === slug));
+    const relatedSet: typeof allPosts = [];
+    if (allPosts.length > 1) {
+      const seen = new Set<string>([slug]);
+      const offsets = [1, 2, 3, 11, 21, 31];
+      for (const off of offsets) {
+        const candidate = allPosts[(currentIndex + off) % allPosts.length];
+        if (candidate && !seen.has(candidate.slug)) {
+          seen.add(candidate.slug);
+          relatedSet.push(candidate);
+        }
+      }
+      for (const candidate of allPosts) {
+        if (relatedSet.length >= 6) break;
+        if (!seen.has(candidate.slug)) {
+          seen.add(candidate.slug);
+          relatedSet.push(candidate);
+        }
+      }
+    }
+    const related = relatedSet;
 
     return (
       <>
@@ -123,6 +142,16 @@ export default async function DynamicSlugPage({
             <h1 className="font-serif-heading mt-4 text-2xl leading-tight text-[#0f1f14] sm:text-4xl">
               {post.title}
             </h1>
+            <p className="mt-2 text-xs font-medium text-[#525c55]">
+              By <span className="font-semibold text-[#1a2d1f]">Crown Indian Cuisine Windang</span> •{" "}
+              <Link href="/our-menu/" className="text-[#b86e00] underline">
+                View Menu
+              </Link>{" "}
+              •{" "}
+              <Link href="/book-a-table/" className="text-[#b86e00] underline">
+                Book a Table
+              </Link>
+            </p>
           </header>
 
           {post.featuredImage && (
@@ -168,7 +197,46 @@ export default async function DynamicSlugPage({
 
         <section className="border-t border-[#1a2d1f]/10 bg-[#f2ece0] py-12">
           <div className="mx-auto max-w-6xl px-4 sm:px-6">
-            <h2 className="font-serif-heading mb-6 text-2xl text-[#0f1f14]">More From Our Blog</h2>
+            <div className="mb-8 flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-[#1a2d1f]/10 bg-white p-5 shadow-xs">
+              <div>
+                <h2 className="font-serif-heading text-lg font-semibold text-[#0f1f14]">
+                  Dine In or Order Takeaway in Windang
+                </h2>
+                <p className="text-xs text-[#525c55]">
+                  4/239 Windang Road, Windang NSW 2528 • Call 0242183242
+                </p>
+              </div>
+              <div className="flex flex-wrap gap-2 text-xs font-semibold">
+                <Link
+                  href="/our-menu/"
+                  className="rounded-full bg-[#FF9C00] px-4 py-2 text-[#1A2D1F] hover:bg-[#e08900]"
+                >
+                  Our Menu
+                </Link>
+                <Link
+                  href="/offer/"
+                  className="rounded-full border border-[#1A2D1F]/20 bg-white px-4 py-2 text-[#1A2D1F] hover:border-[#FF9C00]"
+                >
+                  Takeaway Deals
+                </Link>
+                <Link
+                  href="/book-a-table/"
+                  className="rounded-full bg-[#1A2D1F] px-4 py-2 text-white hover:bg-black"
+                >
+                  Book a Table
+                </Link>
+                <Link
+                  href="/catering/"
+                  className="rounded-full border border-[#1A2D1F]/20 bg-white px-4 py-2 text-[#1A2D1F] hover:border-[#FF9C00]"
+                >
+                  Catering
+                </Link>
+              </div>
+            </div>
+
+            <h2 className="font-serif-heading mb-6 text-2xl text-[#0f1f14]">
+              More From Our Culinary Blog
+            </h2>
             <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
               {related.map((p) => (
                 <article

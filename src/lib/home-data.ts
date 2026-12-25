@@ -17,35 +17,35 @@ export const HERO_BANNERS = [
 export const FEATURED_TRADITIONAL_DISHES: DishCardItem[] = [
   {
     name: "Assorted veg platter",
-    price: "$26.01",
-    description: "Samosa, gadbad bajiya and aloo tikki (2pcs each).",
+    price: "$28.90",
+    description: "Samosa, gadbad bhajiya and aloo tikki (2pcs each).",
     image: "/wp-content/uploads/2025/09/a-1.jpg",
     alt: "Crispy Indian potato cutlets served with fresh herbs and spices at Crown Indian Cuisine Windang.",
   },
   {
     name: "Punjabi Samosa (V)",
-    price: "$8.01",
+    price: "$8.90",
     description: "A short pocket pastry filled with vegetables and spices, served with mint sauce.",
     image: "/wp-content/uploads/2025/09/veg-s.jpg",
     alt: "Crispy Indian samosas served with spicy chutneys at Crown Indian Cuisine Windang in Australia.",
   },
   {
     name: "Gadbad Bhajiya (V, GF)",
-    price: "$12.51",
+    price: "$13.90",
     description: "Onion, potato, cauliflower, zucchini and spinach fritters.",
     image: "/wp-content/uploads/2025/09/Gadbad-Bhajiya.jpg",
     alt: "Gadbad Bhajiya crispy Indian vegetable fritters at Crown Indian Windang.",
   },
   {
     name: "Mix platter",
-    price: "$34.11",
-    description: "Chicken tikka, fish pakora, samosa and bajiya (2pcs each).",
+    price: "$37.90",
+    description: "Chicken tikka, fish pakora, samosa and bhajiya (2pcs each).",
     image: "/wp-content/uploads/2025/09/chi.jpg",
     alt: "Mix platter served at Crown Indian Cuisine Windang.",
   },
   {
     name: "Paneer Taka-Tak (GF)",
-    price: "$20.61",
+    price: "$22.90",
     description:
       "Paneer cubes tossed with diced onion & bell peppers, cooked in onion tomato masala with grounded kadhai masala.",
     image: "/wp-content/uploads/2025/09/pPaneer-Tikka-.jpg",
@@ -53,7 +53,7 @@ export const FEATURED_TRADITIONAL_DISHES: DishCardItem[] = [
   },
   {
     name: "Tandoori chicken tikka (GF)",
-    price: "$17.01",
+    price: "$18.90",
     description:
       "Roasted boneless chicken pieces marinated in yogurt, ginger, garlic and blend of aromatic Indian spices.",
     image: "/wp-content/uploads/2025/09/chick.jpg",

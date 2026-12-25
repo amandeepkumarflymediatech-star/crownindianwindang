@@ -14,24 +14,28 @@ export function Footer({ settings }: { settings: SiteSettings }) {
     { href: "/contact-us/", label: "Contact Us" },
   ];
 
-  const footerTimings = [
-    { day: "Sunday", hours: "4:00 PM - 9:00 PM" },
-    { day: "Monday", hours: "4:00 PM - 9:00 PM" },
-    { day: "Tuesday", hours: "4:00 PM - 9:00 PM" },
-    { day: "Wednesday", hours: "4:00 PM - 9:00 PM" },
-    { day: "Thursday", hours: "4:00 PM - 9:00 PM" },
-    { day: "Friday", hours: "4:00 PM - 9:00 PM" },
-    { day: "Saturday", hours: "4:00 PM - 9:00 PM" },
-  ];
+  const footerTimings =
+    settings.hours.weekly?.length > 0
+      ? settings.hours.weekly
+      : [
+          { day: "Monday", hours: "4:00 PM – 9:00 PM" },
+          { day: "Tuesday", hours: "4:00 PM – 9:00 PM" },
+          { day: "Wednesday", hours: "4:00 PM – 9:00 PM" },
+          { day: "Thursday", hours: "4:00 PM – 9:00 PM" },
+          { day: "Friday", hours: "12:00 PM – 2:30 PM, 4:00 PM – 9:30 PM" },
+          { day: "Saturday", hours: "12:00 PM – 2:30 PM, 4:00 PM – 9:30 PM" },
+          { day: "Sunday", hours: "12:00 PM – 2:30 PM, 4:00 PM – 9:30 PM" },
+        ];
 
   return (
-    <footer
-      className="relative bg-[#1A2D1F] bg-cover bg-center text-white"
-      style={{
-        backgroundImage:
-          "url(/wp-content/uploads/2025/10/WhatsApp-Image-2025-10-27-at-9.44.11-AM-1.jpeg)",
-      }}
-    >
+    <footer className="relative overflow-hidden bg-[#1A2D1F] text-white">
+      <SmartImage
+        src="/wp-content/uploads/2025/10/WhatsApp-Image-2025-10-27-at-9.44.11-AM-1.jpeg"
+        alt="Crown Indian Cuisine Windang dining interior"
+        fill
+        sizes="100vw"
+        className="object-cover object-center"
+      />
       <div className="absolute inset-0 bg-[#1A2D1F]/85" />
 
       <div className="relative mx-auto grid max-w-[1400px] grid-cols-1 gap-8 px-5 py-12 sm:px-8 md:grid-cols-2 md:gap-10 min-[1025px]:grid-cols-[1.25fr_0.75fr_1.05fr_1.15fr] min-[1025px]:gap-7 xl:gap-10 xl:px-6 xl:py-14">
@@ -177,10 +181,10 @@ export function Footer({ settings }: { settings: SiteSettings }) {
           </h2>
           <ul className="mt-4 space-y-2 text-[13px] text-white/90 xl:mt-5 xl:text-[14px]">
             {footerTimings.map((t) => (
-              <li key={t.day} className="flex items-center gap-2 whitespace-nowrap">
-                <Clock className="h-3.5 w-3.5 shrink-0 text-white" />
+              <li key={t.day} className="flex items-start gap-2">
+                <Clock className="mt-1 h-3.5 w-3.5 shrink-0 text-white" />
                 <span>
-                  {t.day}........ {t.hours}
+                  <strong className="font-semibold">{t.day}:</strong> {t.hours}
                 </span>
               </li>
             ))}
